@@ -1625,5 +1625,97 @@
         "Step 2: Corrupt Cops’ Secluded Compound (NW of Tortoise Lake) — Escape the dog cage, free the captives & loot the gold CPD Moreland 850 shotgun from the SUV trunk"
       ]
     ]
+  },
+  {
+    "id": "ambrosia-spaceship-house-ufo-chair",
+    "title": "Ambrosia Spaceship House & Rooftop Lawn Chair UFO",
+    "description": "Climb onto the roof of the Spaceship House in western Ambrosia after 2:00 AM and sit in the lone lawn chair to trigger a neighborhood blackout and close-up UFO flyover.",
+    "content": [
+      "Along Cedar Street on the western edge of Ambrosia in Kelly County stands a bizarre residence known locally as the Spaceship House. The property is immediately recognizable by the full-sized model space shuttle and flying saucer mounted atop its roof, tables covered in alien sketches out back, and a friendly French bulldog trotting around the yard in a green alien costume.",
+      "While the house looks like a harmless roadside novelty during the day, returning after 2:00 AM in-game time reveals a hidden extraterrestrial encounter. Head into the backyard, climb the ladder propped against the rear wall to reach the rooftop, and walk past the model spacecraft to the single lawn chair sitting beside a small fire pit.",
+      "Press the prompt to sit down in the rooftop chair and tilt the camera up toward the night sky. Moments after you take a seat, every streetlight and house lamp across the entire Ambrosia neighborhood suddenly flickers and cuts out in a total blackout, followed by a deafening mechanical hum as a massive glowing UFO screams directly overhead before vanishing into the clouds."
+    ],
+    "author": "xzniko",
+    "date": "2026-11-24",
+    "tags": [
+      "Ambrosia",
+      "Kelly County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xzniko/status/2125130101331489048",
+    "embed": "https://x.com/xzniko/status/2125130101331489048",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3200,
+      4077
+    ]
+  },
+  {
+    "id": "jason-lucia-tree-carving-ambrosia",
+    "title": "Jason & Lucia Heart Tree Carving in Ambrosia",
+    "description": "Bring both Jason and Lucia with a knife to the giant tree behind Biff’s Gun Supply in northwest Ambrosia to carve \"J + L\" into the bark.",
+    "content": [
+      "Tucked into the northwestern corner of Ambrosia in Kelly County—directly behind Biff’s Gun Supply and just northeast of the Kelly County map label—is a small fenced park built around a massive, ancient banyan-style tree that hides a quiet romantic Easter egg for the game’s two protagonists.",
+      "To trigger the interaction, call your partner so that both Jason and Lucia are hanging out together in free roam, and make sure you have a standard Knife equipped or stored in your melee weapon wheel (available from Biff’s Gun Supply right next door).",
+      "Walk up to the thick trunk of the giant tree together to reveal a unique context prompt. Activating it plays a sweet, hidden cutscene where Jason and Lucia pull out the blade and carve their initials—\"J + L\" enclosed inside a heart—permanently into the bark of the tree."
+    ],
+    "author": "GHBSmith",
+    "date": "2026-11-24",
+    "tags": [
+      "Ambrosia",
+      "Kelly County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/GHBSmith/status/2125116652077662713",
+    "embed": "https://x.com/GHBSmith/status/2125116652077662713",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3290,
+      4295
+    ]
+  },
+  {
+    "id": "no-flushers-frampton-island-clone-bunker",
+    "title": "No Flushers Pt. 2: Frampton Island Clone Bunker & Andrew Node’s Conspiracy",
+    "description": "Enter the Frampton Islands bunker after \"The Final Flush\" to discover the dumped clone bodies of Dr. Merle, Jason, and Lucia, and more.",
+    "content": [
+      "After flushing Dr. Merle O’Shaughnessy—and stepping into the underground sewage chamber yourself for the permanent stamina boost—during \"The Final Flush\" at the Gloriana Key wastewater plant, check the whiteboard on the wall headed \"Cell Extraction / Direct Lysis\" where the four-digit number 3612 is circled in red. If you later visit the restroom inside the Nine1Nine nightclub in Vice City, Dr. Merle walks out of a stall alive, happily flushes the toilet, acts completely brainwashed with zero memory of meeting you, and praises tech billionaire Andrew Node as a \"humanitarian and technological genius.\"",
+      "To uncover what actually happened inside the flushing chamber, take a boat to the northern tip of the eastern island in the Frampton Islands (off the far northeast coast of East Lummox County) and find the green steel hillside door. Entering 3612 into the keypad unlocks the dark \"Vice-Dale County Water Analysis and Testing\" bunker. At the bottom of the stairs in a pool of murky green outflow water lie motionless bodies matching Dr. Merle, an unidentified bald man (subject #01079), and the exact character model of Jason or Lucia—or both protagonists if you returned to the wastewater plant to flush the second character as well—sparking the community theory that either failed clones were dumped here or your original character died in the machine and was replaced by a clone.",
+      "The mystery concludes by scanning 10 of the 15 blue NoFlusher toilet-symbol graffiti tags across Vice Beach with the WAiNK app, which unlocks a secret group chat run by CantCloneThis89 and points to his locked hideout off Mariposa Avenue (keypad code 8554013 on the back of the taped note). Inside, his wall map and computer pinpoint Andrew Node’s mansion on Savile Circle on the south shore of Starfish Island. Breaking into Node’s mansion garage reveals his personal computer—containing a Replacement Spreadsheet that marks cloned citizens’ original \"Source Status\" as \"D\" (Deceased) alongside surveillance photos confirming the third Frampton bunker corpse is CantCloneThis89—right next to his custom blue Truffade Andrew Node’s Thrax, the fastest single-player supercar in GTA 6."
+    ],
+    "author": "mislead",
+    "date": "2026-11-24",
+    "tags": [
+      "Lummox County",
+      "Vice City",
+      "Horror",
+      "Secret Quest",
+      "Vehicle"
+    ],
+    "source": "https://x.com/mislead/status/2123990457608995022",
+    "embed": "https://x.com/mislead/status/2123990457608995022",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -365,
+        7333,
+        "Step 1: Frampton Islands \"Water Analysis and Testing\" Bunker — Enter keypad code 3612 to find the bodies of Dr. Merle, CantCloneThis89 & Jason/Lucia"
+      ],
+      [
+        -673,
+        474,
+        "Step 2: Nine1Nine Nightclub Restroom (Vice City) — Encounter the brainwashed/cloned Dr. Merle flushing the toilet & praising Andrew Node"
+      ],
+      [
+        1272,
+        2415,
+        "Step 3: CantCloneThis89’s Hideout (Mariposa Ave, Vice Beach) — Scan 10 NoFlusher graffiti tags & enter code 8554013 to locate Andrew Node’s estate"
+      ],
+      [
+        818,
+        434,
+        "Step 4: Andrew Node’s Mansion Garage (Savile Circle, Starfish Island) — Inspect the clone Replacement Spreadsheet PC & steal Andrew Node’s Truffade Thrax"
+      ]
+    ]
   }
 ]
