@@ -91,9 +91,12 @@ const AVATARS = {
   kotaku: 'https://pbs.twimg.com/profile_images/1145899315006717952/ozxwJgmx_normal.png',
   kiminino72: 'https://pbs.twimg.com/profile_images/1931129817501446144/QrhSlN8O_normal.jpg',
   gtavi_countdown: 'https://pbs.twimg.com/profile_images/2067718703601352704/q-GdKYN7_normal.jpg',
+  nuriiapikotre: 'https://pbs.twimg.com/profile_images/2121971529021878272/9ChmsNtU_normal.jpg',
   adnaanjnr: 'https://pbs.twimg.com/profile_images/2122027815449047040/6eg7uVQg_normal.jpg',
   poalalaje: 'https://pbs.twimg.com/profile_images/1262799040502280193/xbZBwEL2_normal.jpg',
-  rockstationonx: 'https://pbs.twimg.com/profile_images/2094141414460317699/gRmZJmWg_normal.jpg'
+  rockstationonx: 'https://pbs.twimg.com/profile_images/2094141414460317699/gRmZJmWg_normal.jpg',
+  alex_windforce: 'https://pbs.twimg.com/profile_images/1724786224706244608/g1SD_HBr_normal.jpg',
+  iancarlo295: 'https://pbs.twimg.com/profile_images/2018874936816111616/6k1h5-13_normal.jpg'
 };
 const pendingAvatars = {};
 

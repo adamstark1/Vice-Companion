@@ -1423,5 +1423,124 @@
       -6547,
       -44
     ]
+  },
+  {
+    "id": "port-gellhorn-serial-killer-trophy-room",
+    "title": "Port Gellhorn Serial Killer Lair & Missing Tourists",
+    "description": "Inspect the Missing Persons flyers, uncover the red-lit Trophy Room across from Moses’ garage, and track down three murdered tourists across Port Gellhorn to unmask Alvan West.",
+    "content": [
+      "Starting in Chapter 2, inspect the three Missing Persons flyers posted inside the Starlet Motel reception office (or on the wall outside the 24/7 convenience store south of Delights in Port Gellhorn) to add the Kelly County Tip Line to your phone contacts. Next, head to the overgrown, graffiti-covered dome warehouse directly across the street (north-northeast) from Moses Watkins’ auto shop in central Port Gellhorn, right next to Burnout Scooters. Trying to lift the front metal shutter snaps the chain lock; instead, walk around the right (northeast) side between two red barrels and crawl through the ground-level hole in the wall into the red-lit Serial Killer Trophy Room, where three open lockers hold personal belongings and photographic clues for three tourists who vanished over 20 years ago.",
+      "Use the three framed locker photos (saved under Gallery > Creepy Photos) to track down each victim’s remains across Port Gellhorn and call the Kelly County Tip Line after every discovery: (1) Susanne Keeble is stuffed inside the trunk of a crushed neon-pink DeVanity with license plate \"PRTYGRL\" at the fenced scrapyard immediately east of the Port Gellhorn Pay ’n’ Spray across from the drive-in theater; (2) Patrick Murray is buried beneath the loose floorboards of an enterable blue-green trailer directly under the rusted water tower in northern Port Gellhorn; and (3) Donald Miller sits inside a partially submerged white car in the Borrachero Sound marsh lagoon west of Port Gellhorn toward Wild Hog Point.",
+      "A couple of in-game days after you report all three bodies, the Kelly County Tip Line operator calls you back to meet at the Trophy Room warehouse across from Moses’ garage for the follow-up mission \"Missing Persons\" (\"Return to the Trophy Room\"). Returning to the red-lit lair reveals that the tip line operator himself is the serial killer, Alvan West, and opening the fourth locker exposes a photograph of Jason and Lucia as his next targets—triggering one of two possible endings depending on whether you enter alone or together. Entering the warehouse solo (as either Jason or Lucia; IGN’s guide simply had Lucia get caught, though it works identically with either protagonist) unlocks the full finale: Alvan ambushes and chloroforms your character from behind and hauls them to MacAlister Gold Mine in Lummox County, switching control to your partner for a dramatic tunnel rescue where Alvan plunges down the shaft and you can grab his glasses plus extra weapons. If you instead enter the warehouse together with both Jason and Lucia, your partner interrupts Alvan’s ambush on the spot—killing him in the Trophy Room and permanently skipping the MacAlister Gold Mine sequence.",
+      "Even after Alvan West plunges to his death down the mine shaft, the nightmare is not quite over. As discovered by @iancarlo295, if you return in free roam to the abandoned mine in Lummox County (just southwest of Bret Vogel’s cabin near Mount Kalaga) after completing the questline—your partner will refuse to enter and wait outside if brought along—and walk up to the wooden planks covering the deep central pit where Alvan fell, staring down into the dark shaft triggers eerie echoing whispers before the ghost of Alvan West suddenly lunges out of the abyss and drags your character down to an instant \"Wasted\" screen (also unlocking \"The Truth Is Out There\" trophy)."
+    ],
+    "author": "Nuriiapikotre",
+    "date": "2026-11-26",
+    "tags": [
+      "Port Gellhorn",
+      "Horror",
+      "Secret Quest",
+      "Missable"
+    ],
+    "source": "https://x.com/Nuriiapikotre/status/2126071179639132418",
+    "embed": "https://x.com/Nuriiapikotre/status/2126071179639132418",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -5341,
+        3512,
+        "Step 1: Missing Persons Flyers (Starlet Motel Reception / Port Gellhorn 24/7) — Inspect posters to unlock Kelly County Tip Line"
+      ],
+      [
+        -6426,
+        3350,
+        "Step 2: Serial Killer Trophy Room (Warehouse Across from Moses’ Garage) — Crawl through NE wall hole for clues about the victims"
+      ],
+      [
+        -6541,
+        3923,
+        "Step 3: Victim 1 (Susanne Keeble) — Junkyard east of Port Gellhorn Pay ’n’ Spray (inside crushed pink \"PRTYGRL\" car trunk)"
+      ],
+      [
+        -6334,
+        4558,
+        "Step 4: Victim 2 (Patrick Murray) — Enterable blue trailer under North Port Gellhorn water tower (beneath loose floorboards)"
+      ],
+      [
+        -6948,
+        3513,
+        "Step 5: Victim 3 (Donald Miller) — Submerged car beside a leaning tree in Borrachero Sound lagoon toward Wild Hog Point"
+      ],
+      [
+        -6422,
+        3327,
+        "Step 6: Serial Killer Trophy Room (Warehouse Across from Moses’ Garage) — Collect your 'reward'"
+      ],
+      [
+        -2985,
+        7003,
+        "Step 7: Abandoned Mine Epilogue (Mount Kalaga, Lummox County) — Return after the quest & peer into the central shaft for Alvan West’s ghost jumpscare"
+      ]
+    ]
+  },
+  {
+    "id": "scarface-chainsaw-motel-and-tony-shirt",
+    "title": "Scarface Chainsaw Motel & Tony Montana’s Shirt",
+    "description": "Trigger the midday chainsaw shootout at the Sunlite Motel in Ocean Beach for the \"Little Friend W-10\" SMG, then loot Tony Montana’s red Hawaiian shirt from his blood-stained convertible on Waxman Island.",
+    "content": [
+      "Along Shore Drive in East Ocean Beach—right next to the Cortez Hotel and across from the Sandy Muscles beach gym—stands the Sunlite Motel, a direct architectural recreation of the Miami Beach motel from Brian De Palma’s 1983 crime classic Scarface. To trigger the first half of the Easter egg, visit the motel between 12:00 PM and 1:00 PM in-game time, walk up the front staircase beneath the red awning to the second floor, and try to open the locked Apartment 3C door on the right while listening to the muffled struggle inside.",
+      "Do not walk back down the front stairs; instead, continue along the upper balcony walkway, descend the rear staircase into the back alley, and loop around to the front street. A scripted street scene immediately plays out as a getaway convertible speeds off, leaving a man in a yellow shirt (referencing Hector \"The Toad\") gunned down on the asphalt. Follow the blood trail back upstairs into the now-unlocked Apartment 3C to discover a grisly chainsaw bathroom crime scene, cash, contraband, and the unique suppressed Little Friend W-10 Micro SMG lying on the floor.",
+      "The Scarface tribute continues over on the southeastern waterfront of Waxman Island (between mainland Vice City and Starfish Island). Parked between the boat trailers at the waterside boat yard is Tony Montana’s classic maroon convertible—an Albany Cereza Manana with bloodstains across the front seats. Walking behind the convertible and opening the trunk prompts you to loot the folded shirt inside, permanently unlocking Tony Montana’s iconic red tiger-print Hawaiian shirt in Jason’s wardrobe."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-24",
+    "tags": [
+      "Vice Beach",
+      "Vice City",
+      "Reference",
+      "Weapon",
+      "Clothing",
+      "Vehicle"
+    ],
+    "source": "https://x.com/xGarbett/status/2125057354924183794",
+    "embed": "https://x.com/xGarbett/status/2125057354924183794",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        1924,
+        399,
+        "1. Sunlite Motel (Apartment 3C, Shore Drive, Ocean Beach) — Visit between 12:00 PM and 1:00 PM to unlock the chainsaw bathroom & Little Friend W-10 SMG"
+      ],
+      [
+        463,
+        238,
+        "2. Waxman Island Boat Yard — Open the trunk of Tony Montana’s blood-stained Albany Cereza Manana convertible to unlock his red tiger-print Hawaiian shirt"
+      ]
+    ]
+  },
+  {
+    "id": "retest-freddies-defenses-hurricane",
+    "title": "Retest Freddie’s Defenses & Free-Roam Hurricane Unlock",
+    "description": "Infiltrate doomsday prepper Freddie’s landmine-and-drone compound north of Lake Leonida twice to trigger \"Retest Freddie’s Defenses\" and permanently unlock hurricanes in free roam.",
+    "content": [
+      "On a small rural road just north of Lake Leonida and southwest of Millport Basin in North Leonard County sits Ripe Pickins Grove, a heavily fortified compound surrounded by high-voltage electric fencing. Bringing an automatic weapon on your first free-roam visit allows you to breach the perimeter either by driving the nearby yellow HVY Bulldozer into the orange shipping container on the east side to uncover a hidden underground tunnel, or by climbing the northeastern water tower ladder and dropping onto the roof.",
+      "Inside the yard, watch for the red blinking lights and rapid beeping of proximity landmines buried in the dirt while shooting down two explosive quadcopter drones patrolling the compound. Reaching the northwestern cellar doors and pressing the intercom triggers a heated exchange with paranoid survivalist Freddie (voiced and modeled after rapper Freddie Gibbs), who angrily tells you to leave before challenging you to test his upgraded security in a couple of days.",
+      "After waiting roughly two in-game days, Freddie sends a text message unlocking the secret side mission \"Retest Freddie’s Defenses.\" Return to the compound, breach through whichever entrance you did not use on Day 1, and survive an escalated gauntlet of landmines and five explosive attack drones to earn Freddie’s respect and gain entry to his underground bunker (complete with $5,000 in cash and his custom Benefactor Freddie’s Dubsta). Inside, a live television broadcast announces a severe Hurricane Warning; choosing either to Stay or Leave completes the quest and permanently unlocks full-scale Hurricanes as a dynamic weather event across Leonida."
+    ],
+    "author": "Alex_Windforce",
+    "date": "2026-11-23",
+    "tags": [
+      "Leonard County",
+      "Secret Quest",
+      "Vehicle",
+      "Money"
+    ],
+    "source": "https://x.com/Alex_Windforce/status/2125007143992430598",
+    "embed": "https://x.com/Alex_Windforce/status/2125007143992430598",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1650,
+      5600
+    ]
   }
 ]
