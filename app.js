@@ -89,7 +89,11 @@ const AVATARS = {
   cranefomo: 'https://pbs.twimg.com/profile_images/2066898165609971712/8U75tZ8r_normal.jpg',
   moontv8125: 'https://pbs.twimg.com/profile_images/2038022671972384768/xd9NW0bS_normal.jpg',
   kotaku: 'https://pbs.twimg.com/profile_images/1145899315006717952/ozxwJgmx_normal.png',
-  kiminino72: 'https://pbs.twimg.com/profile_images/1931129817501446144/QrhSlN8O_normal.jpg'
+  kiminino72: 'https://pbs.twimg.com/profile_images/1931129817501446144/QrhSlN8O_normal.jpg',
+  gtavi_countdown: 'https://pbs.twimg.com/profile_images/2067718703601352704/q-GdKYN7_normal.jpg',
+  adnaanjnr: 'https://pbs.twimg.com/profile_images/2122027815449047040/6eg7uVQg_normal.jpg',
+  poalalaje: 'https://pbs.twimg.com/profile_images/1262799040502280193/xbZBwEL2_normal.jpg',
+  rockstationonx: 'https://pbs.twimg.com/profile_images/2094141414460317699/gRmZJmWg_normal.jpg'
 };
 const pendingAvatars = {};
 

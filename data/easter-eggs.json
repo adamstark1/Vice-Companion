@@ -425,7 +425,7 @@
     "embed": "https://x.com/viztur/status/2123379147397587245",
     "addedBy": "AdamStark",
     "pos": [
-      492, 
+      492,
       1787
     ]
   },
@@ -1348,6 +1348,80 @@
     "pos": [
       -1750,
       346
+    ]
+  },
+  {
+    "id": "breaking-bad-pizza-roof-house",
+    "title": "Breaking Bad: Pizza Roof House",
+    "description": "Climb onto the garage roof of a small green house in Ambrosia to find Walter White’s famous rooftop pizza box near W. Blanco’s Cuban Foods.",
+    "content": [
+      "In the town of Ambrosia in Kelly County—just north of the Pay ’n’ Spray and Hog Stars Garage, directly in front of the red, white, and blue Ambrosia water tower—players can find a small, single-story green house with two cars parked out front.",
+      "Climbing onto the sloped garage roof reveals a whole pizza box resting flat on the shingles, a direct 1:1 recreation of Walter White’s famous pizza toss from Breaking Bad Season 3, Episode 2 (\"Caballo sin Nombre\").",
+      "Right in the same Ambrosia neighborhood, players can also spot a storefront named \"W. Blanco’s Cuban Foods\"—a double nod to Walter White (\"Blanco\" meaning \"White\" in Spanish) and Walter Blanco, the protagonist of the official Colombian Breaking Bad adaptation, Metástasis."
+    ],
+    "author": "GTAVI_Countdown",
+    "date": "2026-11-24",
+    "tags": [
+      "Ambrosia",
+      "Kelly County",
+      "Reference"
+    ],
+    "source": "https://x.com/GTAVI_Countdown/status/2125207343633735988",
+    "embed": "https://x.com/GTAVI_Countdown/status/2125207343633735988",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3406,
+      4163
+    ]
+  },
+  {
+    "id": "breaking-bad-heisenberg-abandoned-house",
+    "title": "Breaking Bad: Heisenberg Graffiti Abandoned House",
+    "description": "Visit the dilapidated cul-de-sac house in Hamlet to find the White family's home.",
+    "content": [
+      "During Chapter 3’s mission \"Mami Knows Best,\" Lucia meets her mother Mia at Los Bollos Cafe in Peacock Bay (itself a pun on Gus Fring’s Los Pollos Hermanos) and drives down to a dilapidated single-story house on a Palmetto Avenue cul-de-sac in Hamlet, just east of Boone Speedway.",
+      "Stepping inside the ruined residence reveals an interior modeled directly after the Season 5 flash-forward scenes of Walter White’s abandoned, fenced-off home at 308 Negra Arroyo Lane. Along the dark wood-paneled hallway by the kitchen pass-through, massive yellow spray-painted graffiti covers the exact wall where \"HEISENBERG\" was tagged in the show.",
+      "In the bedroom off the main hallway, an electrical outlet cover has been unscrewed from the wall and left lying on the floor—referencing the exact socket where Walter hid his lethal vial of ricin—while the backyard features a neglected, rounded swimming pool matching the layout of the White residence."
+    ],
+    "author": "poalalaje",
+    "date": "2026-11-22",
+    "tags": [
+      "Hamlet",
+      "Reference",
+      "Missable"
+    ],
+    "source": "https://x.com/poalalaje/status/2124378163950064075",
+    "embed": "https://x.com/poalalaje/status/2124378163950064075",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2868,
+      -3343
+    ]
+  },
+  {
+    "id": "breaking-bad-vamonos-pest-tent-house",
+    "title": "Breaking Bad: Vamonos Pest Fumigation House",
+    "description": "Find a residential house in Capri completely wrapped in a yellow-and-green striped pest control tent.",
+    "content": [
+      "In the residential streets of eastern Capri (south of Tortoise Lake and roughly 350 meters from the pentagram warehouse), players can spot a single-story house completely encased in a massive green-and-yellow striped fumigation tent bearing \"Leonida Pest Control\" banners and poison warning signs.",
+      "The tented house is a direct homage to \"Vamonos Pest,\" the pest-control front used by Walter White and Jesse Pinkman in Breaking Bad Season 5 to set up concealed mobile meth labs inside fumigated suburban homes. You can even slip inside the tented house to loot cash stash bundles, though lingering in the toxic fumigation gas will steadily drain your health.",
+      "Parked right in the driveway outside the fumigation tent is a rare 1998 Declasse Bugstars Burrito van sporting the classic Los Santos \"Bugstars Pest Control\" livery from Grand Theft Auto V’s first heist (The Jewel Store Job), which registers to your Throwback Vehicles collection as soon as you climb inside."
+    ],
+    "author": "RockStationOnX",
+    "date": "2026-11-23",
+    "tags": [
+      "Capri",
+      "GTA V",
+      "Vehicle",
+      "Money",
+      "Reference"
+    ],
+    "source": "https://x.com/RockStationOnX/status/2124840080867008664",
+    "embed": "https://x.com/RockStationOnX/status/2124840080867008664",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6547,
+      -44
     ]
   }
 ]
