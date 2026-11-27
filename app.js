@@ -96,6 +96,7 @@ const AVATARS = {
   poalalaje: 'https://pbs.twimg.com/profile_images/1262799040502280193/xbZBwEL2_normal.jpg',
   rockstationonx: 'https://pbs.twimg.com/profile_images/2094141414460317699/gRmZJmWg_normal.jpg',
   alex_windforce: 'https://pbs.twimg.com/profile_images/1724786224706244608/g1SD_HBr_normal.jpg',
+  thehiddenoneac: 'https://pbs.twimg.com/profile_images/2084657776530206721/flxqODyb_normal.jpg',
   iancarlo295: 'https://pbs.twimg.com/profile_images/2018874936816111616/6k1h5-13_normal.jpg'
 };
 const pendingAvatars = {};

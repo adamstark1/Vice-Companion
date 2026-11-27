@@ -1542,5 +1542,88 @@
       -1650,
       5600
     ]
+  },
+  {
+    "id": "paranoid-pedestrian-sniper-shove-encounter",
+    "title": "Paranoid Pedestrian Sniper Laser & Shove Rescue",
+    "description": "Use the Shove prompt near the Vice-Dale Courthouse to push a ranting conspiracy pedestrian out of a sniper’s laser sight right before the shot rings out.",
+    "content": [
+      "Rather than happening to any random pedestrian anywhere on the map, this scripted world encounter triggers at a specific Vice City location: on the sidewalk beside a dumpster near the Vice-Dale Courthouse in Downtown Vice City. As you walk past the chain-link fence and highway overpass, a paranoid man in a blue striped hoodie calls you over asking for a dollar for the bus while frantically glancing around and warning that \"they\" are tracking him.",
+      "While he initially sounds like a rambling street conspiracy theorist, a bright red sniper laser dot suddenly appears on his chest from an undetectable rooftop shooter. If you simply stand still and listen, a high-caliber sniper shot rings out and kills him on the spot.",
+      "However, if you step close during his rant and press the Shove prompt the moment the laser sight locks onto him, Jason or Lucia pushes the man out of the line of fire a split second before the bullet strikes the pavement. Saving or looting him rewards you with two mysterious investigation clues tied to an ongoing island mystery: a one-way Ferry Ticket between Dalton Island and Waxman Island, and a crumpled diagram depicting a strange circular symbol."
+    ],
+    "author": "TheHiddenOneAC",
+    "date": "2026-11-22",
+    "tags": [
+      "Vice City",
+      "Secret Quest",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/TheHiddenOneAC/status/2124314554838446454",
+    "embed": "https://x.com/TheHiddenOneAC/status/2124314554838446454",
+    "addedBy": "AdamStark",
+    "pos": [
+      -643,
+      376
+    ]
+  },
+  {
+    "id": "saw-couch-trap-hyde-island",
+    "title": "SAW Bomb-Collar Trap & Couch Kidnapping (Hyde Island)",
+    "description": "Help a woman with an injured wrist lift a couch into a pickup truck in Vice City to wake up on Hyde Island locked in a SAW-style explosive bomb collar.",
+    "content": [
+      "While exploring Vice City alone as either Jason or Lucia, you can encounter a woman standing beside a pickup truck with an injured wrist who politely asks for your help lifting a couch into the truck bed—a chilling reference to serial killer Ted Bundy’s real-life couch ruse and Buffalo Bill’s abduction scene in The Silence of the Lambs. Accepting her request and lifting the sofa leaves your character vulnerable as an unseen assailant jabs a tranquilizer syringe into your neck from behind (players can also trigger the scenario directly by boating to the western docks of Hyde Island at the far northern edge of Lummox County at night). Going together as a duo prevents the event from triggering, and the encounter is one-time only.",
+      "You regain consciousness stripped of all weapons and equipment inside a dimly lit shipping container bathed in red light, with a heavy metal bomb collar locked around your neck. A flickering CRT television switches on as a Jigsaw-inspired voice welcomes you to his \"natural selection\" hunting ground on Hyde Island, warning that stepping outside the safe zone or tampering with the lock will detonate the collar instantly.",
+      "Grab the Scorpio Nipper .38 revolver (loaded with just two bullets) from the table outside the container and move quietly between the island’s floodlit outposts to scavenge stronger firearms while avoiding the killer’s attack dog. Hunt down and eliminate the armored, night-vision-wearing stalker known as The Hunter to loot between $20,000 and $30,000 in cash alongside his one-of-a-kind camouflaged Island Poacher FF-50 .50 Cal heavy sniper rifle, then interact with the terminal inside the western boathouse to disarm the bomb collar and escape."
+    ],
+    "author": "DiscussingFilm",
+    "date": "2026-11-24",
+    "tags": [
+      "Vice City",
+      "Lummox County",
+      "Horror",
+      "Reference",
+      "Weapon",
+      "Money"
+    ],
+    "source": "https://x.com/DiscussingFilm/status/2125080152959049958",
+    "embed": "https://x.com/DiscussingFilm/status/2125080152959049958",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2756,
+      8831
+    ]
+  },
+  {
+    "id": "capri-corrupt-cops-kidnapping",
+    "title": "Capri Corrupt Cops Kidnapping & Dog Cage Escape",
+    "description": "Get arrested by the snobbish Capri Police Department in cheap clothes to get kidnapped to a secluded compound northwest of Tortoise Lake and locked in a dog kennel.",
+    "content": [
+      "In the wealthy enclave of Capri in Mariana County, the local Capri Police Department (CPD) enforces an unofficial \"dress code\" against outsiders. If you stroll around Downtown Capri and the Beacon Circle pavilion wearing cheap thrift-store clothes from Port Gellhorn—or intervene when two CPD officers are harassing a gold-painted street drummer—the officers will stop you, insult your appearance, and warn that you are now \"on their list.\"",
+      "Antagonize the officers during the dialogue exchange or commit a minor offense to gain a 1-star wanted level right in front of them, then keep your weapons holstered and surrender. Instead of triggering a standard \"Busted\" screen and respawning at a police station, a secret cutscene kicks off the hidden mission \"By Invitation Only\": the corrupt cops throw you into the back of their cruiser and drive you out to an isolated house northwest of Tortoise Lake at night.",
+      "You wake up stripped of your gear and locked inside an outdoor metal dog kennel alongside other kidnapped undesirables. Force open the cage latch, sneak into the compound to grab the keys and a Klose K17 pistol, free your fellow captives, and gun down the corrupt officers. Before escaping the property, recover your confiscated loadout and pop open the trunk of the parked police SUV to claim a unique gold-icon weapon: the CPD Moreland 850 tactical pump-action shotgun."
+    ],
+    "author": "TheHiddenOneAC",
+    "date": "2026-11-24",
+    "tags": [
+      "Capri",
+      "Secret Quest",
+      "Weapon"
+    ],
+    "source": "https://x.com/TheHiddenOneAC/status/2125118411264975324",
+    "embed": "https://x.com/TheHiddenOneAC/status/2125118411264975324",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6873,
+        273,
+        "Step 1: Downtown Capri / Beacon Circle Plaza — Antagonize the corrupt Capri police in cheap clothes and surrender to get arrested"
+      ],
+      [
+        -6799,
+        324,
+        "Step 2: Corrupt Cops’ Secluded Compound (NW of Tortoise Lake) — Escape the dog cage, free the captives & loot the gold CPD Moreland 850 shotgun from the SUV trunk"
+      ]
+    ]
   }
 ]
