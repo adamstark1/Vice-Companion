@@ -317,14 +317,14 @@ Promise.all(Object.keys(CATS).map(k =>
   fetch(`data/${k}.json?v=${Date.now()}`)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .catch(() => { failed.push(k); return []; })
-    .then(j => data[k] = j)
+    .then(j => data[k] = k === 'vehicles' ? [] : j)
 )).then(() => {
   const validIds = sanitizeIds([...foundSet]);
   foundSet.clear();
   validIds.forEach(id => foundSet.add(id));
   saveLocalFound();
   ['outfits', 'vehicles'].forEach(k => {
-    $('#l-' + k).innerHTML = data[k].map(i => card(k, i)).join('');
+    $('#l-' + k).innerHTML = '';
   });
   buildAZ();
   renderPosts();
