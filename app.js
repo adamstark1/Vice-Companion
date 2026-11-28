@@ -99,7 +99,8 @@ const AVATARS = {
   thehiddenoneac: 'https://pbs.twimg.com/profile_images/2084657776530206721/flxqODyb_normal.jpg',
   xzniko: 'https://pbs.twimg.com/profile_images/2124702957824585728/iC0ZqR0T_normal.jpg',
   ghbsmith: 'https://pbs.twimg.com/profile_images/1026613089339416579/bVEXUhQS_normal.jpg',
-  iancarlo295: 'https://pbs.twimg.com/profile_images/2018874936816111616/6k1h5-13_normal.jpg'
+  iancarlo295: 'https://pbs.twimg.com/profile_images/2018874936816111616/6k1h5-13_normal.jpg',
+  rehwaldgf: 'https://pbs.twimg.com/profile_images/2124916539832848384/XpSXuEOd_normal.jpg'
 };
 const pendingAvatars = {};
 

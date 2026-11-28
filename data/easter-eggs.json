@@ -1743,5 +1743,96 @@
         "Step 4: Andrew Node’s Mansion Garage (Savile Circle, Starfish Island) — Inspect the clone Replacement Spreadsheet PC & steal Andrew Node’s Truffade Thrax"
       ]
     ]
+  },
+  {
+    "id": "mount-kalaga-american-flag-fireworks",
+    "title": "Mount Kalaga American Flag & Fireworks",
+    "description": "Take the American flag from a hiker on the Mount Kalaga trail and plant it at the summit to trigger a secret cutscene.",
+    "content": [
+      "Head to Mount Kalaga National Park in Lummox County and drive up the mountain road to reach the trailhead east of Kalaga Lake. Continue up the ridge on foot; halfway along the path, you will cross paths with a group of hikers—one of whom is carrying an American flag. Take the flag from the hiker and continue your ascent toward the summit.",
+      "Carry the American flag all the way up to the highest bare rock peak of Mount Kalaga. Near the rocky ledge, you will spot a bald eagle perched overlooking the valley—walk up to the summit beside the eagle and press the prompt to plant the American flag into the ground.",
+      "Planting the flag triggers a secret cinematic cutscene as fireworks launch into the sky above the clouds from the mountaintop, and you receive a small cash reward once free roam resumes."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-30",
+    "tags": [
+      "Lummox County",
+      "Money"
+    ],
+    "source": "https://x.com/xGarbett/status/2127388984082907364",
+    "embed": "https://x.com/xGarbett/status/2127388984082907364",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -3368,
+        6606,
+        "Step 1: Mount Kalaga Trail — Climb the trail on foot and take the American flag from the running hiker"
+      ],
+      [
+        -3443,
+        6472,
+        "Step 2: Mount Kalaga Summit — Approach the bald eagle at the highest peak and plant the flag to trigger the cutscene"
+      ]
+    ]
+  },
+  {
+    "id": "tortoise-lake-sacrifice-ritual",
+    "title": "Tortoise Lake Sacrifice Ritual",
+    "description": "Knock out an NPC outside a ruined warehouse by Tortoise Lake and drop them on an indoor blood pentagram to trigger a demonic possession and +5% Cardio boost.",
+    "content": [
+      "On the northwestern edge of Tortoise Lake in Capri, players can uncover a hidden horror ritual inside a rundown waterfront warehouse. Scattered outside near the entrance are ominous bloodstains and a cryptic journal scrawled with the warning \"the only escape is to burn,\" hinting at how to survive what lies within.",
+      "Knock out a nearby NPC outside the building, pick up their body, and carry them inside to drop them onto the blood-drawn pentagram painted on the floor. Doing so immediately extinguishes the surrounding lights, ignites ritual candles around the circle, and causes whichever protagonist you are not currently controlling (Jason or Lucia) to start screaming for help from upstairs as a demonic possessed entity materializes on the ground floor.",
+      "Conventional bullets and explosives pass harmlessly through the entity, and getting too close forces your character into a fatal self-gunshot animation. To break the curse, grab one of the Molotov cocktails hidden in the upstairs drawers or the back-right crate downstairs (or ignite the nearby gas can beside the altar) and burn the possessed figure, clearing the hallucinations and permanently awarding a +5% Cardio Workout boost."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-20",
+    "tags": [
+      "Capri",
+      "Horror",
+      "Reference",
+      "Boost"
+    ],
+    "source": "https://x.com/xGarbett/status/2123740584930128319",
+    "embed": "https://x.com/xGarbett/status/2123740584930128319",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6615,
+      508
+    ]
+  },
+  {
+    "id": "bonnie-and-clyde-martha-lyle",
+    "title": "Bonnie & Clyde (Martha Washington & Lyle McKenzie)",
+    "description": "Uncover the 1964 Leonida Lovebirds hideouts in Lummox County to claim Martha's 1922 Pistol, Lyle's H&L .38 Revolver, a collectible card, and Martha's custom Vamos.",
+    "content": [
+      "Deep in the woods of northern Lummox County, Rockstar pays direct homage to outlaws Bonnie Parker and Clyde Barrow with the tragic 1964 tale of the \"Leonida Lovebirds,\" Martha Washington and Lyle McKenzie. Begin north of Moreau off Rockledge Road at the Outlaw's Cabin, where you can scan the site with the WAiNK app and read the bronze historical plaque commemorating Officers Daniel Corman (29) and Chris Deponte (34), who lost their lives there on September 4, 1964.",
+      "Because the cabin's front entrance is caved in, circle behind to the southeastern cellar stairs, climb the interior stairs back up into the main room, and search the fireplace chimney to drop Martha's unique 1922 Pistol alongside $500 in cash and the Brianna Blue (Pink) collectible card. Next, follow Rockledge Road westward toward Bonanza to locate a hidden abandoned shed harboring the couple's custom getaway muscle car, the Declasse Martha's Vamos.",
+      "Before climbing into the driver's seat, driving away, or registering the Vamos at a garage, be sure to pop open the trunk first—inside lies Lyle's H&L .38 Revolver alongside their scrapbook, which becomes permanently missable if you take the car too early. Keeping Declasse Martha's Vamos also unlocks the \"Cataclysm\" cheat."
+    ],
+    "author": "rehwaldgf",
+    "date": "2026-11-25",
+    "tags": [
+      "Lummox County",
+      "Reference",
+      "Weapon",
+      "Vehicle",
+      "Money",
+      "Missable"
+    ],
+    "source": "https://x.com/rehwaldgf/status/2125427254281031703",
+    "embed": "https://x.com/rehwaldgf/status/2125427254281031703",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -3561,
+        8142,
+        "Step 1: Outlaw's Cabin (North of Moreau, off Rockledge Rd) — Scan WAiNK landmark, read 1964 plaque, enter SE cellar for Martha's 1922 Pistol, $500 & Brianna Blue (Pink) card"
+      ],
+      [
+        -3994,
+        8288,
+        "Step 2: Abandoned Shed (Bonanza, off Rockledge Rd) — Open trunk for Lyle's H&L .38 Revolver & scrapbook before taking Declasse Martha's Vamos"
+      ]
+    ]
   }
 ]
