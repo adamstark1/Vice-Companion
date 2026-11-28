@@ -44,7 +44,7 @@ const MAP_RANGES = {
 const PAGE_SIZE = 10;
 const PROF_INIT_SIZE = 3;
 const data = {}, layers = {}, markers = {}, overviewMarkers = {};
-const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE };
+const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false };
 let map, focusLayer, revealObserver;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
 const foundSet = loadFoundSet();
@@ -822,7 +822,7 @@ function createLeonidaTileLayer() {
     }
   });
 
-  return new LeonidaTiles(MAP_TILE_URL, {
+  const layer = new LeonidaTiles(MAP_TILE_URL, {
     tileSize: 128,
     minZoom: 0,
     maxZoom: 6,
@@ -830,6 +830,42 @@ function createLeonidaTileLayer() {
     noWrap: true,
     keepBuffer: 2,
     updateWhenZooming: false
+  });
+
+  layer.on('tileerror', e => {
+    const tile = e.tile;
+    if (!tile || !tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
+    const tries = Number(tile.dataset.retry || 0);
+    if (tries >= 3) return;
+    tile.dataset.retry = String(tries + 1);
+    const baseSrc = tile.dataset.origSrc || tile.src;
+    tile.dataset.origSrc = baseSrc;
+    const delay = tries === 0 ? 350 : tries === 1 ? 1000 : 2200;
+    setTimeout(() => {
+      if (!tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
+      tile.src = tries === 2
+        ? baseSrc.replace('https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/', 'https://raw.githubusercontent.com/rolux/gtadb.org/main/')
+        : `${baseSrc}${baseSrc.includes('?') ? '&' : '?'}r=${tries + 1}`;
+    }, delay);
+  });
+
+  return layer;
+}
+
+function syncMapCategoryLayers() {
+  if (!map) return;
+  Object.keys(CATS).forEach(k => {
+    if (!layers[k] || !data[k]) return;
+    layers[k].clearLayers();
+    data[k].filter(hasPos).forEach(i => {
+      const key = `${k}:${i.id}`;
+      const itemMarkers = markers[key] || [];
+      if (state.subSteps && itemMarkers.length > 1) {
+        itemMarkers.forEach(m => layers[k].addLayer(m));
+      } else if (overviewMarkers[key]) {
+        layers[k].addLayer(overviewMarkers[key]);
+      }
+    });
   });
 }
 
@@ -888,12 +924,29 @@ function initMap(focus) {
     });
     $('#filters').innerHTML = Object.entries(CATS).map(([k, c]) =>
       `<button class="on" data-k="${k}" style="--c:${c.color}">${c.label}</button>`).join('') +
+      `<button id="toggle-substeps" class="${state.subSteps ? 'on' : ''}" style="--c:#a855f7">Sub-steps</button>` +
       `<button class="show-all-pins" id="show-all-pins" hidden>Show all pins</button>`;
     $('#filters').onclick = e => {
       const b = e.target.closest('button');
       if (!b) return;
       if (b.id === 'show-all-pins') {
         location.hash = '#/map';
+        return;
+      }
+      if (b.id === 'toggle-substeps') {
+        state.subSteps = b.classList.toggle('on');
+        map.closePopup();
+        if (focusLayer && focusLayer.getLayers().length) {
+          focusLayer.clearLayers();
+          const showAllBtn = $('#show-all-pins');
+          if (showAllBtn) showAllBtn.hidden = true;
+          Object.keys(CATS).forEach(k => {
+            if (!map.hasLayer(layers[k])) map.addLayer(layers[k]);
+            const btn = $(`#filters button[data-k="${k}"]`);
+            if (btn) btn.classList.add('on');
+          });
+        }
+        syncMapCategoryLayers();
         return;
       }
       if (focusLayer) {
@@ -946,6 +999,9 @@ function initMap(focus) {
       const btn = $(`#filters button[data-k="${k}"]`);
       if (btn) btn.classList.add('on');
     });
+    syncMapCategoryLayers();
+    const subBtn = $('#toggle-substeps');
+    if (subBtn) subBtn.classList.toggle('on', state.subSteps);
     setDefaultMapView();
   }
 }

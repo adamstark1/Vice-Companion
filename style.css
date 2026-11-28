@@ -45,7 +45,6 @@ h2{margin:0 0 2rem;font-size:clamp(2.4rem,7vw,4.5rem);line-height:1}
 #filters .show-all-pins{opacity:1;border-color:var(--pink);color:var(--pink)}
 #filters .show-all-pins:hover{background:rgba(255,79,163,.15)}
 #map{position:relative;z-index:1;height:calc(100svh - 11rem);min-height:26rem;border:1px solid var(--line);border-radius:4px;background:#2f90b0}
-.leaflet-tile{will-change:transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .pin i{display:block;width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 4px rgba(255,255,255,.15);transition:background .2s,box-shadow .2s}
 .pin.pin-found i{box-shadow:0 0 0 4px rgba(37,244,154,.35),0 0 12px rgba(37,244,154,.6)}
 .pin-num{position:absolute;top:-7px;right:-9px;min-width:15px;height:15px;padding:0 3px;border-radius:99px;background:#09050f;border:1.5px solid var(--c,#ff4fa3);color:#fff;font:700 9px/12px Inter,sans-serif;display:grid;place-items:center;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.6)}
