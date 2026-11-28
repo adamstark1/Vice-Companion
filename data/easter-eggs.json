@@ -105,13 +105,14 @@
     "content": [
       "Directly across the street from Jason Duval's starting safehouse in Key Lento, a missable Chapter 1 neighborhood yard sale takes place outside Ms. Sharleen's house, marked by roadside signs and balloons.",
       "Lounging right in front of her lawn chair is Gary the Gator, a docile alligator sporting a miniature cowboy hat. Locking onto him gives prompts to say 'Hey Gary', brush him off, or pet him—which refills Jason's Focus meter just like petting a dog or cat, while Ms. Sharleen jokes that Gary still thinks the round sunglasses on her table belong to him.",
-      "Players can also pick up exclusive yard-sale clothing like the 'Gator Howling Moon' T-shirt. Be careful not to start a fight or harm Gary, however: causing chaos at the yard sale bursts open the nearby storage shed and unleashes Becky, a much larger and deadlier alligator."
+      "Players can also pick up exclusive yard-sale clothing like the 'Gator Howling Moon' T-shirt. There is even a second alligator locked inside the house's garage: if you open the garage door—or start a fight and harm Gary or Ms. Sharleen at the yard sale—the garage bursts open and unleashes Becky, a much larger and deadlier alligator that immediately attacks."
     ],
     "author": "ecto_fun",
     "date": "2026-11-19",
     "tags": [
       "Key Lento",
-      "Clothing"
+      "Clothing",
+      "Missable"
     ],
     "source": "https://x.com/ecto_fun/status/2124229532378898627",
     "embed": "https://x.com/ecto_fun/status/2124229532378898627",
@@ -334,25 +335,34 @@
   },
   {
     "id": "fatal-incursion-memorial",
-    "title": "Fatal Incursion Memorial",
-    "description": "Head to the beachside park at the southwestern tip of Key Lento to find a candlelit clown shrine dedicated to the ill-fated band Fatal Incursion.",
+    "title": "Fatal Incursion Memorial & Sunken Jet Wreck",
+    "description": "Visit the candlelit Fatal Incursion clown shrine at the southwestern tip of Key Lento, then dive offshore into their sunken private jet wreck to recover a glowing meteorite fragment.",
     "content": [
-      "At the very southwestern tip of Key Lento in Mariana County, players can find a bizarre seaside shrine known as the Fatal Incursion Plaque. To reach it, follow Surfside Drive all the way southwest past the Key Lento Marina, the local barber shop, and the Barnacle Beauties salon until the road ends at a small beachside park overlooking the ocean. Situated right by the water's edge is a memorial monument adorned with candles and clown-themed tribute statues.",
-      "The plaque pays tribute to Fatal Incursion, an in-universe heavy metal and horrorcore duo that parodies the Insane Clown Posse and is idolized by the Fooliganz gang (led by Dax and associated with Wade Hebert in Grand Theft Auto V and GTA Online: Los Santos Drug Wars, which featured a mission titled \"Fatal Incursion\"). According to the lore inscription on the monument, the band members met an untimely demise following a tragic plane crash and a bizarre \"boofing accident\" off the Leonida Keys.",
-      "In addition to being a deep-cut Rockstar lore callback, the Fatal Incursion Memorial counts as one of Leonida's 23 scannable WAiNK Sculptures required for 100% completion and the \"You WAiNKer!\" trophy. Hold Up on the D-Pad near the monument to pull out your phone, open the WAiNK app, and scan the plaque. Keen explorers can also dive offshore from Key Lento to explore the sunken fuselage of the Fatal Incursion jet wreck, where Meteorite Fragment #1 rests on a passenger seat."
+      "At the very southwestern tip of Key Lento in Mariana County, near the base of the Route 1 stone bridge, players can find a bizarre seaside shrine known as the Fatal Incursion Plaque. Follow Surfside Drive southwest past the Key Lento Marina, the local barber shop, and the Barnacle Beauties salon until the road ends at a small coastal viewpoint overlooking the Leonida Strait, where the Fooligan Society of Leonida erected a bronze memorial plaque surrounded by candles, flowers, and clown-themed tribute statues. Hold Up on the D-Pad and scan the monument with the WAiNK app to log one of the 23 WAiNK Sculptures required for 100% completion and the \"You WAiNKer!\" trophy.",
+      "The monument pays tribute to Fatal Incursion, an in-universe horrorcore and heavy metal clown duo that parodies the Insane Clown Posse and is idolized by Dax, Wade Hebert, and the Fooliganz gang from Grand Theft Auto V and GTA Online: Los Santos Drug Wars (which featured a mission titled \"Fatal Incursion\"). According to the bronze inscription, the band members perished when their private jet crashed into the Leonida Strait on the way to a concert following a bizarre mid-flight \"boofing accident.\"",
+      "Rather than just being flavour text on the plaque, the band's crashed aircraft actually rests on the ocean floor directly south-southeast offshore from the memorial. Equip scuba gear or take a boat out into the Leonida Strait and dive down to discover the sunken Fatal Incursion private jet buried nose-first in the seabed (counting toward Leonida's 33 Underwater Discoveries). Swimming inside the broken main passenger cabin reveals a glowing red rock sitting right on one of the passenger seats—Meteorite Fragment #1 (Jet Dive Site)—which you can collect and sell to treasure hunter Captain Kenton in Key Lento."
     ],
     "author": "GTABase",
     "date": "2026-11-20",
     "tags": [
       "Key Lento",
-      "Reference"
+      "Reference",
+      "Money"
     ],
     "source": "https://x.com/GTABase/status/2123178732827394217",
     "embed": "https://x.com/GTABase/status/2123178732827394217",
     "addedBy": "AdamStark",
     "pos": [
-      -2680,
-      -5950
+      [
+        -3393,
+        -6849,
+        "1. Fatal Incursion Memorial Plaque (SW Key Lento) — Scan the Fooligan Society shrine with the WAiNK app"
+      ],
+      [
+        -3311,
+        -7947,
+        "2. Sunken Fatal Incursion Jet Wreck & Meteorite Fragment #1 — Dive into the broken fuselage to collect the glowing meteorite on the passenger seat"
+      ]
     ]
   },
   {
@@ -402,8 +412,16 @@
     "embed": "https://x.com/mislead/status/2123990457608995022",
     "addedBy": "AdamStark",
     "pos": [
-      -850,
-      -980
+      [
+        -992,
+        -4032,
+        "Step 1: Public Restroom #NOFLUSHERS Poster (Corsair Key) — Scan the QR code with the WAiNK app & reply \"TRUTH\""
+      ],
+      [
+        -1215,
+        -1219,
+        "Step 2: Frank’s Waffles (Tequesta, Vice City) — Meet Dr. Merle after dark with passcode 00-00-02 to start \"The Final Flush\""
+      ]
     ]
   },
   {
@@ -419,7 +437,8 @@
     "date": "2026-11-20",
     "tags": [
       "Vice City",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/viztur/status/2123379147397587245",
     "embed": "https://x.com/viztur/status/2123379147397587245",
@@ -491,7 +510,8 @@
     "tags": [
       "Key Lento",
       "GTA V",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/ASexyBiscuit/status/2123469762369892782",
     "embed": "https://x.com/ASexyBiscuit/status/2123469762369892782",
@@ -561,7 +581,8 @@
     "author": "Pirat_Nation",
     "date": "2026-11-20",
     "tags": [
-      "Vice City"
+      "Vice City",
+      "Missable"
     ],
     "source": "https://x.com/Pirat_Nation/status/2123580880706793562",
     "embed": "https://x.com/Pirat_Nation/status/2123580880706793562",
@@ -607,7 +628,8 @@
     "date": "2026-11-19",
     "tags": [
       "Key Lento",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/DogManX31/status/2123317230544769175",
     "embed": "https://x.com/DogManX31/status/2123317230544769175",
@@ -719,7 +741,7 @@
     "description": "Visit the waterfront Trinity Apartments on Washington Island in Vice Beach to find a recreation of Dexter Morgan's Miami condo.",
     "content": [
       "On the northern waterfront of Washington Island in Vice Beach—tucked right between the Pay 'n' Spray and the Top Fun Drones shop—stands a pale-blue, two-story courtyard condo complex named Trinity Apartments. The building is a faithful 1:1 recreation of the real-life Bay Harbor Club in Miami Beach that served as Dexter Morgan's home in Showtime's hit series Dexter, while its in-game name nods to Season 4 villain Arthur Mitchell, the Trinity Killer.",
-      "Climbing the southern spiral staircase and walking down the second-floor exterior balcony leads to Dexter's corner unit overlooking the water. Although the blue front door is locked, players can spot the exact window air-conditioning unit where Dexter hid his wooden box of trophies, and climbing the rear ladder to the roof reveals his signature kill kit laid out: M99 syringes, a butcher knife, rope, duct tape, gloves, and a duffel bag.",
+      "Climbing the southern spiral staircase and walking down the second-floor exterior balcony leads to Dexter's corner unit overlooking the water. Although the blue front door is locked, players can spot the exact window air-conditioning unit where Dexter hid his wooden box of trophies, and climbing the rear ladder to the roof reveals his signature kill kit laid out: M99 syringes, a butcher knife, rope, duct tape, gloves, and a duffel bag, along with a collectible card (plus cash and a Knife) tucked inside the yellow toolbox on the roof.",
       "Down at the private dock directly behind Trinity Apartments sits a white fishing boat with twin outboard motors (a Lure Predator L35P) modeled after Dexter's vessel, the Slice of Life, which you can steal and pilot out into the Atlantic."
     ],
     "author": "Dexerto",
@@ -776,7 +798,8 @@
       "Key Lento",
       "Waning Sands",
       "GTA V",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/Wilh_Flashito/status/2123482490094682208",
     "embed": "https://x.com/Wilh_Flashito/status/2123482490094682208",
@@ -920,7 +943,8 @@
     "date": "2026-11-20",
     "tags": [
       "Vice City",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/DiscussingFilm/status/2123840468672815168",
     "embed": "https://x.com/DiscussingFilm/status/2123840468672815168",
@@ -1106,7 +1130,8 @@
     "tags": [
       "Vice City",
       "Vehicle",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/SicklyTheNinJa/status/2124169716734320804",
     "embed": "https://x.com/SicklyTheNinJa/status/2124169716734320804",
@@ -1263,7 +1288,8 @@
     "date": "2026-11-19",
     "tags": [
       "Vice City",
-      "Reference"
+      "Reference",
+      "Missable"
     ],
     "source": "https://x.com/Kotaku/status/2123477895687385096",
     "embed": "https://x.com/Kotaku/status/2123477895687385096",
