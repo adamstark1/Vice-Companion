@@ -127,10 +127,12 @@ footer p{margin:.9rem 0 0}
 .embed{max-width:34.375rem;margin:1.5rem 0}
 .embed blockquote{margin:0}
 .embed a{color:var(--pink);font-weight:600}
+.embed-yt{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;border:1px solid var(--line);background:#000}
+.embed-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--panel)}
 .meta .by{color:#b9b0c9;font-weight:500}
 .posts{display:flex;flex-direction:column;gap:.75rem;max-width:52rem}
-.post{display:flex;gap:1.5rem;padding:1.4rem 1.5rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:2px;transition:border-color .2s,background .2s,box-shadow .2s}
+.post{display:flex;gap:1.5rem;padding:1.4rem 1.5rem;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:2px;scroll-margin-top:6.5rem;transition:border-color .2s,background .2s,box-shadow .2s}
 .post:hover{border-color:var(--pink);background:#1b0d2b}
 .post.is-found{border-color:rgba(37,244,154,.55);border-left:3px solid var(--green);box-shadow:inset 0 0 0 1px rgba(37,244,154,.12)}
 .post.is-found:hover{border-color:var(--green);background:#111f1b}

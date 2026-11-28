@@ -44,7 +44,7 @@ const MAP_RANGES = {
 const PAGE_SIZE = 10;
 const PROF_INIT_SIZE = 3;
 const data = {}, layers = {}, markers = {}, overviewMarkers = {};
-const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false };
+const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false, returnId: '' };
 let map, focusLayer, revealObserver;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
 const foundSet = loadFoundSet();
@@ -342,6 +342,9 @@ Promise.all(Object.keys(CATS).map(k =>
   route();
 });
 addEventListener('hashchange', route);
+document.addEventListener('click', e => {
+  if (e.target.closest('a[href="#/easter-eggs"]:not(.back)')) state.returnId = '';
+});
 
 const first = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '')[0].toUpperCase();
 
@@ -388,7 +391,7 @@ function post(i, extraClass = '', delay = 0) {
   const isFound = foundSet.has(i.id);
   const cls = ['post', isFound ? 'is-found' : '', extraClass].filter(Boolean).join(' ');
   const style = delay ? ` style="--d:${delay}s"` : '';
-  return `<a class="${cls}" href="#/easter-eggs/${i.id}"${style}>
+  return `<a class="${cls}" href="#/easter-eggs/${i.id}" data-id="${i.id}"${style}>
     <div class="post-main"><h3>${i.title}</h3><p>${i.description || ''}</p>${tags(i)}${meta(i)}</div>
     ${i.image ? `<img src="${i.image}" alt="" loading="lazy">` : ''}
     <span class="go">→</span></a>`;
@@ -452,9 +455,9 @@ function buildAZ() {
   }
 }
 
-function renderPosts() {
+function getFilteredEE() {
   const allEE = data['easter-eggs'] || [];
-  const list = allEE
+  return allEE
     .filter(i => {
       const isFound = foundSet.has(i.id);
       const matchLetter = !state.letter || first(i.title) === state.letter;
@@ -464,6 +467,11 @@ function renderPosts() {
       return matchLetter && matchQ;
     })
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+}
+
+function renderPosts() {
+  const allEE = data['easter-eggs'] || [];
+  const list = getFilteredEE();
   const visible = list.slice(0, state.limit);
   const foundTotal = allEE.filter(i => foundSet.has(i.id)).length;
   $('#count').textContent = `Showing ${visible.length} of ${list.length} ${list.length === 1 ? 'post' : 'posts'} · ${foundTotal} / ${allEE.length} found`;
@@ -473,6 +481,31 @@ function renderPosts() {
     moreBtn.hidden = list.length <= visible.length;
     moreBtn.textContent = 'Show more';
   }
+}
+
+function restoreEasterEggScroll() {
+  const targetId = state.returnId;
+  if (!targetId) return false;
+  state.returnId = '';
+  let list = getFilteredEE();
+  let idx = list.findIndex(x => x.id === targetId);
+  if (idx === -1 && (state.letter || state.q)) {
+    state.letter = '';
+    state.q = '';
+    const qEl = $('#q');
+    if (qEl) qEl.value = '';
+    document.querySelectorAll('#az button').forEach(x => x.classList.toggle('on', x.dataset.l === ''));
+    list = getFilteredEE();
+    idx = list.findIndex(x => x.id === targetId);
+  }
+  if (idx === -1) return false;
+  const needed = Math.ceil((idx + 1) / PAGE_SIZE) * PAGE_SIZE;
+  state.limit = Math.max(state.limit, needed);
+  renderPosts();
+  const el = document.querySelector(`#l-easter-eggs .post[data-id="${targetId}"]`);
+  if (!el) return false;
+  el.scrollIntoView({ behavior: 'instant', block: 'center' });
+  return true;
 }
 
 function renderHome() {
@@ -602,6 +635,10 @@ function renderProfile() {
 }
 
 function embed(u) {
+  const yt = (u || '').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+  if (yt) {
+    return `<div class="embed embed-yt"><iframe src="https://www.youtube.com/embed/${yt[1]}" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
+  }
   const m = (u || '').match(/(?:x|twitter)\.com\/([^/]+)\/status\/(\d+)/);
   if (!m) return '';
   const href = `https://x.com/${m[1]}/status/${m[2]}?ref_src=twsrc%5Etfw`;
@@ -621,11 +658,15 @@ function loadTweets() {
 
 function showThread(id) {
   const list = data['easter-eggs'];
-  if (!list) return;
-  const i = list.find(x => x.id === id);
+  if (!list) return false;
+  const i = id ? list.find(x => x.id === id) : null;
   $('#ee-list').hidden = !!i;
   $('#ee-thread').hidden = !i;
-  if (!i) return;
+  if (!i) {
+    $('#ee-thread').innerHTML = '';
+    return restoreEasterEggScroll();
+  }
+  state.returnId = i.id;
   const paras = (Array.isArray(i.content) ? i.content : [i.description || '']).map(p => `<p>${p}</p>`).join('');
   const pts = getPoints(i.pos);
   const isFound = foundSet.has(i.id);
@@ -675,7 +716,8 @@ function showThread(id) {
       if (tBox) tBox.innerHTML = tags(i);
     };
   }
-  if (i.embed) loadTweets();
+  if (/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(i.embed || '')) loadTweets();
+  return false;
 }
 
 function updateSubmitLink(page) {
@@ -737,13 +779,16 @@ function route() {
   if (btn && nav) { btn.classList.remove('open'); nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
   document.title = PAGE_TITLES[page] ? `${PAGE_TITLES[page]} | Vice Companion` : 'Vice Companion';
   updateSubmitLink(page);
+  let handledScroll = false;
+  if (page !== 'easter-eggs') state.returnId = '';
   if (page === 'home') initScrollAnimations();
-  if (page === 'easter-eggs') showThread(arg);
+  if (page === 'easter-eggs') handledScroll = showThread(arg);
   if (page === 'profile') {
     state.profLimit = PROF_INIT_SIZE;
     renderProfile();
   }
-  if (page === 'map') { if (data['easter-eggs']) initMap(arg); } else scrollTo(0, 0);
+  if (page === 'map') { if (data['easter-eggs']) initMap(arg); }
+  else if (!handledScroll) scrollTo(0, 0);
 }
 
 function setDefaultMapView() {
