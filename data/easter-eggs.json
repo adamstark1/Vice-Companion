@@ -1834,5 +1834,99 @@
         "Step 2: Abandoned Shed (Bonanza, off Rockledge Rd) — Open trunk for Lyle's H&L .38 Revolver & scrapbook before taking Declasse Martha's Vamos"
       ]
     ]
+  },
+  {
+    "id": "righteous-slaughter-overkill-michael-jimmy",
+    "title": "Righteous Slaughter: Overkill Poster (Michael & Jimmy De Santa)",
+    "description": "Inspect the Righteous Slaughter: Overkill movie poster at the Spire Theatre in Little Cuba to spot Michael and Jimmy De Santa credited as producers.",
+    "content": [
+      "Displayed outside the historic Spire Theatre along NW 4th Avenue in Little Cuba, Vice City (right next to Yasmani's Vape & Smoke Shop), is a promotional poster for a big-screen adaptation of the in-universe shooter franchise: \"Righteous Slaughter: Overkill.\"",
+      "Zooming in on the fine-print billing block at the bottom of the poster reveals a major GTA V continuity Easter Egg credited first by CaptainGlack: both Michael De Santa and his son Jimmy De Santa are listed as producers on the film, confirming Michael survived the events of Grand Theft Auto V and followed through on his dream career alongside Solomon Richards in movie production.",
+      "Players visiting the Spire Theatre can also tie the cameo into other returning Los Santos nods—Jimmy himself can be found working in Vice City at Jack of Hearts—and check the theater's interior hallway office to pick up the Julian Cruz Gold collectible card."
+    ],
+    "author": "CaptainGlack",
+    "date": "2026-11-25",
+    "tags": [
+      "Vice City",
+      "GTA V",
+      "Movie",
+      "Reference"
+    ],
+    "source": "https://x.com/CaptainGlack/status/2125406474092552239",
+    "embed": "https://x.com/CaptainGlack/status/2125406474092552239",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1226,
+      66
+    ]
+  },
+  {
+    "id": "the-vault-radio-secret-station",
+    "title": "The Vault Radio Secret Station",
+    "description": "Scan the pink gas-mask poster inside The Vault nightclub in Downtown Vice City with the WAiNK app to unlock the hidden 24-track Vault Radio station.",
+    "content": [
+      "Tucked on NW 7th Street in Downtown Vice City—just one block west of the Nine1Nine nightclub—sits The Vault, an underground electronic music club that hides an entire unlockable radio station required for 100% completion (Unique Playlists).",
+      "Walk inside The Vault, head up the glowing entrance stairs past the reception desk and ATM, and pull out your smartphone's WAiNK app to scan the pink gas-mask \"The Vault\" flyer pinned on the wall (there are three scannable Vault Radio posters placed around the club interior).",
+      "Scanning any of the posters permanently unlocks \"The Vault Radio\" on your vehicle radio dial, a secret 24-track underground electronic playlist hosted by DJ Pretzel."
+    ],
+    "author": "MortisWes",
+    "date": "2026-11-24",
+    "tags": [
+      "Vice City",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/MortisWes/status/2125280962657284528",
+    "embed": "https://x.com/MortisWes/status/2125280962657284528",
+    "addedBy": "AdamStark",
+    "pos": [
+      -774,
+      461
+    ]
+  },
+  {
+    "id": "peekhole-michaels-house-stripper",
+    "title": "Peekhole Photo in Michael De Santa's Bedroom",
+    "description": "Spot an open in-world office monitor displaying a Peekhole.com/VavaVice profile where a GTA V stripper poses inside Michael De Santa's Los Santos bedroom.",
+    "content": [
+      "Unlike in Grand Theft Auto V, players cannot freely browse websites like Peekhole or EyeFind on their smartphone in GTA 6, meaning internet gags only appear on pre-opened desktop monitors inside enterable world interiors. One remarkable monitor discovered by CaptainGlack displays the URL Peekhole.com/VavaVice next to an open EyeFind browser tab.",
+      "The page belongs to creator \"Some Lady\" (@SomeLady, 234K subscribers) and features a photo of one of the Vanilla Unicorn strippers from GTA V posing indoors. Looking closely at the background architecture confirms she is standing directly in front of the distinctive stained-glass arched doorway inside Michael De Santa's Rockford Hills bedroom in Los Santos.",
+      "While the exact building coordinates in Leonida have not yet been pinpointed by the community, clues outside the office window show ground-level double railroad tracks with a red-and-white crossing arm beside a palm tree and a steel-truss drawbridge over a waterfront canal with a cargo barge."
+    ],
+    "author": "CaptainGlack",
+    "date": "2026-11-25",
+    "tags": [
+      "GTA V",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/CaptainGlack/status/2125585842412671168",
+    "embed": "https://x.com/CaptainGlack/status/2125585842412671168",
+    "addedBy": "AdamStark",
+    "pos": []
+  },
+  {
+    "id": "trolley-car-reefs-saint-denis-tram",
+    "title": "Trolley Car Reefs (Saint Denis Streetcar Model)",
+    "description": "Dive west of Key Lento to inspect three sunken vintage streetcars whose 3D models match the Saint Denis trolley from Red Dead Redemption 2.",
+    "content": [
+      "Out in the coastal waters west of Key Lento—between Mile Zero and Key Lento just beside a small crescent islet—rests \"Trolley Car Reefs,\" one of Leonida's 33 Underwater Discoveries. Beneath the waves lie three coral-encrusted vintage streetcar wrecks deliberately sunk to form an artificial reef.",
+      "Side-by-side comparisons confirm that the streetcar husks share the exact window framing, arched roofline, curved railings, and front chassis silhouette of the iconic Saint Denis trolley from Red Dead Redemption 2, sparking widespread excitement among fans that Rockstar reused or paid homage to the 1899 tram asset.",
+      "It is worth noting the nuance, however: heavy rust and marine growth have stripped away all exterior paint and legible \"Saint Denis\" signage, and sinking retired streetcars for artificial reefs is also a real-world practice—making the shared RDR2 asset geometry authentic while leaving a strict in-universe lore connection unconfirmed."
+    ],
+    "author": "TheRealZephryss",
+    "date": "2026-11-25",
+    "tags": [
+      "Key Lento",
+      "RDR2",
+      "Red Dead",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/TheRealZephryss/status/2125465838832750993",
+    "embed": "https://x.com/TheRealZephryss/status/2125465838832750993",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3120,
+      -5720
+    ]
   }
 ]

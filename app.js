@@ -100,7 +100,10 @@ const AVATARS = {
   xzniko: 'https://pbs.twimg.com/profile_images/2124702957824585728/iC0ZqR0T_normal.jpg',
   ghbsmith: 'https://pbs.twimg.com/profile_images/1026613089339416579/bVEXUhQS_normal.jpg',
   iancarlo295: 'https://pbs.twimg.com/profile_images/2018874936816111616/6k1h5-13_normal.jpg',
-  rehwaldgf: 'https://pbs.twimg.com/profile_images/2124916539832848384/XpSXuEOd_normal.jpg'
+  captainglack: 'https://pbs.twimg.com/profile_images/2061668222454108160/FnZPnfeK_normal.jpg',
+  mortiswes: 'https://pbs.twimg.com/profile_images/1663302317108600845/JqxwjHIK_normal.jpg',
+  rehwaldgf: 'https://pbs.twimg.com/profile_images/2124916539832848384/XpSXuEOd_normal.jpg',
+  therealzephryss: 'https://pbs.twimg.com/profile_images/1837460123687522304/O-KlqUGv_normal.jpg'
 };
 const pendingAvatars = {};
 
