@@ -2218,5 +2218,78 @@
       -4529,
       2691
     ]
+  },
+  {
+    "id": "in-the-tall-grass-belville",
+    "title": "In The Tall Grass",
+    "description": "Walk into the sugar cane fields north of Belville in the dead of night to be stalked by an unseen child's voice inspired by Stephen King's 'In the Tall Grass.'",
+    "content": [
+      "Directly north of Belville in Leonard County—across the highway between Ambrosia and Waning Sands—dense rows of towering sugar cane hide one of GTA 6's eerie nocturnal horror encounters, showcased on X by xzniko.",
+      "Park along the dirt track bordering the cane fields at night (listed on maps between 11:00 PM and 4:00 AM, most reliably triggered around 1:50–4:30 AM with your radio turned down and flashlight out). As you push deeper into the stalks, an unseen child's voice cries out for help ('Hey, lady! Over here!', 'Come quickly!') while constantly shifting direction whenever you approach.",
+      "Keep wandering through the cane and the voice turns menacing ('Behind you!', 'Can you hear me? ... I know you can.', 'Don't look. Don't move.'), culminating in a scream and 'It's too late!' No physical NPC ever spawns and there is no item reward—just a chilling audio homage to Stephen King and Joe Hill's 2012 horror novella In the Tall Grass."
+    ],
+    "author": "xzniko",
+    "date": "2026-11-27",
+    "tags": [
+      "Belville",
+      "Horror",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xzniko/status/2126281532738547871",
+    "embed": "https://x.com/xzniko/status/2126281532738547871",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1660,
+      3360
+    ]
+  },
+  {
+    "id": "leviathan-sea-monster-skeleton",
+    "title": "Leviathan Sea Monster Skeleton",
+    "description": "Dive down to the deep seabed west of Bobcat Key in Mariana County to discover the colossal fossilized skeleton of a toothed sea monster.",
+    "content": [
+      "Deep on the ocean floor west of Bobcat Key in Mariana County—pinpointed at [-7472, -2833] by Radomski36368—rests the gargantuan skeletal remains of an unknown marine beast widely dubbed the 'Leviathan.'",
+      "Featuring a massive fanged skull, sweeping ribcage, and a sprawling spine along the sandy trench, the site is officially tracked as 'Aquatic Bones' (and nearby 'Bobcat Key Carcass') toward Leonida's 33 Underwater Discoveries for 100% completion.",
+      "Like the Kraken sculptures, the Leviathan is purely a static environmental prop: it never moves, attacks, or unlocks a hidden boss encounter, though its presence ties into 'Leviathan lives in Leonida' coastal graffiti and smaller washed-up sea creature carcasses."
+    ],
+    "author": "Radomski36368",
+    "date": "2026-11-27",
+    "tags": [
+      "Mariana County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/Radomski36368/status/2126308384324636792",
+    "embed": "https://x.com/Radomski36368/status/2126308384324636792",
+    "addedBy": "AdamStark",
+    "pos": [
+      -7472,
+      -2833
+    ]
+  },
+  {
+    "id": "pulp-fiction-hanks-waffles-diner",
+    "title": "Pulp Fiction Diner Robbery (Hank's Waffles)",
+    "description": "Jason and Lucia mirror Pumpkin and Honey Bunny from Tarantino's 'Pulp Fiction' inside a Hank's Waffles booth before holding up the diner.",
+    "content": [
+      "During the Chapter 2 story mission 'Breakfast Run' at Hank's Waffles on the north end of Port Gellhorn, Rockstar stages a direct cinematic homage to the iconic opening diner holdup in Quentin Tarantino's 1994 classic Pulp Fiction.",
+      "Before kicking open the doors with guns drawn to 'Money for Nothing,' Jason Duval and Lucia Caminos sit facing each other across a window booth with pistols resting in view, framed in a profile shot matching Tim Roth's Pumpkin and Amanda Plummer's Honey Bunny right before they leap up to rob Hawthorne Grill.",
+      "Highlighted by TheBaronEmerald alongside nine other major pop-culture nods, the tribute was openly confirmed by Rockstar SVP Robert Humphries as a deliberate love letter to Tarantino's outlaw duo."
+    ],
+    "author": "TheBaronEmerald",
+    "date": "2026-11-27",
+    "tags": [
+      "Port Gellhorn",
+      "Movie",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/TheBaronEmerald/status/2126259921167561149",
+    "embed": "https://x.com/TheBaronEmerald/status/2126259921167561149",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6187,
+      4526
+    ]
   }
 ]

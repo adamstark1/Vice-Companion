@@ -106,7 +106,8 @@ const AVATARS = {
   therealzephryss: 'https://pbs.twimg.com/profile_images/1837460123687522304/O-KlqUGv_normal.jpg',
   intermiamizone: 'https://pbs.twimg.com/profile_images/2076334958654746624/fblTuj3J_normal.jpg',
   radomski36368: 'https://pbs.twimg.com/profile_images/1851013658274349056/iNwE6yiM_normal.jpg',
-  shaokahn3604: 'https://pbs.twimg.com/profile_images/2123742328628072448/fI2-M1Lv_normal.jpg'
+  shaokahn3604: 'https://pbs.twimg.com/profile_images/2123742328628072448/fI2-M1Lv_normal.jpg',
+  thebaronemerald: 'https://pbs.twimg.com/profile_images/2085059068134117376/bi3I9h-D_normal.jpg'
 };
 const pendingAvatars = {};
 
