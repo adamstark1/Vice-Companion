@@ -2099,5 +2099,124 @@
         "Finale: Evergreen Cabin (Tallaloko Lakeside Resort) — Enter code 7304 upstairs for the projector slideshow cult room, Tallaloko Knife & $67,200 jewelry lockbox"
       ]
     ]
+  },
+  {
+    "id": "lampedusa-russo-project-rumba",
+    "title": "Project Rumba & Lampedusa Hotel Pool",
+    "description": "Uncover President Joe S. Russo's 1965 assassination flashback at the Lampedusa Hotel pool in Vice Beach and complete the hidden 'Project Rumba' brainwashing loop.",
+    "content": [
+      "Extending the Secret Bunker & Tank conspiracy, Rockstar hid both a flashback cutscene at the Lampedusa Hotel in Washington Beach (northern Vice Beach) and a secret follow-up Strangers & Freaks sequence called 'Project Rumba' inside the Big Pine IAA black site bunker.",
+      "At the Lampedusa Hotel poolside—between The Zaffre to the north and The Amalfi to the south, right beside the High Tide Hotel—inspecting the 'In Memoriam of JSR' bronze plaque and playing the Snapmatic assassination video triggers a hidden flashback cutscene of Cuban assassins disguised as a rumba band gunning down President Russo on November 21, 1965. (A redacted note to Agent Trogon on a wrecked boat in the Permit Keys and nearby High Tide Hotel dialogue even hint at a JFK-style second shooter.)",
+      "If you revisit the Big Pine bunker (code 085355), press the second console button in the tank hangar, and sit in the green-lit conditioning chair down the hallway, you trigger 'Project Rumba': a five-loop time-manipulation puzzle (Focus clock toggle, keypad code 090607, computer login PRESIDENT / RUSSO / 0612) that unlocks the Brainwasher 1922 pistol, a permanent maximum Focus boost, and the 'Brainwashed' award tattoo. Returning to the Lampedusa Hotel pool afterward as Jason—documented by xGarbett—triggers a conditioned trance where eerie rumba music swells, the screen distorts, Jason breathes heavily, automatically draws his weapon, and panicked NPCs scatter from a shadowy figure."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-26",
+    "tags": [
+      "Vice Beach",
+      "Grassrivers",
+      "Secret Quest",
+      "Weapon",
+      "Boost",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2125993165236625765",
+    "embed": "https://x.com/xGarbett/status/2125993165236625765",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -4950,
+        -1850,
+        "Step 1: IAA Black Site Bunker (West of Big Pine) — Press the 2nd hangar console button & sit in the Project Rumba chair (code 090607)"
+      ],
+      [
+        1980,
+        1945,
+        "Step 2: Lampedusa Hotel Pool (Washington Beach, Vice Beach) — Inspect the JSR plaque, watch the Snapmatic flashback & return post-Project Rumba"
+      ]
+    ]
+  },
+  {
+    "id": "three-kraken-sculptures",
+    "title": "Three Kraken Sculptures",
+    "description": "Dive off Leonida's southeastern coastline to find three giant submerged steel Kraken sculptures gripping a wrecked ship, plane, and streetcar.",
+    "content": [
+      "Inspired by the real-world BVI Art Reef (an 80-foot steel kraken mounted atop the sunken WWII ship Kodiak Queen), Rockstar placed three colossal coral-encrusted steel Kraken sculptures on the ocean floor off southeastern Leonida—pinpointed in-world by Radomski36368.",
+      "The primary site southeast of Gloriana Key [2424, -1755] wraps metallic tentacles around a sunken shipwreck inside a faint seabed oval visible on the pause map; swimming down with scuba gear logs 'Kraken Sculpture' as one of the 33 Underwater Discoveries needed for 100% completion, and hides a drowned 'Man Underwater' Easter Egg plus a collectible Meteorite Fragment nearby. Two additional Kraken sculptures grip a sunken plane [1668, -2308] and a submerged streetcar [1038, -2653] further southwest.",
+      "Despite pre-release theories sparked by the purple kraken artwork on Rockstar's Leonida souvenir poster and Collector's Edition map, none of the three Krakens are alive, hostile, or tied to an active boss trigger. Community mystery hunters are still investigating whether they connect to the Key Lento 18-mark underwater mural, but for now they remain static artificial reef spectacles."
+    ],
+    "author": "Radomski36368",
+    "date": "2026-11-26",
+    "tags": [
+      "Vice-Dale County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/Radomski36368/status/2125878127775863198",
+    "embed": "https://x.com/Radomski36368/status/2125878127775863198",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        2424,
+        -1755,
+        "1. Shipwreck Kraken (SE of Gloriana Key) — Official Underwater Discovery, 'Man Underwater' body & Meteorite Fragment"
+      ],
+      [
+        1668,
+        -2308,
+        "2. Sunken Plane Kraken — Giant hollow steel tentacles wrapped around a submerged aircraft"
+      ],
+      [
+        1038,
+        -2653,
+        "3. Sunken Trolley Kraken — Giant steel Kraken reef entangled around a submerged streetcar"
+      ]
+    ]
+  },
+  {
+    "id": "couch-potato-mustang-357",
+    "title": "Hanging Couch & Couch Potato Mustang .357",
+    "description": "Shoot down a dilapidated couch suspended from a tree across from Dunk's Trailer in Port Gellhorn and sit on it to claim a unique taped-up .357 revolver.",
+    "content": [
+      "Across the street from Dunk's Trailer on Tanglewood Lane—tucked directly behind Freedom Tattoo in central Port Gellhorn, Kelly County—a weathered sofa hangs suspended in mid-air by two ropes tied to a large tree.",
+      "Discovered and shared by ShaoKahn3604, players who shoot both suspension ropes drop the couch onto the grass below. Sitting down on the fallen couch causes Jason or Lucia to pause, feel around inside the cushions, and pull out a free unique weapon: the Couch Potato Mustang .357.",
+      "A beat-up, rusted variant of the Duke Mustang .357 wrapped in white grip tape, the revolver can be picked up as early as Chapter 2 and plays cleanly into Rockstar's classic 'couch potato' visual gag."
+    ],
+    "author": "ShaoKahn3604",
+    "date": "2026-11-26",
+    "tags": [
+      "Port Gellhorn",
+      "Weapon",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/ShaoKahn3604/status/2126096720622924116",
+    "embed": "https://x.com/ShaoKahn3604/status/2126096720622924116",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6422,
+      3672
+    ]
+  },
+  {
+    "id": "selkie-hole-underwater-cave",
+    "title": "Selkie Hole Underwater Cave",
+    "description": "Grab free scuba gear outside the 'DO NOT ENTER' gate at Emerald Springs to explore Selkie Hole, hiding the Explorer's Knife and five Meteorite Fragments.",
+    "content": [
+      "Tucked off a side road west of Emerald Springs in eastern Kelly County—not to be confused with the Port Gellhorn Serial Killer mine far to the north—lies Selkie Hole, a massive flooded underground cavern system marked by scuba flags and a chain-link gate reading 'DO NOT ENTER.'",
+      "Accessible from Chapter 1 at any hour of the day (debunking viral social media bait claiming you must enter at midnight or face a monster), players can grab free scuba gear from the divers outside, head down the stairs into the subterranean dock, and scan the cavern's lightbeam on foot with the WAiNK app to log one of Leonida's 35 Curiosities.",
+      "Following the underwater guide ropes deep into Selkie Hole's claustrophobic passages rewards careful divers with at least five collectible Meteorite Fragments, a sunken rowboat beside a human skeleton, and the unique serrated Explorer's Knife."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-25",
+    "tags": [
+      "Kelly County",
+      "Weapon",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xGarbett/status/2125648732180103675",
+    "embed": "https://x.com/xGarbett/status/2125648732180103675",
+    "addedBy": "AdamStark",
+    "pos": [
+      -4529,
+      2691
+    ]
   }
 ]
