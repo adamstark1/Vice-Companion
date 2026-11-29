@@ -1928,5 +1928,176 @@
       -3120,
       -5720
     ]
+  },
+  {
+    "id": "tootsie-talking-pageant-cow",
+    "title": "Tootsie the Talking Pageant Cow",
+    "description": "Catch escaped $2M pageant cow Tootsie near Howe Dairy in Kelly County and pet her to hear her whisper 'Save me' while earning a +2% Focus boost.",
+    "content": [
+      "Starting from Chapter 1, players riding along the rural farm road off County Road 62 between Howe Dairy and the citrus orchard in Emerald Springs, Kelly County (southeast of the Starlet Motel) can stumble upon an unmarked random event: \"Capture Tootsie the Cow.\"",
+      "A distressed farmer explains that Tootsie—a $2 million show cow decked out in a red pageant blanket, blue ribbons, and a flower crown—has bolted into the nearby orchard. Approach slowly on foot without speeding toward her in a vehicle (or you risk fatally running her over) and soothe her; petting Tootsie grants a permanent +2% Focus boost as the prize cow eerily whispers, \"Save me.\"",
+      "Once calmed, you face a moral choice: guide Tootsie back into the farmer's livestock trailer for zero cash reward, or cut her loose to wander free in the wild—which enrages the farmer, whom you can knock out and loot for roughly $500."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-22",
+    "tags": [
+      "Kelly County",
+      "Easter Egg",
+      "Boost",
+      "Money"
+    ],
+    "source": "https://x.com/xGarbett/status/2124509947081666910",
+    "embed": "https://x.com/xGarbett/status/2124509947081666910",
+    "addedBy": "AdamStark",
+    "pos": [
+      -4975,
+      3280
+    ]
+  },
+  {
+    "id": "leon-correo-messi-ronaldo-card",
+    "title": "León Correo Collectible Card (Messi & Ronaldo)",
+    "description": "Track down the 'León Correo' Vice City Club de Fútbol collectible card—a clever crossover homage to both Lionel Messi and Cristiano Ronaldo.",
+    "content": [
+      "Among GTA 6's collectible sports cards is \"León Correo,\" a Vice City Club de Fútbol superstar whose pink-and-black team crest openly parodies Inter Miami CF. The name itself is a bilingual pun directly referencing Lionel Messi: \"León\" nods to Leo, while \"Correo\" is Spanish for mail or message—\"Messi.\"",
+      "The card artwork depicts a young, long-haired Messi wearing a headband in a turquoise striped kit reminiscent of his early FC Barcelona era. However, Rockstar slipped a double reference onto the same card: Correo wears the number 7 jersey and boasts 60 games played, 53 goals, and 18 assists—mirroring Cristiano Ronaldo's iconic #7 shirt and world-leading 2023 goal tally.",
+      "Like other sports cards across Leonida, León Correo appears in three collectible color variants: Gold on the second-floor marble TV stand inside the Ravella Drive Mansion in South Capri; Silver pinned to the corkboard outside Room 017 at the Peacock Bay complex; and Dusty Pink inside a ground-floor corner unit at the Waterfront Suites in North Washington Island."
+    ],
+    "author": "InterMiamiZone",
+    "date": "2026-11-26",
+    "tags": [
+      "Capri",
+      "Vice City",
+      "Vice Beach",
+      "Reference"
+    ],
+    "source": "https://x.com/InterMiamiZone/status/2125911703665914193",
+    "embed": "https://x.com/InterMiamiZone/status/2125911703665914193",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6650,
+        -252,
+        "Gold Variant — Ravella Drive Mansion (South Capri), 2F right bedroom on marble TV stand"
+      ],
+      [
+        -1366,
+        -2336,
+        "Silver Variant — Peacock Bay complex (SW 3rd Ave), corkboard outside Room 017"
+      ],
+      [
+        1142,
+        2317,
+        "Dusty Pink Variant — Waterfront Suites (North Washington Island), 1F corner room next to TV"
+      ]
+    ]
+  },
+  {
+    "id": "five-burg-underwater-bunkers",
+    "title": "5 BURG Industries Underwater Bunkers",
+    "description": "Equip scuba gear and dive beneath five offshore yellow buoys to explore BURG Industries' secret underwater research bunkers, alien runes, and Meteorite Fragments.",
+    "content": [
+      "Scattered across the deep ocean waters surrounding Leonida—from west of Mile Zero and Key Lento up to Wild Hog Point and Little Hardin Island—are five genuine underwater research bunkers operated by BURG Industries. Each submerged habitat sits beneath a yellow offshore marker buoy or platform and is entered by swimming up through a pressurized moon-pool hatch on its underside.",
+      "Players will need scuba gear (unlocked during Chapter 1's \"Island Dreams\") to survive the deep dives, especially at Facility #5 east of Key Lento. Exploring each bunker counts toward Leonida's 33 Underwater Discoveries for 100% completion and the \"A Long Road\" trophy.",
+      "Inside the five stations, divers can recover Meteorite Fragments, contraband, an Ancient Bracelet on the seabed, and lore emails detailing FIB scrutiny—while Facility #1 hides mysterious alien rune markings, a safe opened with code 80085 (found on Facility #5's laptop), and Zanda Burg's email that kicks off the Four Horses mystery."
+    ],
+    "author": "AdnaanJnr",
+    "date": "2026-11-26",
+    "tags": [
+      "Key Lento",
+      "Kelly County",
+      "Leonard County",
+      "Secret Quest"
+    ],
+    "source": "https://x.com/AdnaanJnr/status/2125869245200236898",
+    "embed": "https://x.com/AdnaanJnr/status/2125869245200236898",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -8804,
+        -6710,
+        "BURG Facility #1 (West of Mile Zero / South of Riquezas Keys) — Safe code 80085 (Meteorite), alien rune markings & Zanda Burg email"
+      ],
+      [
+        904,
+        5536,
+        "BURG Facility #2 (East of Little Hardin Island, Leonard County) — Meteorite Fragment, cocaine, adrenaline & Ancient Bracelet on seabed"
+      ],
+      [
+        -9600,
+        3280,
+        "BURG Facility #3 (West of Wild Hog Point / Sandbars, Kelly County) — Deep dive; Meteorite Fragment beside action figures"
+      ],
+      [
+        -7624,
+        -4728,
+        "BURG Facility #4 (North of Mile Zero Air Station, Mariana County) — Meteorite Fragment & FIB scrutiny emails"
+      ],
+      [
+        -1544,
+        -6836,
+        "BURG Facility #5 (East of Key Lento, Mariana County) — Deepest dive; Meteorite Fragment & laptop revealing safe code 80085"
+      ]
+    ]
+  },
+  {
+    "id": "four-horses-leonidan-supremacy-mystery",
+    "title": "Four Horses Mystery (Monument of Leonidan Supremacy)",
+    "description": "Follow the BURG Facility #1 cipher email across four horse landmarks in Leonida to unlock code 7304 at Evergreen Cabin, revealing a cult slideshow and unique Tallaloko Knife.",
+    "content": [
+      "Triggered from Chapter 2 onward, the \"Four Horses\" mystery begins inside BURG Underwater Facility #1 west of Mile Zero, where photographing Zanda Burg's laptop email points to Marcus Fielding's back-office computer inside Poppers Convenience Store at Watson Bay. Photographing Fielding's cipher email sends you across four equestrian and bell landmarks across Leonida—each hiding one digit of a four-number code.",
+      "Counting the horse statues and clues at Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater black bell (0)—whose ruined tower also hides a Meteorite Fragment—and the Monument of Leonidan Supremacy in Manifest Canyon (4) yields the keypad combination 7304. The Manifest Canyon horse also packs its own secrets: it wears a traffic cone on its head as a cheeky nod to Glasgow's Duke of Wellington statue, and visiting around midnight can trigger a violent lightning strike leaving scorched ground, fire, and bodies.",
+      "Take the code 7304 up to the locked Evergreen Cabin at Tallaloko Lakeside Resort in Lummox County (detailed in xGarbett's follow-up post https://x.com/xGarbett/status/2125946799730864246) and enter it on the upstairs door keypad. Inside sits a hidden cult room running a cycling projector slideshow of eerie in-world and developer imagery, alongside the unique Tallaloko Knife and a lockbox holding $67,200 in jewelry."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-26",
+    "tags": [
+      "Lummox County",
+      "Kelly County",
+      "Vice City",
+      "Secret Quest",
+      "Weapon",
+      "Money"
+    ],
+    "source": "https://x.com/xGarbett/status/2125770721347482054",
+    "embed": "https://x.com/xGarbett/status/2125770721347482054",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -8804,
+        -6710,
+        "Step 1: BURG Facility #1 (West of Mile Zero) — After Ch 2, photograph Zanda Burg's email on the laptop"
+      ],
+      [
+        -4921,
+        -3426,
+        "Step 2: Poppers Convenience Store (Watson Bay) — Photograph Marcus Fielding's cipher email in the Employees Only back office"
+      ],
+      [
+        803,
+        931,
+        "Clue 1 (Digit 7): Blanco Memorial (Salton Memorial Island) — Gold Horse & Warrior statue"
+      ],
+      [
+        1869,
+        -1354,
+        "Clue 2 (Digit 3): Big Entrance (Dalton Island) — Bronze Three Horses statue"
+      ],
+      [
+        -2480,
+        7053,
+        "Clue 3 (Digit 0): Tallaloko Amphitheater (Lummox County) — Black Bell (plus hidden Meteorite Fragment inside ruined tower)"
+      ],
+      [
+        -5869,
+        5539,
+        "Clue 4 (Digit 4): Monument of Leonidan Supremacy (Manifest Canyon) — Traffic-cone horse statue (Glasgow Duke of Wellington nod & midnight lightning strike secret)"
+      ],
+      [
+        -1892,
+        7030,
+        "Finale: Evergreen Cabin (Tallaloko Lakeside Resort) — Enter code 7304 upstairs for the projector slideshow cult room, Tallaloko Knife & $67,200 jewelry lockbox"
+      ]
+    ]
   }
 ]
