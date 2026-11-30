@@ -526,9 +526,9 @@
     "title": "Hidden Alien Storyline",
     "description": "Get abducted by a UFO in Kelly County, solve a playable alien dream puzzle and rescue a captive alien for permanent stat boosts.",
     "content": [
-      "To begin the hidden alien storyline in Leonida, first complete Chapter 1 and drive alone as either Jason or Lucia along the dirt roads northwest of the Starlet Motel in Kelly County after 2:00 AM. Follow a stranded car's flashing headlights toward an eerie blue glow in the woods, where a UFO is abducting a local woman. After the saucer drops her and you help retrieve her car, the UFO returns to abduct your character—unlocking \"The Truth Is Out There\" trophy—before leaving you in a field at dawn.",
+      "To begin the hidden alien storyline in Leonida, first complete Chapter 1 and optionally meet Bud—an eccentric UFO hunter who spawns at night on secluded Kelly County beaches and dirt roads standing atop his parked car shouting at the sky and rambling about Area 69—or head straight out alone as either Jason or Lucia along the dirt roads northwest of the Starlet Motel in Kelly County after 2:00 AM. When your car radio cuts out, follow a stranded vehicle's flashing headlights and a trail of scattered clothes toward an eerie blue glow in the woods, where a UFO is abducting a local woman. After the saucer drops her and you walk back to retrieve her car, the UFO returns to abduct your character—unlocking \"The Truth Is Out There\" trophy—before leaving you in a field at dawn.",
       "Once back in free roam, sleep repeatedly at a safehouse as the abducted character until a playable dream sequence places you back aboard the alien spacecraft. Sneak past the alien eggs, interact with the Earth orb, and count the illuminated tally lines above the keypad door from left to right to learn your save file's unique four-digit code (such as 2134 or 2314). Inside the control room, align the four-button blue light puzzle, grab the jug of milk from the left chamber, and insert it into the machine on the right to end the dream and reveal the location of a secret terrestrial facility.",
-      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and rewards your character with a permanent boost to maximum Health, Stamina, and Focus."
+      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and rewards your character with a permanent boost to maximum Health, Stamina, and Focus. Speedrunners and players like IffW (https://x.com/IffW/status/2126285983620481278) have also found a five-minute shortcut: you can head straight to South Point Airfield in free roam and brute-force the 24 permutations of the digits 1, 2, 3, and 4 on the elevator keypad to claim the alien rescue and permanent stat boosts without waiting for the UFO abduction and dream."
     ],
     "author": "RileyRalmuto",
     "date": "2026-11-19",
@@ -2290,6 +2290,94 @@
     "pos": [
       -6187,
       4526
+    ]
+  },
+  {
+    "id": "st-lucia-lighthouse-ghosts-ship",
+    "title": "St. Lucia Lighthouse Ghosts, Cursed Knife & Ghost Ship",
+    "description": "Witness two 1909 keepers fight atop Little Hardin Island's haunted lighthouse, claim the glowing Cursed Knife from a stalled-boat wreck, and spot the offshore Ghost Ship.",
+    "content": [
+      "Off the northeastern coast of Leonard County on Little Hardin Island, the St. Lucia Lighthouse hides one of Leonida's richest multi-stage paranormal mysteries. Climb the tower alone after dark (between 10:00 PM and 4:00 AM) to witness the glowing apparitions of 1909 keepers Godfrey Asher and Frank Pudney arguing on the upper gallery until one shoves the other over the railing—unlocking 'The Truth Is Out There' trophy.",
+      "Collect the Old Photo lying near the base of the lighthouse, then break into the derelict keeper's cottage northwest of the tower to read the Old Logbook by the fireplace. Armed with scuba gear from the nearby dock, sail a boat out into the dark waters east of the lighthouse between 1:00 AM and 3:00 AM.",
+      "Out at sea, eerie green fog engulfs your vessel, a spectral voice echoes, and the engine stalls dead; dive directly beneath the boat to find a sunken wooden wreck holding the glowing green Cursed Knife. Climbing back to the top of St. Lucia Lighthouse before dawn and scanning the eastern horizon with binoculars reveals a luminous emerald Ghost Ship gliding across the waves."
+    ],
+    "author": "Its_Faid",
+    "date": "2026-11-26",
+    "tags": [
+      "Leonard County",
+      "Horror",
+      "Weapon",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/Its_Faid/status/2125978303391769032",
+    "embed": "https://x.com/Its_Faid/status/2125978303391769032",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        661,
+        6352,
+        "Step 1: St. Lucia Lighthouse (Little Hardin Island) — Witness the 1909 ghost keepers after 10:00 PM & spot the Ghost Ship with binoculars"
+      ],
+      [
+        860,
+        6320,
+        "Step 2: Offshore Shipwreck (1:00–3:00 AM) — Sail east until your boat stalls in fog, then dive for the Cursed Knife"
+      ]
+    ]
+  },
+  {
+    "id": "ghost-lady-la-llorona-grayson",
+    "title": "Ghost Lady / La Llorona",
+    "description": "Drive solo down Lummox County's back roads between 1:00 AM and 4:00 AM to trigger green fog, a stalled engine, and a pale weeping apparition crawling onto your car.",
+    "content": [
+      "Nicknamed 'La Llorona' or the 'Ghost Lady' by players, this terrifying paranormal random encounter prowls the rural night roads of Lummox County—most consistently along the road just north of Bret's Killtelligence Provisions, along Sassafras Road near Millport, and along US-628 outside Grayson.",
+      "To trigger the event, split up from your partner so you are completely solo, take a car (it will not trigger on foot), and cruise slowly between 1:00 AM and 4:00 AM. Suddenly, thick green fog blankets the asphalt, your headlights flicker, and the vehicle's engine stalls dead.",
+      "A pale, faceless woman in white with long dark hair emerges from the mist, crawls spider-like across the tarmac onto your hood and windshield, and vanishes—unlocking 'The Truth Is Out There' trophy. Afterward, the car remains haunted, playing eerie weeping sounds through the radio when you use the 'Call Out' prompt outside."
+    ],
+    "author": "Its_Faid",
+    "date": "2026-11-26",
+    "tags": [
+      "Lummox County",
+      "Horror",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/Its_Faid/status/2125978303391769032",
+    "embed": "https://x.com/Its_Faid/status/2125978303391769032",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2783,
+        7636,
+        "Primary Sighting: Road North of Killtelligence Provisions (Lummox County) — Drive solo in a car between 1:00–4:00 AM"
+      ],
+      [
+        -5435,
+        6945,
+        "Alternate Sighting: US-628 East of Grayson (SW Lummox County) — Also reported along Sassafras Road"
+      ]
+    ]
+  },
+  {
+    "id": "max-payne-genesis-grave",
+    "title": "Max Payne Memorial Grave",
+    "description": "Visit Deep Roots Memorial Sanctuary to find a solemn headstone reading 'PAYNE'.",
+    "content": [
+      "Inside the tranquil grounds of Deep Roots Memorial Sanctuary in South Vice-Dale County—located northeast of Hamlet and directly south of Vice City International Airport—lies a subtle tribute to Rockstar and Remedy's beloved noir shooter series, Max Payne.",
+      "First shared by Reddit user u/Complete_Ad_2270 and spotlighted on X by SynthPotato, follow the interior cemetery paths past the small round pond to the manicured rows near the Cast Away ('Wilson') volleyball grave. Flanked by two stone vases stands a dark gray headstone engraved 'PAYNE / UNTIL WE MEET AGAIN,' paired with a grass-level bronze plaque reading 'GENESIS PAYNE' (Born March 30, 1953 – Died August 16, 2006).",
+      "Surrounding stones carry the names Chris Payne and Isaiah Payne, while the central circular columbarium buildings just north of the rows house touching real-world memorial plaques honoring family members lost by Rockstar Games developers during GTA 6's production. <span class=\"memorial-rip\">Rest in peace!</span>"
+    ],
+    "author": "SynthPotato",
+    "date": "2026-11-27",
+    "tags": [
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/SynthPotato/status/2126325893966483671",
+    "embed": "https://x.com/SynthPotato/status/2126325893966483671",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2346,
+      -2254
     ]
   }
 ]

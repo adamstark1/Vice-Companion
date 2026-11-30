@@ -67,7 +67,7 @@ h2{margin:0 0 2rem;font-size:clamp(2.4rem,7vw,4.5rem);line-height:1}
 footer{padding:2.2rem 1.25rem;text-align:center;color:#8d869a;font-size:.8rem;border-top:1px solid var(--line)}
 footer p{margin:.9rem 0 0}
 .foot-credit{margin-top:.55rem;color:#c9c3d4;font-weight:600}
-.foot-author{font-weight:700;background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot-author,.memorial-rip{font-weight:700;background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
 .foot-link{font-weight:700;color:var(--pink);transition:color .2s}
 .foot-link:hover{color:var(--orange);text-decoration:underline}
 .foot-actions{display:flex;justify-content:center}
