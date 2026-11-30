@@ -2,6 +2,7 @@ const $ = s => document.querySelector(s);
 const REPO_URL = 'https://github.com/adamstark1/Vice-Companion';
 const FOUND_COLOR = '#25f49a';
 const FOUND_KEY = 'vc_found';
+const SHOW_FOUND_KEY = 'vc_show_found';
 const USER_CACHE_KEY = 'vc_user';
 const VALID_ID_RE = /^[a-z0-9-]{1,64}$/;
 const FIREBASE_CONFIG = {
@@ -44,7 +45,7 @@ const MAP_RANGES = {
 const PAGE_SIZE = 10;
 const PROF_INIT_SIZE = 3;
 const data = {}, layers = {}, markers = {}, overviewMarkers = {};
-const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false, returnId: '' };
+const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false, showFound: loadShowFound(), returnId: '' };
 let map, focusLayer, revealObserver;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
 const foundSet = loadFoundSet();
@@ -116,6 +117,16 @@ const pendingAvatars = {};
 try {
   Object.assign(AVATARS, JSON.parse(localStorage.getItem('vc_avatars') || '{}'));
 } catch {}
+
+function loadShowFound() {
+  try {
+    const v = localStorage.getItem(SHOW_FOUND_KEY);
+    if (v !== null) return v !== '0';
+    return localStorage.getItem('vc_hide_found') !== '1';
+  } catch {
+    return true;
+  }
+}
 
 function loadCachedUser() {
   try {
@@ -456,6 +467,19 @@ function buildAZ() {
     state.limit = PAGE_SIZE;
     renderPosts();
   };
+  const showFoundBtn = $('#show-found');
+  if (showFoundBtn) {
+    showFoundBtn.classList.toggle('on', state.showFound);
+    showFoundBtn.setAttribute('aria-checked', state.showFound ? 'true' : 'false');
+    showFoundBtn.onclick = () => {
+      state.showFound = !state.showFound;
+      try { localStorage.setItem(SHOW_FOUND_KEY, state.showFound ? '1' : '0'); } catch {}
+      showFoundBtn.classList.toggle('on', state.showFound);
+      showFoundBtn.setAttribute('aria-checked', state.showFound ? 'true' : 'false');
+      state.limit = PAGE_SIZE;
+      renderPosts();
+    };
+  }
   const moreBtn = $('#more-ee');
   if (moreBtn) {
     moreBtn.onclick = () => {
@@ -470,6 +494,7 @@ function getFilteredEE() {
   return allEE
     .filter(i => {
       const isFound = foundSet.has(i.id);
+      if (!state.showFound && isFound && state.q !== 'found') return false;
       const matchLetter = !state.letter || first(i.title) === state.letter;
       const matchQ = !state.q || (state.q === 'found'
         ? isFound
@@ -485,7 +510,10 @@ function renderPosts() {
   const visible = list.slice(0, state.limit);
   const foundTotal = allEE.filter(i => foundSet.has(i.id)).length;
   $('#count').textContent = `Showing ${visible.length} of ${list.length} ${list.length === 1 ? 'post' : 'posts'} · ${foundTotal} / ${allEE.length} found`;
-  $('#l-easter-eggs').innerHTML = visible.length ? visible.map(i => post(i)).join('') : '<p class="empty">No easter egg matches your search.</p>';
+  const emptyText = !state.showFound && allEE.length && foundTotal === allEE.length && !state.letter && !state.q
+    ? 'All Easter Eggs are marked as found!'
+    : 'No easter egg matches your search.';
+  $('#l-easter-eggs').innerHTML = visible.length ? visible.map(i => post(i)).join('') : `<p class="empty">${emptyText}</p>`;
   const moreBtn = $('#more-ee');
   if (moreBtn) {
     moreBtn.hidden = list.length <= visible.length;
