@@ -2475,5 +2475,94 @@
       -3724,
       1353
     ]
+  },
+  {
+    "id": "psychic-rita-grayson-palm-reading",
+    "title": "Psychic Rita's Palm Reading (Grayson)",
+    "description": "Pay $50 to visit Psychic Rita in Grayson for a dynamic palm reading that reacts to your actual Relationship Status, Criminal Profile, and completed secrets.",
+    "content": [
+      "Inside a storefront in the rural town of Grayson in Lummox County (distinct from the Ocean Beach Psychic Readings shop), players can sit down with Psychic Rita for a $50 palm reading that appears to react dynamically to how you have been playing GTA 6.",
+      "While viral clips shared by moreno1_angel claim Rita predicts the game's endings, she never directly spoils ending cutscenes or references Family Savings; instead, her readings read your save progress, completed mysteries, and two of the game's core ending-shaping metrics—Relationship Status (such as calling out a strained bond between Jason and Lucia) and Criminal Profile.",
+      "Keep an eye on the table after paying: Rita occasionally nods off mid-session, giving sneaky players a prompt window to grab their $50 back, while nagging her with repeated readings escalates into a comedic electrical power surge and explosion gag."
+    ],
+    "author": "moreno1_angel",
+    "date": "2026-11-28",
+    "tags": [
+      "Lummox County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/moreno1_angel/status/2126490396494627014",
+    "embed": "https://x.com/moreno1_angel/status/2126490396494627014",
+    "addedBy": "AdamStark",
+    "pos": [
+      -5758,
+      6728
+    ]
+  },
+  {
+    "id": "the-gliding-man-firewatch-mystery",
+    "title": "The Gliding Man Firewatch Tower Mystery",
+    "description": "Follow a four-tower Watch Guard Logbook trail across Lummox County's firewatch stations—using keypad code 69185 at Stone Hills—to investigate the eerie 'Gliding Man' entity.",
+    "content": [
+      "Hidden across four isolated firewatch towers in Lummox County—first pieced together by xGarbett and later featured in Kiminino72's roundup of GTA 6's darkest mysteries—lies an unsettling multi-part investigation into a cryptid known as 'The Gliding Man.'",
+      "Start by climbing Switchback Tower in southern Lummox County to read an orange Watch Guard Logbook with a charcoal sketch and the note 'who is the gliding man,' then head north to Kalaga Tower on Mount Kalaga to find a green logbook referencing 'Area 69,' 'Smoke. Looks like Moreau,' and 'Crazy lights in the sky???'",
+      "Next, travel to Stone Hills Tower, check the corkboard sticky note for keypad code 69185, and unlock the shed at the tower's base to inspect a blue logbook filled with a haunting drawing of The Gliding Man, a staring eye, and an atom symbol that triggers an eerie chime. Finally, visit the burned-out Moreau Watchtower between 10:00 PM and 3:00 AM to trigger ominous radio static and protagonist dialogue—leaving community hunters chasing connected clues like the Dawson Dam burn-shadow rock, midnight UFO sightings, and the MacAlister gold mine."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-25",
+    "tags": [
+      "Lummox County",
+      "Horror",
+      "Secret Quest",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xGarbett/status/2125400716046995928",
+    "embed": "https://x.com/xGarbett/status/2125400716046995928",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2780,
+        6150,
+        "Step 1: Switchback Tower (Lummox County) — Inspect orange logbook ('who is the gliding man')"
+      ],
+      [
+        -3430,
+        6371,
+        "Step 2: Kalaga Tower (Mount Kalaga) — Inspect green logbook mentioning Area 69 & Moreau"
+      ],
+      [
+        -4053,
+        6912,
+        "Step 3: Stone Hills Tower — Read sticky note code 69185, unlock base shed & inspect blue Gliding Man logbook"
+      ],
+      [
+        -3768,
+        7788,
+        "Step 4: Moreau Watchtower (Burned Tower, 10:00 PM–3:00 AM) — Trigger radio static & dialogue"
+      ]
+    ]
+  },
+  {
+    "id": "adler-creek-dinosaur-footprints",
+    "title": "Adler Creek Dinosaur Footprints",
+    "description": "Wade under the railway bridge over Adler Creek southwest of Moreau to uncover fossilized three-toed dinosaur tracks (Curiosity #8) and a headless corpse nearby.",
+    "content": [
+      "Southwest of Moreau and east of Grayson along Rockledge Road—right beneath the timber railway trestle spanning Adler Creek west of the Paper Mill—players can uncover fossilized three-toed dinosaur footprints pressed straight into the creekside rock.",
+      "Showcased in Kiminino72's horror and mystery compilation, the prehistoric tracks count as one of Leonida's 35 official WAiNK Curiosities (#8) when photographed on foot with the in-game scanner—completely separate from the scrap-metal T-Rex sculpture found at the Mount Kalaga junkyard.",
+      "While inspecting the stony riverbank under the bridge, look just north of the tracks beneath the trestle supports to spot a grim bonus detail: a decapitated body dumped at the water's edge."
+    ],
+    "author": "Kiminino72",
+    "date": "2026-11-28",
+    "tags": [
+      "Lummox County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/Kiminino72/status/2126556697506324580",
+    "embed": "https://x.com/Kiminino72/status/2126556697506324580",
+    "addedBy": "AdamStark",
+    "pos": [
+      -4391,
+      7377
+    ]
   }
 ]

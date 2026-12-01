@@ -111,7 +111,8 @@ const AVATARS = {
   thebaronemerald: 'https://pbs.twimg.com/profile_images/2085059068134117376/bi3I9h-D_normal.jpg',
   its_faid: 'https://pbs.twimg.com/profile_images/1962046610591956992/zDslT3GG_normal.jpg',
   synthpotato: 'https://pbs.twimg.com/profile_images/2007883006791254016/TggAuZFW_normal.jpg',
-  sourcevi: 'https://pbs.twimg.com/profile_images/2121785879215706112/itI1fRzY_normal.jpg'
+  sourcevi: 'https://pbs.twimg.com/profile_images/2121785879215706112/itI1fRzY_normal.jpg',
+  moreno1_angel: 'https://pbs.twimg.com/profile_images/2110045676457365504/NDPkwjVy_normal.jpg'
 };
 const pendingAvatars = {};
 
