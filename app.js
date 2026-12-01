@@ -110,7 +110,8 @@ const AVATARS = {
   shaokahn3604: 'https://pbs.twimg.com/profile_images/2123742328628072448/fI2-M1Lv_normal.jpg',
   thebaronemerald: 'https://pbs.twimg.com/profile_images/2085059068134117376/bi3I9h-D_normal.jpg',
   its_faid: 'https://pbs.twimg.com/profile_images/1962046610591956992/zDslT3GG_normal.jpg',
-  synthpotato: 'https://pbs.twimg.com/profile_images/2007883006791254016/TggAuZFW_normal.jpg'
+  synthpotato: 'https://pbs.twimg.com/profile_images/2007883006791254016/TggAuZFW_normal.jpg',
+  sourcevi: 'https://pbs.twimg.com/profile_images/2121785879215706112/itI1fRzY_normal.jpg'
 };
 const pendingAvatars = {};
 
