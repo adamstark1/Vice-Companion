@@ -2564,5 +2564,80 @@
       -4391,
       7377
     ]
+  },
+  {
+    "id": "lake-bonner-killer-karen-hoa",
+    "title": "Lake Bonner HOA Serial Killer ('Killer Karen')",
+    "description": "Investigate four brutal HOA rule-violation crime scenes around Lake Bonner in Waning Sands after midnight, then ambush 'Killer Karen' in her Memory Court garage to claim the Maibatsu Memorial Sanchez, Karen's Knife, and $420.",
+    "content": [
+      "In the gated Lake Bonner cul-de-sac community of southern Waning Sands (Leonard County)—first brought to light by MemeioYT and mapped in full by xGarbett—a neighborhood Homeowners Association enforcer known as 'Killer Karen' is murdering residents over minor HOA infractions. Visit the neighborhood after midnight to inspect four crime scenes and violation notes (no strict order is required, though Victim 4's container needs the Chapter 3 Cut-Off Tool).",
+      "Track down the four victims around Lake Bonner: (1) SE outer curve behind a house by a pink painted wall reading 'WHITE WASH!!' (Rule 1.2.1 Aesthetics); (2) NE inner loop along Mamey Circle by a bloody lawnmower outside a side garage door reading 'Garden Waste' (Rule 3.3.1 Gardens); (3) SW inner curve inside a screened backyard pool reading 'FILTHY FORNICATOR!' (Rule 7.2.6 Pools); and (4) the construction site just southwest across the main road beside the canal, where cutting the lock on the SCOOP shipping container reveals 'NOISE POLLUTION' victim Dwayne (Rule 12.2.7 Noise).",
+      "After inspecting all four violation notes, head to Karen's house on the northwest corner of Memory Court and enter through the newly unlocked side garage door. Reading the HOA Rulebook triggers a pepper-spray and knife ambush by Karen; defeating her unlocks her unique 'Karen's Knife' melee weapon, $420 stashed inside the workbench drawer, and Dwayne's custom Maibatsu Memorial Sanchez dirt bike parked in the garage (note: installing a $1,200 tracker renames it to Jason's or Lucia's Sanchez and removes the 'Memorial' label; it can also be sold for roughly $2,750 and does not count toward 100% completion)."
+    ],
+    "author": "MemeioYT",
+    "date": "2026-11-28",
+    "tags": [
+      "Waning Sands",
+      "Leonard County",
+      "Horror",
+      "Secret Quest",
+      "Vehicle",
+      "Weapon",
+      "Money"
+    ],
+    "source": "https://x.com/MemeioYT/status/2126600208230559758",
+    "embed": "https://x.com/MemeioYT/status/2126600208230559758",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        107,
+        3354,
+        "Victim 1: SE Outer Curve ('WHITE WASH!!') — Check pink wall behind house after midnight"
+      ],
+      [
+        78,
+        3566,
+        "Victim 2: NE Mamey Circle ('Garden Waste') — Inspect bloody lawnmower by side garage door"
+      ],
+      [
+        -5,
+        3428,
+        "Victim 3: SW Inner Curve ('FILTHY FORNICATOR!') — Check note beside screened backyard pool"
+      ],
+      [
+        -128,
+        3488,
+        "Victim 4: SW Construction Site ('NOISE POLLUTION') — Open locked SCOOP container with Chapter 3 Cut-Off Tool"
+      ],
+      [
+        -65,
+        3663,
+        "Finale: Karen's House (Memory Court NW Corner) — Enter side garage door, read HOA Rulebook & claim Maibatsu Memorial Sanchez, Karen's Knife & $420"
+      ]
+    ]
+  },
+  {
+    "id": "police-cat-officer-whiskers",
+    "title": "Police Cat (Officer Whiskers)",
+    "description": "Visit the lakeside gazebo at Farmer Scrumpy's Red Apple Orchard north of Port Gellhorn to pet, feed, and study a cat wearing a miniature police cap—a nod to 'Barnyard Blue.'",
+    "content": [
+      "Strolling around the wooden gazebo beside the pond at Farmer Scrumpy's Red Apple Orchard in northern Kelly County (north of Port Gellhorn), players can encounter an adorable tuxedo cat wearing a tiny law-enforcement cap—highlighted on X by DETONATEDcom.",
+      "Targeting the feline with the in-game Study prompt officially names it 'Police Cat,' while allowing Jason or Lucia to pet and feed the tiny deputy right there on the orchard grounds.",
+      "The dressed-up kitty is a playful reference to Officer Whiskers, one of the anthropomorphic animal cops featured in Weazel TV's animated cartoon series 'Barnyard Blue' (also parodied in the Snapmatic 'Barnyard Blue: Hot Fursuit' meme post)."
+    ],
+    "author": "DETONATEDcom",
+    "date": "2026-11-28",
+    "tags": [
+      "Kelly County",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/DETONATEDcom/status/2126472111569146242",
+    "embed": "https://x.com/DETONATEDcom/status/2126472111569146242",
+    "addedBy": "AdamStark",
+    "pos": [
+      -5866,
+      5277
+    ]
   }
 ]
