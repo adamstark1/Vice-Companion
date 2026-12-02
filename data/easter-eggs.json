@@ -2648,5 +2648,73 @@
       -5832,
       5277
     ]
+  },
+  {
+    "id": "fairy-lane-gnome-village",
+    "title": "Fairy Lane (Gnome Village)",
+    "description": "Explore a hidden forest trail of miniature gnome houses south of Grayson.",
+    "content": [
+      "Tucked into the woods just south of Grayson in South West Lummox County (along the SR-73 S-bend east of Grayson Pay 'n' Spray), a gnarled wooden arch leads down 'Fairy Lane'—a hidden forest trail lined with miniature gnome and fairy houses nailed to tree trunks and surrounded by painted rocks.",
+      "Pull out your phone and scan the red fairy house with open doors using the WAiNK app to log Fairy Lane as one of Leonida's 35 official WAiNK Curiosities. Beneath the whimsical fairy-village look, the in-game WAiNK description reveals a dark twist: Lummox County police records link the site to local residents committing ritualistic homicides on behalf of fairies and gnomes.",
+      "Roughly 60 meters southeast of the grove—beside the dirt road and railroad tracks—sits an abandoned trailer with a blue folding chair and cooler on top. Climb onto the trailer roof and scan the Magazine Tattoo beside the chair with WAiNK to permanently unlock the 'Fairyland Forest Gnome' tattoo design for both Jason and Lucia at any tattoo parlor."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-02",
+    "tags": [
+      "Lummox County"
+    ],
+    "source": "https://x.com/xGarbett/status/2128102527149203670",
+    "embed": "https://x.com/xGarbett/status/2128102527149203670",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -5446,
+        6569,
+        "Step 1: Fairy Lane (South of Grayson, SR-73 S-bend) — Walk under the wooden arch and scan the red fairy house on the tree with WAiNK"
+      ],
+      [
+        -5433,
+        6508,
+        "Step 2: Abandoned Trailer (75m SE by railroad tracks) — Climb onto the roof by the blue chair and scan the Fairyland Forest Gnome Tattoo Magazine"
+      ]
+    ]
+  },
+  {
+    "id": "beach-amphibious-mermaid-carcasses",
+    "title": "Amphibious 'Mermaid' Beach Carcasses",
+    "description": "Discover three bizarre long-tailed humanoid creature skeletons washed up along Mariana County beaches (WAiNK Curiosities), each hiding a nearby Meteorite fragment.",
+    "content": [
+      "While players on social media (such as gtaceex) often mistake this bleached coastal skeleton for dinosaur fossils, the find is actually one of three mysterious amphibious, 'mermaid-like' creature carcasses hidden along shorelines across Mariana County—each featuring a skull, humanoid ribcage and arms, and an elongated finned tail.",
+      "All three remains count as official WAiNK Curiosities toward 100% completion and the 'You WAiNKer!' trophy when photographed with your phone's WAiNK scanner: the Wetman Bay Carcass on the southern sandy beach of the central island in Wetman Bay (described as 'the desiccated corpse of an unidentified, amphibious creature'), the Abismo Key Carcass near the seaweed and tree line southeast of Thicc Herbie, and the Goose Key Carcass tucked in the bushes off the northern shoreline of the restricted Mile Zero Air Station military base (whose WAiNK entry claims 'the remains cannot actually exist').",
+      "Keep your eyes peeled around the bones before leaving: every single one of the three beach carcass sites spawns a collectible Meteorite fragment in the sand just a short walk away, which you can sell to treasure hunter Captain Kenton in Key Lento."
+    ],
+    "author": "gtaceex",
+    "date": "2026-11-21",
+    "tags": [
+      "Mariana County",
+      "Grassrivers",
+      "Leonida Keys",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/gtaceex/status/2124021600056148401",
+    "embed": "https://x.com/gtaceex/status/2124021600056148401",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -4543,
+        -4608,
+        "Wetman Bay Carcass — Amphibious skeleton on the southern sandy beach of the central island (+ nearby Meteorite)"
+      ],
+      [
+        -4474,
+        -7449,
+        "Abismo Key Carcass — Creature skeleton by the southern beach seaweed southeast of Thicc Herbie (+ nearby Meteorite)"
+      ],
+      [
+        -6618,
+        -5805,
+        "Goose Key Carcass — Bones in the bushes off northern Mile Zero Air Station (restricted military base, + nearby Meteorite)"
+      ]
+    ]
   }
 ]
