@@ -827,8 +827,10 @@ function route() {
     state.profLimit = PROF_INIT_SIZE;
     renderProfile();
   }
-  if (page === 'map') { if (data['easter-eggs']) initMap(arg); }
-  else if (!handledScroll) scrollTo(0, 0);
+  if (page === 'map') {
+    scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    if (data['easter-eggs']) initMap(arg);
+  } else if (!handledScroll) scrollTo(0, 0);
 }
 
 function setDefaultMapView() {
@@ -954,9 +956,71 @@ function syncMapCategoryLayers() {
   });
 }
 
+function patchPopupAutoPan() {
+  if (!window.L || !L.Popup || L.Popup.prototype._vcPatched) return;
+  const origAdjustPan = L.Popup.prototype._adjustPan;
+  if (typeof origAdjustPan !== 'function') return;
+  L.Popup.prototype._vcPatched = true;
+  L.Popup.prototype._adjustPan = function () {
+    if (this._map === map && this._container && this.options.autoPan) {
+      const m = this._map;
+      const bar = $('.bar');
+      const barBottom = bar ? Math.max(0, Math.ceil(bar.getBoundingClientRect().bottom)) : 0;
+      const marginBottom = parseInt(getComputedStyle(this._container).marginBottom, 10) || 0;
+      const popupH = (this._container.offsetHeight || 0) + marginBottom;
+      const basePad = 24;
+
+      let rect = m.getContainer().getBoundingClientRect();
+      let topCovered = Math.max(0, barBottom - rect.top);
+      let bottomCovered = Math.max(0, rect.bottom - window.innerHeight);
+      let visibleTop = Math.max(rect.top, barBottom);
+      let visibleBottom = Math.min(rect.bottom, window.innerHeight);
+      let visibleH = visibleBottom - visibleTop;
+
+      if (topCovered > 0 && visibleH < popupH + basePad * 2) {
+        const scrollUp = Math.min(topCovered, Math.ceil(popupH + basePad * 2 - visibleH));
+        window.scrollTo({ left: window.scrollX, top: Math.max(0, window.scrollY - scrollUp), behavior: 'instant' });
+        rect = m.getContainer().getBoundingClientRect();
+        topCovered = Math.max(0, barBottom - rect.top);
+        bottomCovered = Math.max(0, rect.bottom - window.innerHeight);
+      } else if (bottomCovered > 0 && visibleH < popupH + basePad * 2) {
+        const scrollDown = Math.min(bottomCovered, Math.ceil(popupH + basePad * 2 - visibleH));
+        window.scrollTo({ left: window.scrollX, top: window.scrollY + scrollDown, behavior: 'instant' });
+        rect = m.getContainer().getBoundingClientRect();
+        topCovered = Math.max(0, barBottom - rect.top);
+        bottomCovered = Math.max(0, rect.bottom - window.innerHeight);
+      }
+
+      const maxH = m.getSize().y;
+      let padTop = Math.round(topCovered + basePad);
+      let padBottom = Math.round(bottomCovered + basePad);
+      const slack = maxH - popupH;
+      if (slack > 0 && padTop + padBottom > slack) {
+        if (topCovered > 0 && padTop <= slack) {
+          padBottom = Math.max(8, Math.floor(slack - padTop));
+        } else {
+          const ratio = slack / (padTop + padBottom);
+          padTop = Math.max(8, Math.floor(padTop * ratio));
+          padBottom = Math.max(8, Math.floor(slack - padTop));
+        }
+      } else if (slack <= 0) {
+        padTop = Math.round(topCovered + 12);
+        padBottom = 12;
+      }
+
+      const popupW = this._containerWidth || this._container.offsetWidth || 300;
+      const padX = Math.min(basePad, Math.max(12, Math.floor((rect.width - popupW) / 2)));
+      this.options.autoPanPaddingTopLeft = L.point(padX, padTop);
+      this.options.autoPanPaddingBottomRight = L.point(padX, padBottom);
+    }
+    return origAdjustPan.call(this);
+  };
+}
+
 function initMap(focus) {
   const popupOpts = { autoPanPaddingTopLeft: [24, 24], autoPanPaddingBottomRight: [24, 24] };
   if (!map) {
+    patchPopupAutoPan();
     const leonidaCRS = L.extend({}, L.CRS.Simple, {
       transformation: new L.Transformation(1 / 32, 512, -1 / 32, 512)
     });
