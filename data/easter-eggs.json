@@ -29,10 +29,9 @@
     "title": "Super Mario Invisible Block",
     "description": "A hidden block in the woods of Lummox County drops red J and green L caps for Jason and Lucia, a nod to Mario and Luigi.",
     "content": [
-      "Found by xGarbett and posted on November 23, 2026. Deep in the woods of Moreau in Lummox County, a ruined building at the Lawton Co. Paper Mill hides a secret block that rewards you with a pair of Mario and Luigi style caps.",
-      "Reported steps: head to the ruins by the river (at the Lawton Co. Paper Mill, near the Water Wheel Meditation spot), use the bong next to the graffiti wall and watch for the plume of smoke. A translucent question-block style cube then appears above you.",
-      "Hit the block from underneath. Jumping works for some players, while xGarbett had to shoot it instead. Out come a red cap with a J for Jason and a green cap with an L for Lucia.",
-      "Guides differ slightly on the exact steps and location names, so treat the details above as community reports until confirmed."
+      "Deep in the woods of Moreau in Lummox County, a ruined building at the Lawton Co. Paper Mill hides a secret block that rewards you with a pair of Mario and Luigi style caps.",
+      "Head to the ruins by the river (at the Lawton Co. Paper Mill, near the Water Wheel Meditation spot), use the bong next to the graffiti wall and watch for the plume of smoke. A translucent question-block style cube then appears above you.",
+      "Hit the block from underneath. Jumping works for some players, while xGarbett had to shoot it instead. Out come a red cap with a J for Jason and a green cap with an L for Lucia."
     ],
     "author": "xGarbett",
     "date": "2026-11-23",
@@ -45,8 +44,8 @@
     "embed": "https://x.com/xGarbett/status/2124725490347102316",
     "addedBy": "AdamStark",
     "pos": [
-      -3791,
-      7781
+      -4071,
+      7403
     ]
   },
   {
@@ -451,9 +450,9 @@
   {
     "id": "cool-dog-and-dog-island",
     "title": "Cool Dog and Dog Island",
-    "description": "Strand yourself in the open waters of Gambit Bay and a golden retriever in goggles will pull up on a jet-ski to rescue you.",
+    "description": "Strand yourself in the open waters of Gambit Bay and a German Shepherd in goggles will pull up on a jet-ski to rescue you.",
     "content": [
-      "If you ever find yourself stranded far out at sea in the Leonida Keys, one of Grand Theft Auto VI's most charming random encounters will come to your rescue. To trigger the event, pilot a boat out from Key Lento into the open waters of Gambit Bay, jump overboard, and swim away from your vessel until you are completely isolated from land and other boat traffic. After treading water for a minute or two, you will hear frantic barking in the distance before a golden retriever wearing doggles and a life vest pulls up beside you at the handlebars of a jet-ski.",
+      "If you ever find yourself stranded far out at sea in the Leonida Keys, one of Grand Theft Auto VI's most charming random encounters will come to your rescue. To trigger the event, pilot a boat out from Key Lento into the open waters of Gambit Bay, jump overboard, and swim away from your vessel until you are completely isolated from land and other boat traffic. After treading water for a minute or two, you will hear frantic barking in the distance before a German Shepherd wearing doggles and a life vest pulls up beside you at the handlebars of a jet-ski.",
       "By entering Focus Mode, praising the canine—affectionately named \"Cool Dog\"—and climbing onto the back seat, you can let the four-legged captain chauffeur you across the waves. Rather than dropping you off at the nearest mainland pier, staying on the jet-ski allows Cool Dog to ferry you to an uncharted offshore sandbar dubbed \"Dog Island.\" There, a pack of five other friendly dogs greets you on the beach, where you can pet them and play fetch with a ball.",
       "After spending enough time hanging out and playing fetch with the pack on the island, Cool Dog will lead you over to a buried stash in the sand containing a wallet with over $1,200 in cash and valuables. The entire encounter is a heartfelt tribute to Loosy, a real-life golden retriever from Fort Lauderdale, Florida, who became a local legend and viral sensation for riding around on a personal watercraft in goggles and a life jacket with her owner."
     ],
@@ -468,8 +467,8 @@
     "embed": "https://x.com/ChizPlays/status/2123035351212335567",
     "addedBy": "AdamStark",
     "pos": [
-      -2779,
-      -5237
+      -5212,
+      -5218
     ]
   },
   {
@@ -1002,8 +1001,8 @@
   },
   {
     "id": "tommy-vercetti-outfit-portal",
-    "title": "Tommy Vercetti's Outfit & 2002 Vice City Portal",
-    "description": "Activate the Badger R&D Radio Tower and 12 LPL electrical substations spelling \"LIFE IS PASSING ME BY\" to enter a 2002 Malibu Club portal and unlock Tommy Vercetti's Hawaiian shirt.",
+    "title": "Tommy Vercetti's Outfit Portal",
+    "description": "Activate the Badger R&D Radio Tower and 12 LPL electrical substations spelling \"LIFE IS PASSING ME BY\" to enter a 2002 Malibu Club portal.",
     "content": [
       "Beyond visiting the Starfish Island mansion itself, players can unlock Tommy Vercetti's signature blue Hawaiian shirt (\"The Street\" outfit) through an elaborate Vice City nostalgia puzzle discovered by MemeioYT. Begin at the Badger R&D Radio Tower in Key Lento: climb the hill to the electrical box, pull the power lever to ON, and press the red button on the adjacent equipment board so the television flashes the classic 2002 Malibu Club palm logo alongside the clue \"LPL SUBSTATION?\" and a sequence of directional symbols.",
       "Next, visit 12 Leonida Power & Light (LPL) electrical substations across Leonida in exact order so their graffiti letters spell out the classic 2002 GTA: Vice City cheat code \"LIFEISPASSINGMEBY\" (inputs: D, D, ., A, ., A, A, A, ., W, D, W): (1) 'L' in southern Downtown Vice City across the river [Press D]; (2) 'iF' west of Balsero in Vice City [Press D]; (3) 'Ei' in northeast Key Lento [Press .]; (4) 'S' behind the hospital in northern Vice Beach [Press A]; (5) 'P' in northern Vice City west of Bayside [Pull .]; (6) 'A' in northern Port Gellhorn [Pull A]; (7) 'Ss' southeast of Hamlet [Press A]; (8) 'iN' on Gloriana Key south of Catalan Bay [Press A]; (9) 'G' on the western outskirts of Hamlet [Pull .]; (10) 'Me' outside the racetrack southeast of Port Gellhorn [Pull W]; (11) 'B' in southern Hamlet [Pull D]; and (12) 'Y' at Breakwater Quarry southwest of Vice City International Airport [Pull W].",
@@ -1022,73 +1021,73 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -3391,
-        -6802,
+        -2648,
+        -6035,
         "Step 0: Badger R&D Radio Tower (Key Lento) — Flip power lever ON & press TV button"
       ],
       [
-        -650,
-        -550,
+        -939,
+        -654,
         "Substation 1 ('L' — Southern Downtown Vice City) — Press D button"
       ],
       [
-        -2105,
-        742,
+        -2718,
+        967,
         "Substation 2 ('iF' — West of Balsero, Vice City) — Press D button"
       ],
       [
-        -1850,
-        -4950,
+        -2057,
+        -5623,
         "Substation 3 ('Ei' — Northeast Key Lento) — Press . (Dot) button"
       ],
       [
-        1175,
-        1932,
+        1044,
+        2264,
         "Substation 4 ('S' — North Vice Beach Hospital) — Press A button"
       ],
       [
-        -480,
-        1717,
+        -601,
+        1546,
         "Substation 5 ('P' — North Vice City / West of Bayside) — Pull . (Dot) lever"
       ],
       [
-        -6355,
-        3866,
+        -6490,
+        3470,
         "Substation 6 ('A' — North Port Gellhorn) — Pull A lever"
       ],
       [
-        -2224,
-        -3650,
+        -2192,
+        -3441,
         "Substation 7 ('Ss' — Southeast Hamlet) — Press A button"
       ],
       [
-        814,
-        -1285,
+        728,
+        -1357,
         "Substation 8 ('iN' — Gloriana Key, South of Catalan Bay) — Press A button"
       ],
       [
-        -2850,
-        -3460,
+        -2989,
+        -3186,
         "Substation 9 ('G' — West Hamlet) — Pull . (Dot) lever"
       ],
       [
-        -6600,
-        2200,
+        -6493,
+        2735,
         "Substation 10 ('Me' — Racetrack Southeast of Port Gellhorn) — Pull W lever"
       ],
       [
-        -2570,
-        -3850,
+        -2829,
+        -3584,
         "Substation 11 ('B' — South Hamlet) — Pull D lever"
       ],
       [
-        -2800,
-        -1200,
+        -3763,
+        -1707,
         "Substation 12 ('Y' — Breakwater Quarry, SW of Airport) — Pull W lever"
       ],
       [
-        -1512,
-        -3773,
+        -1590,
+        -3497,
         "Finale: LPL Turtle Head Power Station (Reactor 2, 19:00–06:00) — Enter 2002 Malibu Club Portal"
       ]
     ]
@@ -1512,7 +1511,7 @@
   {
     "id": "scarface-chainsaw-motel-and-tony-shirt",
     "title": "Scarface Chainsaw Motel & Tony Montana’s Shirt",
-    "description": "Trigger the midday chainsaw shootout at the Sunlite Motel in Ocean Beach for the \"Little Friend W-10\" SMG, then loot Tony Montana’s red Hawaiian shirt from his blood-stained convertible on Waxman Island.",
+    "description": "Trigger the midday chainsaw shootout at the Sunlite Motel in Ocean Beach.",
     "content": [
       "Along Shore Drive in East Ocean Beach—right next to the Cortez Hotel and across from the Sandy Muscles beach gym—stands the Sunlite Motel, a direct architectural recreation of the Miami Beach motel from Brian De Palma’s 1983 crime classic Scarface. To trigger the first half of the Easter egg, visit the motel between 12:00 PM and 1:00 PM in-game time, walk up the front staircase beneath the red awning to the second floor, and try to open the locked Apartment 3C door on the right while listening to the muffled struggle inside.",
       "Do not walk back down the front stairs; instead, continue along the upper balcony walkway, descend the rear staircase into the back alley, and loop around to the front street. A scripted street scene immediately plays out as a getaway convertible speeds off, leaving a man in a yellow shirt (referencing Hector \"The Toad\") gunned down on the asphalt. Follow the blood trail back upstairs into the now-unlocked Apartment 3C to discover a grisly chainsaw bathroom crime scene, cash, contraband, and the unique suppressed Little Friend W-10 Micro SMG lying on the floor.",
@@ -1522,7 +1521,6 @@
     "date": "2026-11-24",
     "tags": [
       "Vice Beach",
-      "Vice City",
       "Reference",
       "Weapon",
       "Clothing",
@@ -1534,24 +1532,24 @@
     "pos": [
       [
         1924,
-        399,
+        417,
         "1. Sunlite Motel (Apartment 3C, Shore Drive, Ocean Beach) — Visit between 12:00 PM and 1:00 PM to unlock the chainsaw bathroom & Little Friend W-10 SMG"
       ],
       [
-        463,
-        238,
+        490,
+        148,
         "2. Waxman Island Boat Yard — Open the trunk of Tony Montana’s blood-stained Albany Cereza Manana convertible to unlock his red tiger-print Hawaiian shirt"
       ]
     ]
   },
   {
-    "id": "retest-freddies-defenses-hurricane",
-    "title": "Retest Freddie’s Defenses & Free-Roam Hurricane Unlock",
-    "description": "Infiltrate doomsday prepper Freddie’s landmine-and-drone compound north of Lake Leonida twice to trigger \"Retest Freddie’s Defenses\" and permanently unlock hurricanes in free roam.",
+    "id": "freddies-defenses-hurricane",
+    "title": "Freddie’s Defenses & Free-Roam Hurricane Unlock",
+    "description": "Infiltrate doomsday prepper Freddie’s landmine-and-drone compound north of Lake Leonida.",
     "content": [
       "On a small rural road just north of Lake Leonida and southwest of Millport Basin in North Leonard County sits Ripe Pickins Grove, a heavily fortified compound surrounded by high-voltage electric fencing. Bringing an automatic weapon on your first free-roam visit allows you to breach the perimeter either by driving the nearby yellow HVY Bulldozer into the orange shipping container on the east side to uncover a hidden underground tunnel, or by climbing the northeastern water tower ladder and dropping onto the roof.",
       "Inside the yard, watch for the red blinking lights and rapid beeping of proximity landmines buried in the dirt while shooting down two explosive quadcopter drones patrolling the compound. Reaching the northwestern cellar doors and pressing the intercom triggers a heated exchange with paranoid survivalist Freddie (voiced and modeled after rapper Freddie Gibbs), who angrily tells you to leave before challenging you to test his upgraded security in a couple of days.",
-      "After waiting roughly two in-game days, Freddie sends a text message unlocking the secret side mission \"Retest Freddie’s Defenses.\" Return to the compound, breach through whichever entrance you did not use on Day 1, and survive an escalated gauntlet of landmines and five explosive attack drones to earn Freddie’s respect and gain entry to his underground bunker (complete with $5,000 in cash and his custom Benefactor Freddie’s Dubsta). Inside, a live television broadcast announces a severe Hurricane Warning; choosing either to Stay or Leave completes the quest and permanently unlocks full-scale Hurricanes as a dynamic weather event across Leonida."
+      "After waiting roughly two in-game days, Freddie sends a text message unlocking the secret side mission \"Retest Freddie’s Defenses.\" Return to the compound, breach through whichever entrance you did not use on Day 1, and survive an escalated gauntlet of landmines and five explosive attack drones to earn Freddie’s respect and gain entry to his underground bunker (complete with $5,000–$10,000 in cash and his custom Benefactor Freddie’s Dubsta). Inside, a live television broadcast announces a severe Hurricane Warning; choosing either to Stay or Leave completes the quest and permanently unlocks full-scale Hurricanes as a dynamic weather event across Leonida. If you play this mission as Lucia and choose \"Stay\" (call Jason on your phone right before selecting Stay to avoid the relationship penalty from disappearing for a week), you also unlock Lucia’s exclusive Cream Bunny Print pajamas (Pajama T-Shirt & Shorts)—which are permanently missed if you choose Leave or complete the quest as Jason."
     ],
     "author": "Alex_Windforce",
     "date": "2026-11-23",
@@ -1559,14 +1557,15 @@
       "Leonard County",
       "Secret Quest",
       "Vehicle",
+      "Clothing",
       "Money"
     ],
     "source": "https://x.com/Alex_Windforce/status/2125007143992430598",
     "embed": "https://x.com/Alex_Windforce/status/2125007143992430598",
     "addedBy": "AdamStark",
     "pos": [
-      -1650,
-      5600
+      -2535,
+      5453
     ]
   },
   {
@@ -1589,8 +1588,8 @@
     "embed": "https://x.com/TheHiddenOneAC/status/2124314554838446454",
     "addedBy": "AdamStark",
     "pos": [
-      -643,
-      376
+      -520,
+      975
     ]
   },
   {
@@ -1837,8 +1836,8 @@
   },
   {
     "id": "righteous-slaughter-overkill-michael-jimmy",
-    "title": "Righteous Slaughter: Overkill Poster (Michael & Jimmy De Santa)",
-    "description": "Inspect the Righteous Slaughter: Overkill movie poster at the Spire Theatre in Little Cuba to spot Michael and Jimmy De Santa credited as producers.",
+    "title": "Righteous Slaughter: Overkill Poster ",
+    "description": "Inspect the movie poster at the Spire Theatre to spot Michael and Jimmy De Santa credited as producers.",
     "content": [
       "Displayed outside the historic Spire Theatre along NW 4th Avenue in Little Cuba, Vice City (right next to Yasmani's Vape & Smoke Shop), is a promotional poster for a big-screen adaptation of the in-universe shooter franchise: \"Righteous Slaughter: Overkill.\"",
       "Zooming in on the fine-print billing block at the bottom of the poster reveals a major GTA V continuity Easter Egg credited first by CaptainGlack: both Michael De Santa and his son Jimmy De Santa are listed as producers on the film, confirming Michael survived the events of Grand Theft Auto V and followed through on his dream career alongside Solomon Richards in movie production.",
@@ -1856,14 +1855,14 @@
     "embed": "https://x.com/CaptainGlack/status/2125406474092552239",
     "addedBy": "AdamStark",
     "pos": [
-      -1226,
-      66
+      -1215,
+      70
     ]
   },
   {
-    "id": "the-vault-radio-secret-station",
-    "title": "The Vault Radio Secret Station",
-    "description": "Scan the pink gas-mask poster inside The Vault nightclub in Downtown Vice City with the WAiNK app to unlock the hidden 24-track Vault Radio station.",
+    "id": "the-vault-secret-radio-station",
+    "title": "The Vault Secret Radio Station",
+    "description": "Scan the pink gas-mask poster inside The Vault nightclub.",
     "content": [
       "Tucked on NW 7th Street in Downtown Vice City—just one block west of the Nine1Nine nightclub—sits The Vault, an underground electronic music club that hides an entire unlockable radio station required for 100% completion (Unique Playlists).",
       "Walk inside The Vault, head up the glowing entrance stairs past the reception desk and ATM, and pull out your smartphone's WAiNK app to scan the pink gas-mask \"The Vault\" flyer pinned on the wall (there are three scannable Vault Radio posters placed around the club interior).",
@@ -1872,15 +1871,14 @@
     "author": "MortisWes",
     "date": "2026-11-24",
     "tags": [
-      "Vice City",
-      "Easter Egg"
+      "Vice City"
     ],
     "source": "https://x.com/MortisWes/status/2125280962657284528",
     "embed": "https://x.com/MortisWes/status/2125280962657284528",
     "addedBy": "AdamStark",
     "pos": [
-      -774,
-      461
+      -786,
+      476
     ]
   },
   {
@@ -1931,8 +1929,8 @@
   },
   {
     "id": "tootsie-talking-pageant-cow",
-    "title": "Tootsie the Talking Pageant Cow",
-    "description": "Catch escaped $2M pageant cow Tootsie near Howe Dairy in Kelly County and pet her to hear her whisper 'Save me' while earning a +2% Focus boost.",
+    "title": "Tootsie, the Talking Pageant Cow",
+    "description": "Catch escaped $2M pageant cow Tootsie near Howe Dairy in Kelly County.",
     "content": [
       "Starting from Chapter 1, players riding along the rural farm road off County Road 62 between Howe Dairy and the citrus orchard in Emerald Springs, Kelly County (southeast of the Starlet Motel) can stumble upon an unmarked random event: \"Capture Tootsie the Cow.\"",
       "A distressed farmer explains that Tootsie—a $2 million show cow decked out in a red pageant blanket, blue ribbons, and a flower crown—has bolted into the nearby orchard. Approach slowly on foot without speeding toward her in a vehicle (or you risk fatally running her over) and soothe her; petting Tootsie grants a permanent +2% Focus boost as the prize cow eerily whispers, \"Save me.\"",
@@ -1942,7 +1940,6 @@
     "date": "2026-11-22",
     "tags": [
       "Kelly County",
-      "Easter Egg",
       "Boost",
       "Money"
     ],
@@ -1950,14 +1947,32 @@
     "embed": "https://x.com/xGarbett/status/2124509947081666910",
     "addedBy": "AdamStark",
     "pos": [
-      -4975,
-      3280
+      [
+        -3522,
+        2845,
+        "Tootsie Spawn Location #1"
+      ],
+      [
+        -4028,
+        3069,
+        "Tootsie Spawn Location #2"
+      ],
+      [
+        -4340,
+        3263,
+        "Tootsie Spawn Location #3"
+      ],
+      [
+        -4618,
+        3315,
+        "Tootsie Spawn Location #4"
+      ]
     ]
   },
   {
     "id": "leon-correo-messi-ronaldo-card",
     "title": "León Correo Collectible Card (Messi & Ronaldo)",
-    "description": "Track down the 'León Correo' Vice City Club de Fútbol collectible card—a clever crossover homage to both Lionel Messi and Cristiano Ronaldo.",
+    "description": "Track down the clever crossover homage to both Lionel Messi and Cristiano Ronaldo.",
     "content": [
       "Among GTA 6's collectible sports cards is \"León Correo,\" a Vice City Club de Fútbol superstar whose pink-and-black team crest openly parodies Inter Miami CF. The name itself is a bilingual pun directly referencing Lionel Messi: \"León\" nods to Leo, while \"Correo\" is Spanish for mail or message—\"Messi.\"",
       "The card artwork depicts a young, long-haired Messi wearing a headband in a turquoise striped kit reminiscent of his early FC Barcelona era. However, Rockstar slipped a double reference onto the same card: Correo wears the number 7 jersey and boasts 60 games played, 53 goals, and 18 assists—mirroring Cristiano Ronaldo's iconic #7 shirt and world-leading 2023 goal tally.",
@@ -1981,21 +1996,21 @@
         "Gold Variant — Ravella Drive Mansion (South Capri), 2F right bedroom on marble TV stand"
       ],
       [
-        -1366,
-        -2336,
+        -1373,
+        -2332,
         "Silver Variant — Peacock Bay complex (SW 3rd Ave), corkboard outside Room 017"
       ],
       [
-        1142,
-        2317,
+        1141,
+        2310,
         "Dusty Pink Variant — Waterfront Suites (North Washington Island), 1F corner room next to TV"
       ]
     ]
   },
   {
     "id": "five-burg-underwater-bunkers",
-    "title": "5 BURG Industries Underwater Bunkers",
-    "description": "Equip scuba gear and dive beneath five offshore yellow buoys to explore BURG Industries' secret underwater research bunkers, alien runes, and Meteorite Fragments.",
+    "title": "5 BURG Underwater Bunkers",
+    "description": "Equip scuba gear and explore BURG Industries' secret underwater research bunkers.",
     "content": [
       "Scattered across the deep ocean waters surrounding Leonida—from west of Mile Zero and Key Lento up to Wild Hog Point and Little Hardin Island—are five genuine underwater research bunkers operated by BURG Industries. Each submerged habitat sits beneath a yellow offshore marker buoy or platform and is entered by swimming up through a pressurized moon-pool hatch on its underside.",
       "Players will need scuba gear (unlocked during Chapter 1's \"Island Dreams\") to survive the deep dives, especially at Facility #5 east of Key Lento. Exploring each bunker counts toward Leonida's 33 Underwater Discoveries for 100% completion and the \"A Long Road\" trophy.",
@@ -2014,13 +2029,13 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -8804,
-        -6710,
-        "BURG Facility #1 (West of Mile Zero / South of Riquezas Keys) — Safe code 80085 (Meteorite), alien rune markings & Zanda Burg email"
+        -1544,
+        -6836,
+        "BURG Facility #5 (East of Key Lento, Mariana County) — Deepest dive; Meteorite Fragment & laptop revealing safe code 80085"
       ],
       [
-        904,
-        5536,
+        853,
+        5545,
         "BURG Facility #2 (East of Little Hardin Island, Leonard County) — Meteorite Fragment, cocaine, adrenaline & Ancient Bracelet on seabed"
       ],
       [
@@ -2034,9 +2049,9 @@
         "BURG Facility #4 (North of Mile Zero Air Station, Mariana County) — Meteorite Fragment & FIB scrutiny emails"
       ],
       [
-        -1544,
-        -6836,
-        "BURG Facility #5 (East of Key Lento, Mariana County) — Deepest dive; Meteorite Fragment & laptop revealing safe code 80085"
+        -8786,
+        -6751,
+        "BURG Facility #1 (West of Mile Zero / South of Riquezas Keys) — Safe code 80085 (Meteorite), alien rune markings & Zanda Burg email"
       ]
     ]
   },
@@ -2222,9 +2237,9 @@
   {
     "id": "in-the-tall-grass-belville",
     "title": "In The Tall Grass",
-    "description": "Walk into the sugar cane fields north of Belville in the dead of night to be stalked by an unseen child's voice inspired by Stephen King's 'In the Tall Grass.'",
+    "description": "Walk into the sugar cane fields north of Belville in the dead of night to be stalked by an unseen child's voice.",
     "content": [
-      "Directly north of Belville in Leonard County—across the highway between Ambrosia and Waning Sands—dense rows of towering sugar cane hide one of GTA 6's eerie nocturnal horror encounters, showcased on X by xzniko.",
+      "Directly north of Belville in Leonard County—across the highway between Ambrosia and Waning Sands—dense rows of towering sugar cane hide one of GTA 6's eerie nocturnal horror encounters.",
       "Park along the dirt track bordering the cane fields at night (listed on maps between 11:00 PM and 4:00 AM, most reliably triggered around 1:50–4:30 AM with your radio turned down and flashlight out). As you push deeper into the stalks, an unseen child's voice cries out for help ('Hey, lady! Over here!', 'Come quickly!') while constantly shifting direction whenever you approach.",
       "Keep wandering through the cane and the voice turns menacing ('Behind you!', 'Can you hear me? ... I know you can.', 'Don't look. Don't move.'), culminating in a scream and 'It's too late!' No physical NPC ever spawns and there is no item reward—just a chilling audio homage to Stephen King and Joe Hill's 2012 horror novella In the Tall Grass."
     ],
@@ -2233,23 +2248,22 @@
     "tags": [
       "Belville",
       "Horror",
-      "Reference",
-      "Easter Egg"
+      "Reference"
     ],
     "source": "https://x.com/xzniko/status/2126281532738547871",
     "embed": "https://x.com/xzniko/status/2126281532738547871",
     "addedBy": "AdamStark",
     "pos": [
-      -1660,
-      3360
+      -1602,
+      3875
     ]
   },
   {
     "id": "leviathan-sea-monster-skeleton",
     "title": "Leviathan Sea Monster Skeleton",
-    "description": "Dive down to the deep seabed west of Bobcat Key in Mariana County to discover the colossal fossilized skeleton of a toothed sea monster.",
+    "description": "Dive down to the deep seabed west of Bobcat Key in Mariana County.",
     "content": [
-      "Deep on the ocean floor west of Bobcat Key in Mariana County—pinpointed at [-7472, -2833] by Radomski36368—rests the gargantuan skeletal remains of an unknown marine beast widely dubbed the 'Leviathan.'",
+      "Deep on the ocean floor west of Bobcat Key in Mariana County rests the gargantuan skeletal remains of an unknown marine beast widely dubbed the 'Leviathan.'",
       "Featuring a massive fanged skull, sweeping ribcage, and a sprawling spine along the sandy trench, the site is officially tracked as 'Aquatic Bones' (and nearby 'Bobcat Key Carcass') toward Leonida's 33 Underwater Discoveries for 100% completion.",
       "Like the Kraken sculptures, the Leviathan is purely a static environmental prop: it never moves, attacks, or unlocks a hidden boss encounter, though its presence ties into 'Leviathan lives in Leonida' coastal graffiti and smaller washed-up sea creature carcasses."
     ],
@@ -2269,23 +2283,22 @@
   },
   {
     "id": "pulp-fiction-hanks-waffles-diner",
-    "title": "Pulp Fiction Diner Robbery (Hank's Waffles)",
-    "description": "Jason and Lucia mirror Pumpkin and Honey Bunny from Tarantino's 'Pulp Fiction' inside a Hank's Waffles booth before holding up the diner.",
+    "title": "Pulp Fiction Diner Robbery",
+    "description": "Jason and Lucia mirror Pumpkin and Honey Bunny from Tarantino's 'Pulp Fiction'.",
     "content": [
       "During the Chapter 2 story mission 'Breakfast Run' at Hank's Waffles on the north end of Port Gellhorn, Rockstar stages a direct cinematic homage to the iconic opening diner holdup in Quentin Tarantino's 1994 classic Pulp Fiction.",
       "Before kicking open the doors with guns drawn to 'Money for Nothing,' Jason Duval and Lucia Caminos sit facing each other across a window booth with pistols resting in view, framed in a profile shot matching Tim Roth's Pumpkin and Amanda Plummer's Honey Bunny right before they leap up to rob Hawthorne Grill.",
-      "Highlighted by TheBaronEmerald alongside nine other major pop-culture nods, the tribute was openly confirmed by Rockstar SVP Robert Humphries as a deliberate love letter to Tarantino's outlaw duo."
+      "The tribute was openly confirmed by Rockstar SVP Robert Humphries as a deliberate love letter to Tarantino's outlaw duo."
     ],
-    "author": "TheBaronEmerald",
-    "date": "2026-11-27",
+    "author": "GatorKeys_",
+    "date": "2026-11-19",
     "tags": [
       "Port Gellhorn",
       "Movie",
-      "Reference",
-      "Easter Egg"
+      "Reference"
     ],
-    "source": "https://x.com/TheBaronEmerald/status/2126259921167561149",
-    "embed": "https://x.com/TheBaronEmerald/status/2126259921167561149",
+    "source": "https://x.com/GatorKeys_/status/2106041146224824736",
+    "embed": "https://x.com/GatorKeys_/status/2106041146224824736",
     "addedBy": "AdamStark",
     "pos": [
       -6187,
@@ -2407,7 +2420,7 @@
   {
     "id": "jake-paul-mike-tyson-radio-reference",
     "title": "Jake Paul vs. Mike Tyson Radio Reference",
-    "description": "Tune into Weazel News or WKTT Talk Radio—or read Weazel Sports on iFruit News—for a parody of the Jake Paul vs. Mike Tyson boxing match.",
+    "description": "Tune into Weazel News or WKTT Talk Radio for a parody of the Jake Paul vs. Mike Tyson boxing match.",
     "content": [
       "Spotlighted on X by SourceVI just days after launch (and even acknowledged on X by Jake Paul himself on November 23), GTA 6 pokes direct fun at the November 2024 Jake Paul vs. Mike Tyson Netflix boxing spectacle across Leonida's airwaves and iFruit News.",
       "While cruising around Leonida, listen closely to Weazel News bulletins and WKTT talk radio broadcasts—particularly segments on 'The Wipe'—to hear hosts hype up an absurd upcoming heavyweight exhibition bout pitting 22-year-old obnoxious social media star Jacob Parker against 86-year-old former world champion Tyler McNeil.",
@@ -2431,7 +2444,7 @@
   {
     "id": "rdr-undead-nightmare-jade-mask-painting",
     "title": "Undead Nightmare Ayauhtéotl Painting & Jade Mask",
-    "description": "Peek inside an open garage art studio on the northernmost island of Rialto Islands in Vice Beach to spot an oil painting of Ayauhtéotl holding Red Dead Redemption: Undead Nightmare's Jade Mask.",
+    "description": "Peek inside an open garage art studio on the northernmost island of Rialto Islands in Vice Beach.",
     "content": [
       "Along the northernmost residential waterfront on the Rialto Islands (Vespucci Island) in northern Vice Beach, an open garage-turned-art-studio contains a striking direct tribute to Red Dead Redemption: Undead Nightmare—shared first by Reddit users around November 24 and showcased in detail on X by SynthPotato.",
       "Mounted beside paintings and studio clutter is a large framed oil portrait of the Aztec goddess Ayauhtéotl clutching the glowing green Jade Mask—the ancient artifact stolen by Abraham Reyes in Undead Nightmare that unleashed the zombie plague across New Austin and Nuevo Paraíso.",
@@ -2440,46 +2453,44 @@
     "author": "SynthPotato",
     "date": "2026-11-29",
     "tags": [
-      "Vice Beach",
+      "Vespucci Island",
       "Red Dead",
-      "Reference",
-      "Easter Egg"
+      "Reference"
     ],
     "source": "https://x.com/SynthPotato/status/2126951524202922404",
     "embed": "https://x.com/SynthPotato/status/2126951524202922404",
     "addedBy": "AdamStark",
     "pos": [
-      509,
-      1474
+      527,
+      1460
     ]
   },
   {
     "id": "buckskin-swamp-lick-toad-shack",
     "title": "Buckskin Swamp 'Lick Toad' Shack",
-    "description": "Visit a dilapidated wooden shack on a small island in northeastern Buckskin Swamp and interact with the hidden container to lick a psychedelic toad.",
+    "description": "Visit a wooden shack on a small island in northeastern Buckskin Swamp and interact with the hidden container.",
     "content": [
-      "Tucked away on a tiny swampy islet in the northeastern corner of Buckskin Swamp in South Kelly County, a weathered wooden shack hides a bizarre free-roam interaction discovered by xGarbett.",
+      "Tucked away on a tiny swampy islet in the northeastern corner of Buckskin Swamp in South Kelly County, a weathered wooden shack hides a bizarre free-roam interaction.",
       "Step inside past the unresponsive resident sprawled out on a stained mattress in the corner and inspect the open plastic container sitting nearby, which gives you the prompt to 'LICK TOAD' before returning it.",
       "Taking a lick immediately induces a vivid hallucinogenic trip marked by double vision, heavy neon color saturation, and dizzy staggering—though unlike GTA V's peyote plants, it purely alters your screen and balance rather than transforming Jason or Lucia into a frog."
     ],
     "author": "xGarbett",
     "date": "2026-11-28",
     "tags": [
-      "Kelly County",
-      "Easter Egg"
+      "Kelly County"
     ],
     "source": "https://x.com/xGarbett/status/2126695425063395487",
     "embed": "https://x.com/xGarbett/status/2126695425063395487",
     "addedBy": "AdamStark",
     "pos": [
-      -3724,
-      1353
+      -3747,
+      1368
     ]
   },
   {
     "id": "psychic-rita-grayson-palm-reading",
-    "title": "Psychic Rita's Palm Reading (Grayson)",
-    "description": "Pay $50 to visit Psychic Rita in Grayson for a dynamic palm reading that reacts to your actual Relationship Status, Criminal Profile, and completed secrets.",
+    "title": "Psychic Rita's Palm Reading",
+    "description": "Pay $50 to visit Psychic Rita in Grayson for a dynamic palm reading.",
     "content": [
       "Inside a storefront in the rural town of Grayson in Lummox County (distinct from the Ocean Beach Psychic Readings shop), players can sit down with Psychic Rita for a $50 palm reading that appears to react dynamically to how you have been playing GTA 6.",
       "While viral clips shared by moreno1_angel claim Rita predicts the game's endings, she never directly spoils ending cutscenes or references Family Savings; instead, her readings read your save progress, completed mysteries, and two of the game's core ending-shaping metrics—Relationship Status (such as calling out a strained bond between Jason and Lucia) and Criminal Profile.",
@@ -2495,8 +2506,8 @@
     "embed": "https://x.com/moreno1_angel/status/2126490396494627014",
     "addedBy": "AdamStark",
     "pos": [
-      -5758,
-      6728
+      -5640,
+      6766
     ]
   },
   {
@@ -2543,22 +2554,22 @@
     ]
   },
   {
-    "id": "adler-creek-dinosaur-footprints",
-    "title": "Adler Creek Dinosaur Footprints",
-    "description": "Wade under the railway bridge over Adler Creek southwest of Moreau to uncover fossilized three-toed dinosaur tracks (Curiosity #8) and a headless corpse nearby.",
+    "id": "dinosaur-footprints",
+    "title": "Dinosaur Footprints",
+    "description": "Near the railway bridge in Adler Creek there are fossilized three-toed dinosaur tracks.",
     "content": [
       "Southwest of Moreau and east of Grayson along Rockledge Road—right beneath the timber railway trestle spanning Adler Creek west of the Paper Mill—players can uncover fossilized three-toed dinosaur footprints pressed straight into the creekside rock.",
-      "Showcased in Kiminino72's horror and mystery compilation, the prehistoric tracks count as one of Leonida's 35 official WAiNK Curiosities (#8) when photographed on foot with the in-game scanner—completely separate from the scrap-metal T-Rex sculpture found at the Mount Kalaga junkyard.",
+      "The prehistoric tracks count as one of Leonida's 35 official WAiNK Curiosities (#8) when photographed on foot with the in-game scanner—completely separate from the scrap-metal T-Rex sculpture found at the Mount Kalaga junkyard.",
       "While inspecting the stony riverbank under the bridge, look just north of the tracks beneath the trestle supports to spot a grim bonus detail: a decapitated body dumped at the water's edge."
     ],
-    "author": "Kiminino72",
-    "date": "2026-11-28",
+    "author": "AtakanGum",
+    "date": "2026-11-27",
     "tags": [
       "Lummox County",
       "Easter Egg"
     ],
-    "source": "https://x.com/Kiminino72/status/2126556697506324580",
-    "embed": "https://x.com/Kiminino72/status/2126556697506324580",
+    "source": "https://x.com/AtakanGum/status/2126285663905460720",
+    "embed": "https://x.com/AtakanGum/status/2126285663905460720",
     "addedBy": "AdamStark",
     "pos": [
       -4391,
@@ -2567,18 +2578,17 @@
   },
   {
     "id": "lake-bonner-killer-karen-hoa",
-    "title": "Lake Bonner HOA Serial Killer ('Killer Karen')",
-    "description": "Investigate four brutal HOA rule-violation crime scenes around Lake Bonner in Waning Sands after midnight, then ambush 'Killer Karen' in her Memory Court garage to claim the Maibatsu Memorial Sanchez, Karen's Knife, and $420.",
+    "title": "Lake Bonner Serial Killer",
+    "description": "Investigate four brutal HOA rule-violation crime scenes around Lake Bonner in Waning Sands after midnight.",
     "content": [
       "In the gated Lake Bonner cul-de-sac community of southern Waning Sands (Leonard County)—first brought to light by MemeioYT and mapped in full by xGarbett—a neighborhood Homeowners Association enforcer known as 'Killer Karen' is murdering residents over minor HOA infractions. Visit the neighborhood after midnight to inspect four crime scenes and violation notes (no strict order is required, though Victim 4's container needs the Chapter 3 Cut-Off Tool).",
-      "Track down the four victims around Lake Bonner: (1) SE outer curve behind a house by a pink painted wall reading 'WHITE WASH!!' (Rule 1.2.1 Aesthetics); (2) NE inner loop along Mamey Circle by a bloody lawnmower outside a side garage door reading 'Garden Waste' (Rule 3.3.1 Gardens); (3) SW inner curve inside a screened backyard pool reading 'FILTHY FORNICATOR!' (Rule 7.2.6 Pools); and (4) the construction site just southwest across the main road beside the canal, where cutting the lock on the SCOOP shipping container reveals 'NOISE POLLUTION' victim Dwayne (Rule 12.2.7 Noise).",
-      "After inspecting all four violation notes, head to Karen's house on the northwest corner of Memory Court and enter through the newly unlocked side garage door. Reading the HOA Rulebook triggers a pepper-spray and knife ambush by Karen; defeating her unlocks her unique 'Karen's Knife' melee weapon, $420 stashed inside the workbench drawer, and Dwayne's custom Maibatsu Memorial Sanchez dirt bike parked in the garage (note: installing a $1,200 tracker renames it to Jason's or Lucia's Sanchez and removes the 'Memorial' label; it can also be sold for roughly $2,750 and does not count toward 100% completion)."
+      "Track down the four victims around Lake Bonner: (1) SE outer curve behind a house by a pink painted wall reading 'WHITE WASH!!' (Rule 1.2.1 Aesthetics); (2) NE inner loop along Mamey Circle by a bloody lawnmower inside the garage reading 'Garden Waste' (Rule 3.3.1 Gardens); (3) SW inner curve inside a screened backyard pool reading 'FILTHY FORNICATOR!' (Rule 7.2.6 Pools); and (4) the construction site just southwest across the main road beside the canal, where cutting the lock on the SCOOP shipping container reveals 'NOISE POLLUTION' victim Dwayne (Rule 12.2.7 Noise).",
+      "After inspecting all four violation notes, head to Karen's house on the northwest corner of Memory Court and enter through the newly unlocked side garage door. Reading the HOA Rulebook triggers a pepper-spray and knife ambush by Karen; defeating her unlocks some money stashed inside the workbench drawer, and a custom Maibatsu Memorial Sanchez dirt bike parked in the garage (note: installing a $1,200 tracker renames it to Jason's or Lucia's Sanchez and removes the 'Memorial' label; it can also be sold for roughly $2,750 and does not count toward 100% completion)."
     ],
     "author": "MemeioYT",
     "date": "2026-11-28",
     "tags": [
       "Waning Sands",
-      "Leonard County",
       "Horror",
       "Secret Quest",
       "Vehicle",
@@ -2590,38 +2600,38 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        107,
-        3354,
-        "Victim 1: SE Outer Curve ('WHITE WASH!!') — Check pink wall behind house after midnight"
+        150,
+        3388,
+        "Victim 1: SE Outer Curve ('WHITE WASH!!') — Check pink wall behind house"
       ],
       [
-        78,
+        100,
         3566,
-        "Victim 2: NE Mamey Circle ('Garden Waste') — Inspect bloody lawnmower by side garage door"
+        "Victim 2: NE Mamey Circle ('Garden Waste') — Inspect garage"
       ],
       [
-        -5,
-        3428,
-        "Victim 3: SW Inner Curve ('FILTHY FORNICATOR!') — Check note beside screened backyard pool"
+        10,
+        3412,
+        "Victim 3: SW Inner Curve ('FILTHY FORNICATOR!') — Check backyard pool"
       ],
       [
-        -128,
-        3488,
+        -115,
+        3460,
         "Victim 4: SW Construction Site ('NOISE POLLUTION') — Open locked SCOOP container with Chapter 3 Cut-Off Tool"
       ],
       [
-        -65,
-        3663,
-        "Finale: Karen's House (Memory Court NW Corner) — Enter side garage door, read HOA Rulebook & claim Maibatsu Memorial Sanchez, Karen's Knife & $420"
+        -83,
+        3596,
+        "Finale: Karen's House (Memory Court NW Corner) — Enter side garage door, read HOA Rulebook & claim Maibatsu Memorial Sanchez and some money"
       ]
     ]
   },
   {
     "id": "police-cat-officer-whiskers",
     "title": "Police Cat (Officer Whiskers)",
-    "description": "Visit the lakeside gazebo at Farmer Scrumpy's Red Apple Orchard north of Port Gellhorn to pet, feed, and study a cat wearing a miniature police cap—a nod to 'Barnyard Blue.'",
+    "description": "Visit the lakeside gazebo at Farmer Scrumpy's Red Apple Orchard to find a cat wearing a miniature police cap.",
     "content": [
-      "Strolling around the wooden gazebo beside the pond at Farmer Scrumpy's Red Apple Orchard in northern Kelly County (north of Port Gellhorn), players can encounter an adorable tuxedo cat wearing a tiny law-enforcement cap—highlighted on X by DETONATEDcom.",
+      "Strolling around the wooden gazebo beside the pond at Farmer Scrumpy's Red Apple Orchard in northern Kelly County (north of Port Gellhorn), players can encounter an adorable tuxedo cat wearing a tiny law-enforcement cap.",
       "Targeting the feline with the in-game Study prompt officially names it 'Police Cat,' while allowing Jason or Lucia to pet and feed the tiny deputy right there on the orchard grounds.",
       "The dressed-up kitty is a playful reference to Officer Whiskers, one of the anthropomorphic animal cops featured in Weazel TV's animated cartoon series 'Barnyard Blue' (also parodied in the Snapmatic 'Barnyard Blue: Hot Fursuit' meme post)."
     ],
@@ -2629,14 +2639,13 @@
     "date": "2026-11-28",
     "tags": [
       "Kelly County",
-      "Reference",
-      "Easter Egg"
+      "Reference"
     ],
     "source": "https://x.com/DETONATEDcom/status/2126472111569146242",
     "embed": "https://x.com/DETONATEDcom/status/2126472111569146242",
     "addedBy": "AdamStark",
     "pos": [
-      -5866,
+      -5832,
       5277
     ]
   }
