@@ -494,9 +494,9 @@
   {
     "id": "wades-podcast-appearance",
     "title": "Wade's Podcast Appearance",
-    "description": "Tune into the \"Final Act\" true-crime podcast to hear Wade Hebert interviewed from prison after taking the fall for Floyd and Debra's murders.",
+    "description": "Open the radio's On Demand menu and play Episode 1 (\"I Was in a Titty Bar\") of the \"Final Act\" true-crime podcast to hear Wade Hebert interviewed from prison after taking the fall for Floyd and Debra's murders.",
     "content": [
-      "Grand Theft Auto VI bridges the thirteen-year gap since Grand Theft Auto V through its on-demand car radio podcasts, most notably a true-crime conspiracy show titled \"Final Act\" (featured under the Vice City True Stories banner). Hosted by investigative journalists Reagan Carter and J.B. Bradshaw, the multi-episode series digs into the chaotic aftermath of the 2013 Los Santos crime wave and reveals the grim fate of Trevor Philips' loyal juggalo sidekick, Wade Hebert.",
+      "Grand Theft Auto VI bridges the thirteen-year gap since Grand Theft Auto V through its on-demand radio podcasts—most notably the four-part true-crime series \"Final Act.\" To listen while driving (or on foot with earbuds/headphones), hold Left on the D-Pad to open the radio wheel, push Down on the Right Stick to switch to the On Demand menu, select \"Final Act,\" and start with Episode 1: \"I Was in a Titty Bar\" (named after Wade's infamous courtroom alibi; subsequent episodes—\"Juggling with Dog Turds,\" \"Sucked Into a Girl-Pool,\" and \"Meltdown\"—unlock as you progress). Hosted by Reagan Carter (with appearances from Franklin's cousin J.B. Bradshaw), the series digs into the 2013 Los Santos crime wave and reveals the grim fate of Trevor Philips' loyal juggalo sidekick, Wade Hebert.",
       "As new episodes unlock across the campaign, listeners learn that Wade was arrested in 2014, pinned with the grisly murders of his cousin Floyd Hebert and Floyd's fiancée Debra in their Vespucci Beach condo, and sentenced to 50 years in a maximum-security penitentiary. During a prison interview on the podcast, Matthew Maher reprises his role as Wade, who remains fiercely protective of his old crew even behind bars. When shown a photograph of Michael De Santa, Franklin Clinton, and Trevor, Wade refuses to name his \"BFF,\" describes Michael as a clever family man, and calls Franklin a \"street rascal.\"",
       "The podcast hosts openly doubt that the gullible Wade could ever be a criminal mastermind, zeroing in on his accidental slip-up asking what happened with \"robbing all them banks\" before hastily claiming the trio are just respected businessmen. Across its run, \"Final Act\" weaves a hilarious meta-narrative around the events of GTA V, complete with additional returning voice cameos from retired FIB agent Dave Norton and Vinewood movie producer Solomon Richards."
     ],
@@ -733,11 +733,11 @@
   {
     "id": "collateral-tom-cruise-encounter",
     "title": "Collateral / Tom Cruise-Style Encounter",
-    "description": "A silver-haired hitman in a dark suit and sunglasses hijacks your car at gunpoint and forces you to chauffeur him to Harborside Park in Vice Beach, recreating Tom Cruise's Vincent from Collateral.",
+    "description": "A silver-haired hitman in a dark suit and sunglasses hijacks your car at gunpoint and forces you to chauffeur him to Harborside Park in Vice Beach.",
     "content": [
-      "While driving through Vice City and Vice Beach, players can trigger a 'Forced Driver' random encounter that pays direct homage to Michael Mann's 2004 neo-noir thriller Collateral, starring Tom Cruise and Jamie Foxx. When you slow down or idle near the curb, a calm, gray-haired man wearing a tailored suit and dark sunglasses climbs into your car and holds you at gunpoint.",
-      "Channeling Tom Cruise's contract killer Vincent, the passenger tells Jason he needs to 'borrow' him, barks 'You drive when I say drive, you stop when I say stop,' forces him to run a red light so traffic cameras log his face, and orders him to ignore an incoming phone call from Lucia during the ride to Harborside Park in Vice Beach.",
-      "Upon arriving at Harborside Park, the hitman steps out of the vehicle, delivers Vincent's famous alleyway line—'Yo, homie'—and executes two targets on the spot. Once he walks away (or if you gun him down), you can raid the nearby stash house for cash and a duffel bag of contraband at the cost of a two-star wanted level."
+      "While driving through Vice City and Vice Beach, players can trigger a 'Forced Driver' random encounter that pays direct homage to Michael Mann's 2004 neo-noir thriller Collateral, starring Tom Cruise and Jamie Foxx. When you idle alone near the curb in a 4- or 5-door vehicle with the radio turned off, a calm, gray-haired man wearing a tailored suit and dark sunglasses climbs into your back seat and holds you at gunpoint (works as either Jason or Lucia, as long as you are solo).",
+      "Channeling Tom Cruise's contract killer Vincent, the passenger tells Jason or Lucia he needs to 'borrow' them, barks 'You drive when I say drive, you stop when I say stop,' forces you to run a red light so traffic cameras log your face, and orders you to keep the radio off and ignore your phone if anyone calls during the ride to Harborside Park in Vice Beach.",
+      "Upon arriving at Harborside Park, the hitman steps out of the vehicle, delivers Vincent's famous alleyway line—'Yo, homie'—and executes two targets on the spot. Once he walks away (or if you gun him down), you can raid the nearby stash compound for loose cash and a duffel bag of narcotics (worth around $4,000–$16,000 when fenced with Tyrone) at the cost of a two-star wanted level."
     ],
     "author": "DiscussingFilm",
     "date": "2026-11-20",
@@ -750,8 +750,8 @@
     "embed": "https://x.com/DiscussingFilm/status/2123803038364094965",
     "addedBy": "AdamStark",
     "pos": [
-      1310,
-      1140
+      1777,
+      498
     ]
   },
   {
@@ -1614,12 +1614,12 @@
   },
   {
     "id": "saw-couch-trap-hyde-island",
-    "title": "SAW Bomb-Collar Trap & Couch Kidnapping (Hyde Island)",
-    "description": "Help a woman with an injured wrist lift a couch into a pickup truck in Vice City to wake up on Hyde Island locked in a SAW-style explosive bomb collar.",
+    "title": "SAW Bomb-Collar Trap & Couch Kidnapping",
+    "description": "Help a woman with an injured wrist lift a couch into a pickup truck (or travel solo to Hyde Island) to wake up locked in a SAW-style explosive bomb collar.",
     "content": [
-      "While exploring Vice City alone as either Jason or Lucia, you can encounter a woman standing beside a pickup truck with an injured wrist who politely asks for your help lifting a couch into the truck bed—a chilling reference to serial killer Ted Bundy’s real-life couch ruse and Buffalo Bill’s abduction scene in The Silence of the Lambs. Accepting her request and lifting the sofa leaves your character vulnerable as an unseen assailant jabs a tranquilizer syringe into your neck from behind (players can also trigger the scenario directly by boating to the western docks of Hyde Island at the far northern edge of Lummox County at night). Going together as a duo prevents the event from triggering, and the encounter is one-time only.",
+      "While exploring Leonida alone as either Jason or Lucia—spotted in towns including Vice City, Grayson, Belville, and Millport—you can encounter a woman standing beside a pickup truck with an injured wrist who politely asks for help lifting a couch into the truck bed, a chilling reference to Ted Bundy’s real-life couch ruse and Buffalo Bill’s abduction scene in The Silence of the Lambs. Accepting her request leaves your character vulnerable as an unseen assailant jabs a tranquilizer syringe into your neck from behind (if you have not triggered the roadside ambush yet, traveling solo to Hyde Island at the northern edge of Lummox County and walking around on foot also triggers the tranquilizer kidnapping directly). Going together as a duo prevents the event from triggering, and the encounter is one-time only.",
       "You regain consciousness stripped of all weapons and equipment inside a dimly lit shipping container bathed in red light, with a heavy metal bomb collar locked around your neck. A flickering CRT television switches on as a Jigsaw-inspired voice welcomes you to his \"natural selection\" hunting ground on Hyde Island, warning that stepping outside the safe zone or tampering with the lock will detonate the collar instantly.",
-      "Grab the Scorpio Nipper .38 revolver (loaded with just two bullets) from the table outside the container and move quietly between the island’s floodlit outposts to scavenge stronger firearms while avoiding the killer’s attack dog. Hunt down and eliminate the armored, night-vision-wearing stalker known as The Hunter to loot between $20,000 and $30,000 in cash alongside his one-of-a-kind camouflaged Island Poacher FF-50 .50 Cal heavy sniper rifle, then interact with the terminal inside the western boathouse to disarm the bomb collar and escape."
+      "Grab the Scorpio Nipper .38 pistol (loaded with just two bullets) from the table outside the container and move quietly between the island’s floodlit outposts to scavenge stronger firearms while dealing with the killer’s attack dog, Caesar (who can be killed to avoid being tracked or mauled). Hunt down and eliminate the armored, night-vision-wearing stalker known as The Hunter to claim his one-of-a-kind camouflaged Island Poacher FF-50 .50 Cal heavy sniper rifle, then follow the western boathouse instructions—where the masked voice congratulates you as \"contestant twenty-two\"—to recover your confiscated gear, disarm the bomb collar, and collect your cash payout alongside a BuckMe transfer (commonly $10,000–$15,000 in cash plus a $15,000 digital transfer)."
     ],
     "author": "DiscussingFilm",
     "date": "2026-11-24",
@@ -1635,8 +1635,8 @@
     "embed": "https://x.com/DiscussingFilm/status/2125080152959049958",
     "addedBy": "AdamStark",
     "pos": [
-      -2756,
-      8831
+      -2787,
+      8818
     ]
   },
   {
@@ -1822,11 +1822,11 @@
   {
     "id": "bonnie-and-clyde-martha-lyle",
     "title": "Bonnie & Clyde (Martha Washington & Lyle McKenzie)",
-    "description": "Uncover the 1964 Leonida Lovebirds hideouts in Lummox County to claim Martha's 1922 Pistol, Lyle's H&L .38 Revolver, a collectible card, and Martha's custom Vamos.",
+    "description": "Uncover the 1964 Leonida Lovebirds hideouts in Lummox County.",
     "content": [
       "Deep in the woods of northern Lummox County, Rockstar pays direct homage to outlaws Bonnie Parker and Clyde Barrow with the tragic 1964 tale of the \"Leonida Lovebirds,\" Martha Washington and Lyle McKenzie. Begin north of Moreau off Rockledge Road at the Outlaw's Cabin, where you can scan the site with the WAiNK app and read the bronze historical plaque commemorating Officers Daniel Corman (29) and Chris Deponte (34), who lost their lives there on September 4, 1964.",
       "Because the cabin's front entrance is caved in, circle behind to the southeastern cellar stairs, climb the interior stairs back up into the main room, and search the fireplace chimney to drop Martha's unique 1922 Pistol alongside $500 in cash and the Brianna Blue (Pink) collectible card. Next, follow Rockledge Road westward toward Bonanza to locate a hidden abandoned shed harboring the couple's custom getaway muscle car, the Declasse Martha's Vamos.",
-      "Before climbing into the driver's seat, driving away, or registering the Vamos at a garage, be sure to pop open the trunk first—inside lies Lyle's H&L .38 Revolver alongside their scrapbook, which becomes permanently missable if you take the car too early. Keeping Declasse Martha's Vamos also unlocks the \"Cataclysm\" cheat."
+      "Check the table behind the car to inspect their Old Scrapbook, and before climbing into the driver's seat, driving away, or registering the Vamos at a garage, be sure to pop open the trunk first—inside lies Lyle's H&L .38 Revolver, which becomes permanently missable if you take the car too early. Discovering Declasse Martha's Vamos also counts toward unlocking the \"Cataclysm\" cheat (accessible under Progress > Cheats after completing the main story)."
     ],
     "author": "rehwaldgf",
     "date": "2026-11-25",
@@ -1843,14 +1843,14 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -3561,
-        8142,
+        -3556,
+        8150,
         "Step 1: Outlaw's Cabin (North of Moreau, off Rockledge Rd) — Scan WAiNK landmark, read 1964 plaque, enter SE cellar for Martha's 1922 Pistol, $500 & Brianna Blue (Pink) card"
       ],
       [
-        -3994,
-        8288,
-        "Step 2: Abandoned Shed (Bonanza, off Rockledge Rd) — Open trunk for Lyle's H&L .38 Revolver & scrapbook before taking Declasse Martha's Vamos"
+        -4009,
+        8299,
+        "Step 2: Abandoned Shed (Bonanza, off Rockledge Rd) — Inspect Old Scrapbook on the table behind the car, and open the trunk for Lyle's H&L .38 Revolver before taking Declasse Martha's Vamos"
       ]
     ]
   },
