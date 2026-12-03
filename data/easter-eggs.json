@@ -2,26 +2,26 @@
   {
     "id": "haymarket-killer-clown",
     "title": "Haymarket Killer Clown",
-    "description": "Ride the balloon-filled elevator in the Haymarket building at night and a killer clown lunges out of the dark. He can't hurt you.",
+    "description": "Ride the balloon-filled elevator in the Haymarket building at night for a killer clown jumpscare, then check Snapmatic and the hallway floor to uncover Benny \"Boo\" Bedson's \"Scared Shit\" prank show.",
     "content": [
-      "Found by xGarbett and posted on November 23, 2026. Inside the Haymarket building on the Vice Beach waterfront, an elevator full of balloons hides a scripted horror scare.",
-      "Reported steps: go to Haymarket at night, head for the lift lobby on the left and take the elevator that is full of balloons (one guide says it is the second elevator). The doors close, the balloons drop to the floor and carnival music starts playing.",
-      "Then the balloons drift back up to the ceiling, the lights flicker and the music turns eerie. When the lights go out, a clown with a bloody face and a blade lunges at you. Another blackout follows and he vanishes.",
-      "The clown cannot hurt you and there is no reward, it is purely a scare. One guide calls it a random event, so it may not trigger on every ride. Guides disagree on small details such as which lift to use, the weapon and the area name, so treat them as community reports."
+      "Inside the Haymarket building on Ocean Beach's waterfront (Vice Beach), an elevator packed with balloons hides a scripted horror jumpscare staged by viral prankster Benny \"Boo\" Bedson for his hidden-camera show, \"Scared Shit.\"",
+      "Visit Haymarket late at night (between roughly 10:00 PM and 4:00 AM) and head to the left lift lobby. When active, the left elevator displays a \"Sorry, Out of Order\" sign with a single red balloon floating beside it—step into the adjacent working lift filled with red, purple, and gold balloons and press the button for the Roof. Carnival music plays as the balloons drop, then drift back up while fog fills the cabin and the lights flicker out before a bloodied clown with a machete lunges at you and vanishes.",
+      "The clown cannot hurt you, and once the doors open at the top, look on the floor outside the elevator to find a pink \"Scared Shit\" Show Card / Carnival Ticket reading: \"One free pair clean underwear. Courtesy of the show Scared Shit with Benny 'Boo' Bedson.\" Checking Snapmatic on your phone afterward also reveals a prank clip posted by Benny Boo mocking your reaction (\"ZERO SURVIVAL INSTINCTS\" / \"THEY'RE SPOOKED BRO!\").",
+      "Completing this elevator scare before visiting Big House Storage Inc. in Southern Crosstown adds unique crossover dialogue from Benny's crew during that follow-up prank, referencing how they already got you with the clown elevator."
     ],
     "author": "xGarbett",
     "date": "2026-11-23",
     "tags": [
       "Vice Beach",
       "Horror",
-      "Easter Egg"
+      "Snapmatic"
     ],
     "source": "https://x.com/xGarbett/status/2124710910283657418",
     "embed": "https://x.com/xGarbett/status/2124710910283657418",
     "addedBy": "AdamStark",
     "pos": [
-      1940,
-      620
+      1245,
+      588
     ]
   },
   {
@@ -266,24 +266,44 @@
   {
     "id": "pet-sematary-cemetery",
     "title": "Pet Sematary-Style Cemetery",
-    "description": "Follow the eerie, simultaneous cries of a missing dog and cat into the woods off SR-73 south of Grayson to uncover a candle-lit pet graveyard.",
+    "description": "Track a vanishing black ghost cat across Grayson at night to unlock the occult Benson Rentals office (Zombie Deer tattoo), then follow the cat up the hill to light the final candle at the Pet Cemetery.",
     "content": [
-      "In the rural town of Grayson in southwestern Lummox County, observant players will notice missing-pet flyers plastered across walls—searching for a dog named Scramps, a house cat, and a rabbit—alongside an abandoned white building defaced with occult symbols and the warning \"YOU ARE NOT ALONE OUT HERE.\" Heading south of Grayson off State Road 73 (SR-73) and venturing deep into the surrounding forest reveals the dark fate of those missing animals.",
-      "As you trek through the dense pines off SR-73, eerie, overlapping cries of a dog and a cat echo simultaneously through the woods. Following the unsettling animal noises leads to a secluded ritual clearing containing a small circle of stone pet graves, a food bowl, teddy bears, and a candle-lit stone altar. Pulling out your in-game smartphone and scanning the headstones with the WAiNK app officially logs the site as \"Pet Cemetery\" (Curiosity #19 of the 35 WAiNK Curiosities required for 100% completion).",
-      "The hidden graveyard and the spectral cries of the supposedly dead animals are a chilling nod to Stephen King's iconic 1983 horror novel Pet Sematary. Combined with the nearby occult ritual markings in Grayson, the Easter Egg implies that someone in Lummox County attempted to bring the town's lost pets back from beyond the grave."
+      "In the rural town of Grayson in southwestern Lummox County, missing-pet flyers cover local walls while the abandoned Benson Rentals (Benson Real Estate) storefront along SR-45 sits locked behind occult graffiti. To begin the mystery, explore Grayson at night—listening for loud meowing around the Grayson Pay 'n' Spray, Marlin's Bait Shop, and the east Grayson shop strip near Ledford Motorcycles—and approach the black ghost cat at two of its three possible spawn spots until it vanishes (advance time or sleep between sightings if needed).",
+      "After triggering two sightings, return to Grayson to find the black cat waiting outside the now-unlocked Benson Rentals office in the strip of shops north of the Pay 'n' Spray (once unlocked, you can enter day or night). Inside the candle-lit ritual room, examine the spiral notepad on the table and scan the Tattoo Magazine underneath the table with the WAiNK app to permanently unlock the 'Zombie Deer' tattoo style.",
+      "For the final step, leave Benson Rentals at night and follow the black cat south up the wooded hill off SR-73 (activating Focus helps track its trail in the dark) to a hidden clearing filled with small graves—a chilling homage to Stephen King's Pet Sematary. Approach the ring of candles surrounding the dead cat, light the only unlit candle to resurrect it, and scan the headstones with WAiNK to log 'Pet Cemetery' as one of Leonida's 35 WAiNK Curiosities."
     ],
     "author": "GatorKeys_",
     "date": "2026-11-20",
     "tags": [
       "Lummox County",
-      "Reference"
+      "Horror",
+      "Reference",
+      "Easter Egg"
     ],
     "source": "https://x.com/GatorKeys_/status/2123576544811430342",
     "embed": "https://x.com/GatorKeys_/status/2123576544811430342",
     "addedBy": "AdamStark",
     "pos": [
-      -5620,
-      6629
+      [
+        -5750,
+        6615,
+        "Step 1 (Cat Spot #1): Grayson Pay 'n' Spray (SR-45) — Approach the black cat at night until it vanishes (trigger 2 of 3 spots)"
+      ],
+      [
+        -5645,
+        6805,
+        "Step 1 (Cat Spot #2): East Grayson Shop Strip / Woods — Alternate black cat sighting along SR-45"
+      ],
+      [
+        -5655,
+        6770,
+        "Step 2: Benson Rentals (Shop Strip on SR-45) — Enter after 2 cat sightings, read the note & scan Zombie Deer Tattoo Magazine with WAiNK"
+      ],
+      [
+        -5620,
+        6629,
+        "Step 3 (Finale): Pet Cemetery (Woods off SR-73) — Follow the cat at night, light the last unlit candle to revive it & scan with WAiNK"
+      ]
     ]
   },
   {
