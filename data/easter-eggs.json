@@ -1101,7 +1101,7 @@
         "Substation 11 ('B' — South Hamlet) — Pull D lever"
       ],
       [
-        -3763,
+        -3763, 
         -1707,
         "Substation 12 ('Y' — Breakwater Quarry, SW of Airport) — Pull W lever"
       ],
@@ -2735,6 +2735,78 @@
         -5805,
         "Goose Key Carcass — Bones in the bushes off northern Mile Zero Air Station (restricted military base, + nearby Meteorite)"
       ]
+    ]
+  },
+  {
+    "id": "classic-gta-keyboards",
+    "title": "Classic GTA Theme Keyboard",
+    "description": "Head to the back of the Simply Sound electronics store in Downtown Vice City and press Demo on the display keyboard.",
+    "content": [
+      "Inside the Simply Sound electronics shop in Downtown Vice City (just off the Vice Civic Center near Downtown Metro Station North—where you can also buy phone cases, earbuds, and headphones), walk to the back of the store to find an interactive keyboard/synthesizer on display.",
+      "Approaching the keyboard brings up a DEMO button prompt. Activating it cycles through three nostalgic melodies from earlier Grand Theft Auto games: the original GTA: Vice City (2002) opening theme, the GTA IV main theme (\"Soviet Connection\"), and the Mr. Whoopee ice cream truck jingle from GTA III and Vice City.",
+      "This same DEMO keyboard Easter Egg can also be triggered on a handful of other synthesizers around Leonida—including inside Dre'Quan's recording studio during the Chapter 3 mission \"Dealer's Choice\" (spotted by oldbutgamer), a makeshift garage studio on northern Vespucci Island, and a house near Buckskin Swamp."
+    ],
+    "author": "oldbutgamer",
+    "date": "2026-12-01",
+    "tags": [
+      "Vice City",
+      "Reference"
+    ],
+    "source": "https://x.com/oldbutgamer/status/2127770985688711254",
+    "embed": "https://x.com/oldbutgamer/status/2127770985688711254",
+    "addedBy": "AdamStark",
+    "pos": [
+      -852,
+      109
+    ]
+  },
+  {
+    "id": "braithwaite-manor-dog-house-capri",
+    "title": "Braithwaite Manor Dog House",
+    "description": "Visit the backyard of a waterfront villa in western Capri to find a miniature Braithwaite Manor dog house.",
+    "content": [
+      "At the end of the Coconut Cove Ct cul-de-sac in western Capri (Mariana County), walk down the side path of the large yellow waterfront villa into the backyard overlooking the Gulf of Leonida to uncover a faithful Red Dead Redemption 2 Easter Egg.",
+      "Sitting on the grass with white columns, wrap-around porches, and side stairs is a detailed two-story miniature replica of Braithwaite Manor, complete with a hanging sign reading \"GERTRUDE\"—a nod to Gertrude Braithwaite from RDR2. A unique pink-and-green-dyed poodle named Gertrude lives there and can be petted or logged with the Study prompt as one of Leonida's 23 unique \"Other\" animals.",
+      "Climb the wooden staircase along the right side of the dog house onto its roof to collect the Ratface (Maroon) comic card (from The Legends of Ratface set) resting on the rooftop dog bed."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-01",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Red Dead",
+      "RDR2"
+    ],
+    "source": "https://x.com/xGarbett/status/2127748749585756188",
+    "embed": "https://x.com/xGarbett/status/2127748749585756188",
+    "addedBy": "AdamStark",
+    "pos": [
+      -7475,
+      355
+    ]
+  },
+  {
+    "id": "neptune-rises-dom-sakamoto",
+    "title": "Giant Under the Bridge",
+    "description": "Inspect Dom Sakamoto's \"Neptune Rises\" concrete sculpture clutching a pickup truck.",
+    "content": [
+      "Despite viral social media clips framing it as a \"giant sleeping under a bridge,\" the colossal stone figure beneath the Dominoe St / Flamingo Pkwy causeway bridge at the northern end of Washington Beach (southeast of Xero Gas) is actually \"Neptune Rises,\" a public sculpture created by in-world artist Dom Sakamoto.",
+      "Shining a flashlight into the dark underpass reveals giant concrete titans emerging from the ground and crushing a rusted, graffiti-covered 1930s pickup truck—a direct parody of the real-life Fremont Troll sculpture under Seattle's Aurora Bridge (which clutches a Volkswagen Beetle). A brass plaque on the adjacent pillar explains the piece depicts \"the rising sea's inevitable vengeance upon Leonida\" while ironically thanking \"the support of Globe Oil.\"",
+      "Open the WAiNK app on your phone to scan the monument as one of Leonida's 23 WAiNK Sculptures (the entry jokes that 83% of polled locals thought it showed \"two naked homeless men fighting over a truck\"), and inspect the Magazine Tattoo beside a broken chair under the bridge to unlock the \"Vice City Monster Sculpture\" tattoo."
+    ],
+    "author": "Kiminino72",
+    "date": "2026-12-01",
+    "tags": [
+      "Vice Beach",
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/Kiminino72/status/2127674487025844385",
+    "embed": "https://x.com/Kiminino72/status/2127674487025844385",
+    "addedBy": "AdamStark",
+    "pos": [
+      1274,
+      2757
     ]
   }
 ]
