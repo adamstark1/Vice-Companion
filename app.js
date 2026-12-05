@@ -112,7 +112,11 @@ const AVATARS = {
   its_faid: 'https://pbs.twimg.com/profile_images/1962046610591956992/zDslT3GG_normal.jpg',
   synthpotato: 'https://pbs.twimg.com/profile_images/2007883006791254016/TggAuZFW_normal.jpg',
   sourcevi: 'https://pbs.twimg.com/profile_images/2121785879215706112/itI1fRzY_normal.jpg',
-  moreno1_angel: 'https://pbs.twimg.com/profile_images/2110045676457365504/NDPkwjVy_normal.jpg'
+  moreno1_angel: 'https://pbs.twimg.com/profile_images/2110045676457365504/NDPkwjVy_normal.jpg',
+  volero87: 'https://pbs.twimg.com/profile_images/2118810479610966016/5i-6ZJxm_normal.jpg',
+  ifvhsteinfeld: 'https://pbs.twimg.com/profile_images/2115718722115522561/OseeUM_L_normal.jpg',
+  ijosephx2: 'https://pbs.twimg.com/profile_images/2110793428741103617/HOz1PT0Y_normal.jpg',
+  kianchopper: 'https://pbs.twimg.com/profile_images/2118027951996317697/RRyRbcYT_normal.jpg'
 };
 const pendingAvatars = {};
 
