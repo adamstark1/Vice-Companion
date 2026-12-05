@@ -199,7 +199,7 @@
     "content": [
       "One of Leonida's deepest Cold War conspiracy mysteries begins during the daytime at the Friends of Freedom memorial on Catalan Boulevard in eastern Downtown Vice City. Speaking with a veteran named José Bermúdez behind the monument and asking about the 1965 assassination of former President Joe S. Russo earns you the address to his Little Cuba apartment on NW 4th Avenue. Inside José's second-floor unit, bunker blueprints, a tape recording revealing Russo's birthday (January 3, 1917), and a photograph labeled \"Sharktooth Island\" point to the first underground facility in northeast Leonard County.",
       "At Sharktooth Island, entering 010317 into the hidden concrete bunker keypad and restoring the power triggers a coded radio broadcast. Deciphering the transmission with the Protocol #2 desk document yields the safe combination 2975, unlocking President Russo's 1922 Pistol alongside a classified \"Chiliad '62\" photograph of Russo shaking hands with an extraterrestrial. Written on the back of the photo is the word \"OBSESS,\" which translates into calculator digits (085355) for a second secret hatch hidden in the woods northwest of Grassrivers near Big Pine in Mariana County.",
-      "Punching 085355 into the keypad strapped to a tree trunk opens the concealed ground hatch into an abandoned IAA black site hangar. After climbing down the ladder, restoring the generator power, and pressing the red hangar control button, you gain access to the unique Cold War 556 Assault Rifle and the Hauners Ridgway military tank. Once unlocked, the tank permanently respawns inside the underground hangar whenever you return, tying Rockstar's decades-long Mount Chiliad alien lore directly into a Cold War presidential cover-up."
+      "Punching 085355 into the keypad strapped to a tree trunk opens the concealed ground hatch into an abandoned IAA black site hangar. After climbing down the ladder, restoring the generator power, and pressing the red hangar control button, you gain access to the unique Cold War 556 Assault Rifle and the Hauners Ridgway military tank. Once unlocked, the tank permanently respawns inside the underground hangar whenever you return, tying Rockstar's decades-long Mount Chiliad alien lore directly into a Cold War presidential cover-up. As an added bonus, driving the unlocked Hauners Ridgway tank up to the northern checkpoint gate of Mile Zero Air Station fools the military guards into opening the gate for you without triggering immediate Wanted stars—though hopping out or rolling onto the active runway will blow your cover."
     ],
     "author": "xGarbett",
     "date": "2026-11-22",
@@ -1101,7 +1101,7 @@
         "Substation 11 ('B' — South Hamlet) — Pull D lever"
       ],
       [
-        -3763, 
+        -3763,
         -1707,
         "Substation 12 ('Y' — Breakwater Quarry, SW of Airport) — Pull W lever"
       ],
@@ -2365,7 +2365,8 @@
     "content": [
       "Nicknamed 'La Llorona' or the 'Ghost Lady' by players, this terrifying paranormal random encounter prowls the rural night roads of Lummox County—most consistently along the road just north of Bret's Killtelligence Provisions, along Sassafras Road near Millport, and along US-628 outside Grayson.",
       "To trigger the event, split up from your partner so you are completely solo, take a car (it will not trigger on foot), and cruise slowly between 1:00 AM and 4:00 AM. Suddenly, thick green fog blankets the asphalt, your headlights flicker, and the vehicle's engine stalls dead.",
-      "A pale, faceless woman in white with long dark hair emerges from the mist, crawls spider-like across the tarmac onto your hood and windshield, and vanishes—unlocking 'The Truth Is Out There' trophy. Afterward, the car remains haunted, playing eerie weeping sounds through the radio when you use the 'Call Out' prompt outside."
+      "A pale, faceless woman in white with long dark hair emerges from the mist, crawls spider-like across the tarmac onto your hood and windshield, and vanishes—unlocking 'The Truth Is Out There' trophy. Afterward, the car remains haunted for the rest of your playthrough: she triggers unnerving random episodes—flickering headlights, ghostly weeping through the radio when using 'Call Out,' and suddenly materializing in your backseat or trunk.",
+      "There is only one way to break the curse on the vehicle: whether through a spontaneous ghostly fire or deliberately torching the car yourself (such as tossing a Molotov onto it as players discovered), burning the car with the Ghost Lady trapped inside causes the doors to lock as she screams and the vehicle explodes. Claiming or repairing the wreck through Scooter Bros afterward leaves the car permanently exorcised."
     ],
     "author": "Its_Faid",
     "date": "2026-11-26",
