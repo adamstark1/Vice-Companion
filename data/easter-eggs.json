@@ -80,7 +80,7 @@
     "content": [
       "Rockstar's decades-long Sasquatch tradition continues in Leonida's Grassrivers region with Florida's regional cryptid, the Skunk Ape (affectionately dubbed 'Mr. Mangrove'). Along the muddy backroads of Gullet Marsh just south of Lake Cottonmouth, players can hear a guttural growl and spot the huge, moss-covered creature hunched over a deer carcass.",
       "Approaching the Skunk Ape causes him to bolt into the dense swamp while leaving a trail of noxious green fumes. Chasing him on foot leads to a bizarre human-shaped wooden effigy tied to a tree; breathing in the spores knocks Jason or Lucia unconscious and triggers a brief cutscene of massive hairy feet walking past.",
-      "The free-roam encounter connects to 'Skunk Apeology 101', a multi-part Strangers & Freaks questline started by calling cryptid hunter Kirk from flyers at The Rusty Anchor in Key Lento or Skeeter's Bar in Hamlet. Tracking down three swamp effigies and hunting the beast from a helicopter with a tranquilizer rifle culminates in a trippy spore hallucination and a final choice to spare or shoot Mr. Mangrove."
+      "The free-roam encounter connects to 'Skunk Apeology 101', a multi-part Strangers & Freaks questline started by calling cryptid hunter Kirk from flyers at The Rusty Anchor in Key Lento or Skeeter's Bar in Hamlet. Tracking down three swamp effigies and hunting the beast from a helicopter with a tranquilizer rifle culminates in a trippy spore hallucination and a final choice to spare or shoot Mr. Mangrove. During the mission's helicopter sequence, radio chatter tips you off to a QR code tattooed on Harry Sherrick's body tied to his bank account, letting you confront Kirk for a $10,000–$12,500 payout (though scanning the QR code directly doesn't lead to a real-world web secret)."
     ],
     "author": "Sir_Albs",
     "date": "2026-11-18",
@@ -148,11 +148,11 @@
   {
     "id": "giant-sperm-whale",
     "title": "Giant Sperm Whale",
-    "description": "Equip scuba gear and dive into the deep ocean trenches off the Leonida coast to encounter a massive living sperm whale.",
+    "description": "Equip scuba gear to encounter a colossal living sperm whale in deep ocean trenches, or blow up a beached whale north of Capri Sound.",
     "content": [
       "Deep beneath the waves of the Atlantic Ocean off the eastern coast of Leonida and in the deep-water trenches surrounding Abismo Key, scuba-equipped players have documented encounters with a colossal living sperm whale—the largest marine animal in Grand Theft Auto VI.",
       "Swimming out into the open ocean drop-offs northeast of Leonard County or off the outer Leonida Keys allows divers to spot the giant cetacean gliding alongside humpback whales and pods of dolphins near the sea floor.",
-      "Back on the shoreline, Rockstar also hid an interactive beached sperm whale carcass that nods to the infamous 1970 Oregon exploding whale incident: detonating explosives against the washed-up whale triggers a massive gory blast that exposes bricks of cocaine and a collectible meteorite fragment inside its stomach."
+      "Back on the shoreline—on the beach north of Capri Sound, southwest of Gellhorn Raceway—Rockstar also hid an interactive beached sperm whale carcass nodding to the infamous 1970 Oregon exploding whale incident: detonating explosives against the washed-up whale triggers a massive gory blast that exposes bricks of cocaine and a collectible meteorite fragment inside its stomach."
     ],
     "author": "WastedClipsCom",
     "date": "2026-11-20",
@@ -163,8 +163,16 @@
     "embed": "https://x.com/WastedClipsCom/status/2123554674049679611",
     "addedBy": "AdamStark",
     "pos": [
-      596,
-      6746
+      [
+        596,
+        6746,
+        "Living Sperm Whale (Atlantic Deep Ocean Trench)"
+      ],
+      [
+        -7175,
+        1310,
+        "Beached Exploding Sperm Whale (North of Capri Sound / SW of Gellhorn Raceway)"
+      ]
     ]
   },
   {
@@ -909,7 +917,8 @@
     "content": [
       "During Chapter 2 of Grand Theft Auto VI, players can pick up a three-part Strangers & Freaks storyline centered around Kyle McKittrick, a strawberry farmer and crop-duster pilot in Kelly County. To begin the questline, visit the Starlet Motel east of Port Gellhorn and interact with the \"Pilot Wanted\" flyer posted outside the reception office, which marks McKittrick Farm in Frogswater on your map. In the first two missions—\"Check Out McKittrick Farm\" and \"Collect Chemicals for Kyle\"—Jason or Lucia helps Kyle dust his fields and acquire an unapproved chemical shipment from the Final Chapter biker gang to fuel his oversized strawberry experiments.",
       "Several in-game weeks later (typically triggering in Chapter 3), Kyle sends a garbled text message prompting the final encounter, \"Buddy?\". Returning to McKittrick Farm reveals the property surrounded by local law enforcement and Mutandis agents. Having consumed his own chemically mutated strawberries, Kyle bursts out of his barn transformed into a giant, crimson-skinned brute. Players can either equip a hazmat suit and side with the authorities to take him down for a $5,000 reward, or stand back and let him rampage through the blockade.",
-      "If you refrain from attacking Kyle, he will smash patrol cars and hurl armed soldiers into an airborne police helicopter to bring it crashing down—a direct visual parody of Marvel's Red Hulk and his helicopter-destroying sequence in Captain America: Brave New World. Once Kyle exhausts himself and sits down, you can approach him peacefully and give the giant mutant a hug before he leaps high into the air and vanishes from the farm, leaving his crop-duster plane unlocked at his airstrip."
+      "If you refrain from attacking Kyle, he will smash patrol cars and hurl armed soldiers into an airborne police helicopter to bring it crashing down—a direct visual parody of Marvel's Red Hulk and his helicopter-destroying sequence in Captain America: Brave New World. Once Kyle exhausts himself and sits down, you can approach him peacefully and give the giant mutant a hug before he leaps high into the air and vanishes from the farm, leaving his crop-duster plane unlocked at his airstrip.",
+      "If you also freed Tootsie the Talking Pageant Cow during her Kelly County random event and spared Kyle here by hugging him, the pair can later be found reunited in a secluded clearing along the west bank of Emerald River northeast of Leonida State Prison, where Kyle gently pets and feeds Tootsie for unique dialogue, a Focus boost, and a selfie."
     ],
     "author": "CultureCrave",
     "date": "2026-11-19",
@@ -1950,11 +1959,12 @@
   {
     "id": "tootsie-talking-pageant-cow",
     "title": "Tootsie, the Talking Pageant Cow",
-    "description": "Catch escaped $2M pageant cow Tootsie near Howe Dairy in Kelly County.",
+    "description": "Catch escaped $2M pageant cow Tootsie near Howe Dairy in Kelly County—and reunite her with Kyle McKittrick if you spared both.",
     "content": [
       "Starting from Chapter 1, players riding along the rural farm road off County Road 62 between Howe Dairy and the citrus orchard in Emerald Springs, Kelly County (southeast of the Starlet Motel) can stumble upon an unmarked random event: \"Capture Tootsie the Cow.\"",
       "A distressed farmer explains that Tootsie—a $2 million show cow decked out in a red pageant blanket, blue ribbons, and a flower crown—has bolted into the nearby orchard. Approach slowly on foot without speeding toward her in a vehicle (or you risk fatally running her over) and soothe her; petting Tootsie grants a permanent +2% Focus boost as the prize cow eerily whispers, \"Save me.\"",
-      "Once calmed, you face a moral choice: guide Tootsie back into the farmer's livestock trailer for zero cash reward, or cut her loose to wander free in the wild—which enrages the farmer, whom you can knock out and loot for roughly $500."
+      "Once calmed, you face a moral choice: guide Tootsie back into the farmer's livestock trailer for zero cash reward, or cut her loose to wander free in the wild—which enrages the farmer, whom you can knock out and loot for roughly $500.",
+      "Better yet, if you set Tootsie free and later peacefully hug and spare Kyle McKittrick at the end of his Red Hulk 'Buddy?' mission, you can discover the two reunited in a quiet wooded clearing along the west bank of Emerald River northeast of Leonida State Prison—where Kyle feeds and pets Tootsie, triggering unique dialogue, a bonus Focus boost, and a photo opportunity."
     ],
     "author": "xGarbett",
     "date": "2026-11-22",
@@ -1986,6 +1996,11 @@
         -4618,
         3315,
         "Tootsie Spawn Location #4"
+      ],
+      [
+        -4540,
+        2105,
+        "Tootsie & Kyle Reunion Clearing (Emerald River) — Requires freeing Tootsie & sparing Kyle in 'Buddy?'"
       ]
     ]
   },
