@@ -116,7 +116,14 @@ const AVATARS = {
   volero87: 'https://pbs.twimg.com/profile_images/2118810479610966016/5i-6ZJxm_normal.jpg',
   ifvhsteinfeld: 'https://pbs.twimg.com/profile_images/2115718722115522561/OseeUM_L_normal.jpg',
   ijosephx2: 'https://pbs.twimg.com/profile_images/2110793428741103617/HOz1PT0Y_normal.jpg',
-  kianchopper: 'https://pbs.twimg.com/profile_images/2118027951996317697/RRyRbcYT_normal.jpg'
+  kianchopper: 'https://pbs.twimg.com/profile_images/2118027951996317697/RRyRbcYT_normal.jpg',
+  dayashiicc: 'https://pbs.twimg.com/profile_images/2091439090533076992/3ej6lj88_normal.jpg',
+  videotech: 'https://pbs.twimg.com/profile_images/2085520510226493440/yDDUjiG3_normal.jpg',
+  thegameverse: 'https://pbs.twimg.com/profile_images/2121454766610161664/Mjidt9qH_normal.jpg',
+  techjunkie_aman: 'https://pbs.twimg.com/profile_images/1637031339244548096/O-iNPMQ6_normal.jpg',
+  maybemoodz: 'https://pbs.twimg.com/profile_images/2109170546785038336/Z_Ct1qHS_normal.jpg',
+  domthebomb: 'https://pbs.twimg.com/profile_images/1816636969327222784/1U4rcyWD_normal.jpg',
+  the_sh4pe: 'https://pbs.twimg.com/profile_images/2129187878466994176/I1u09kks_normal.jpg'
 };
 const pendingAvatars = {};
 
