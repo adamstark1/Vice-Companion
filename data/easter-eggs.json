@@ -51,11 +51,11 @@
   {
     "id": "arthur-morgans-cowboy-hat",
     "title": "Arthur Morgan's Cowboy Hat",
-    "description": "A yard sale outside a blue house on Orchard Avenue in Port Gellhorn sells a worn 'Genuine Cowboy Hat' for $35 that matches Arthur Morgan's iconic hat from Red Dead Redemption 2.",
+    "description": "Find Arthur Morgan's worn 'Genuine Cowboy Hat' at a Port Gellhorn yard sale for $35—plus collectible black, pink, and alligator-skin variants across Leonida.",
     "content": [
       "Once you progress to Chapter 2 and unlock Port Gellhorn, a dynamic yard sale event can spawn outside a light-blue house on Orchard Avenue, roughly two blocks south of Moses' auto shop and just north of the Gellhorn International Raceway. Look for floating balloons and 'Yard Sale!' signs along the roadside.",
-      "Resting on a guitar case atop an outdoor sofa toward the back of the yard sale is a 'Genuine Cowboy Hat' in worn brown leather, complete with the exact twisted rope band worn by Arthur Morgan in Red Dead Redemption 2. The homeowner remarks that she has no idea where the old hat originally came from.",
-      "Purchasing the hat for $35 permanently unlocks it in your wardrobe under the accessories tab, allowing both Jason and Lucia to wear Arthur's signature outlaw hat across Leonida."
+      "Resting on a guitar case atop an outdoor sofa toward the back of the yard sale is a 'Genuine Cowboy Hat' in worn brown leather, complete with the exact twisted rope band worn by Arthur Morgan in Red Dead Redemption 2. The homeowner remarks that she has no idea where the old hat originally came from, and buying it for $35 automatically saves it to your wardrobe accessories.",
+      "Players like <a href=\"https://x.com/windflowerve/status/2129536005690597464\" target=\"_blank\" rel=\"noopener noreferrer\">windflowerve</a> have also discovered collectible color variants of the exact same twisted-rope hat around Leonida—including Black (found on NPCs or inside random car trunks), Pink (worn by Ocean Beach NPCs near the Ocean View Hotel and WAVES), and an Alligator-skin version. Unlike the yard sale hat, these extra variants must be stored manually at a safehouse wardrobe under the 'Found Hats' tab (up to 10 slots; Chapter 1 hats from Jason do not carry over)."
     ],
     "author": "IGN",
     "date": "2026-11-19",
@@ -2572,11 +2572,12 @@
   {
     "id": "the-gliding-man-firewatch-mystery",
     "title": "The Gliding Man Firewatch Tower Mystery",
-    "description": "Follow a four-tower Watch Guard Logbook trail across Lummox County's firewatch stations—using keypad code 69185 at Stone Hills—to investigate the eerie 'Gliding Man' entity.",
+    "description": "Follow a multi-site Watch Guard Logbook trail across Lummox County's firewatch stations—plus a Moreau Quarry silo clue—to investigate 'The Gliding Man.'",
     "content": [
       "Hidden across four isolated firewatch towers in Lummox County—first pieced together by xGarbett and later featured in Kiminino72's roundup of GTA 6's darkest mysteries—lies an unsettling multi-part investigation into a cryptid known as 'The Gliding Man.'",
       "Start by climbing Switchback Tower in southern Lummox County to read an orange Watch Guard Logbook with a charcoal sketch and the note 'who is the gliding man,' then head north to Kalaga Tower on Mount Kalaga to find a green logbook referencing 'Area 69,' 'Smoke. Looks like Moreau,' and 'Crazy lights in the sky???'",
-      "Next, travel to Stone Hills Tower, check the corkboard sticky note for keypad code 69185, and unlock the shed at the tower's base to inspect a blue logbook filled with a haunting drawing of The Gliding Man, a staring eye, and an atom symbol that triggers an eerie chime. Finally, visit the burned-out Moreau Watchtower between 10:00 PM and 3:00 AM to trigger ominous radio static and protagonist dialogue—leaving community hunters chasing connected clues like the Dawson Dam burn-shadow rock, midnight UFO sightings, and the MacAlister gold mine."
+      "Next, travel to Stone Hills Tower, check the corkboard sticky note for keypad code 69185, and unlock the shed at the tower's base to inspect a blue logbook filled with a haunting drawing of The Gliding Man, a staring eye, and an atom symbol that triggers an eerie chime. Visit the burned-out Moreau Watchtower between 10:00 PM and 3:00 AM to trigger ominous radio static and protagonist dialogue.",
+      "As uncovered by <a href=\"https://x.com/GatorKeys_/status/2129587903114125622\" target=\"_blank\" rel=\"noopener noreferrer\">GatorKeys_</a>, an extra clue also sits atop the industrial concrete silo at Moreau Quarry just southeast of the burned tower: climb up to find a blue chair facing Moreau Watchtower, a walkie-talkie emitting static (which sparks debate over whether shooting it fits the trigger sequence), and an orange weapon case containing a Flare Gun."
     ],
     "author": "xGarbett",
     "date": "2026-11-25",
@@ -2609,6 +2610,11 @@
         -3768,
         7788,
         "Step 4: Moreau Watchtower (Burned Tower, 10:00 PM–3:00 AM) — Trigger radio static & dialogue"
+      ],
+      [
+        -3496,
+        7538,
+        "Extra Clue: Moreau Quarry Industrial Silo (SE of Moreau Tower) — Blue chair facing Moreau, static walkie-talkie & Flare Gun case"
       ]
     ]
   },
@@ -3334,6 +3340,55 @@
     "pos": [
       -2780,
       6475
+    ]
+  },
+  {
+    "id": "rdr2-spider-web-mystery-capri",
+    "title": "RDR2 Spider Web Mystery Villa",
+    "description": "Explore a cross-shaped villa in Capri packed with Red Dead Redemption 2 Spider Web mystery clues, a giant hedge question mark, and the Undead Nightmare Jade Mask.",
+    "content": [
+      "Tucked along Clovis Way in Capri (Mariana County), just west of Tortoise Lake, sits a cross-shaped luxury villa brimming with layered nods to Red Dead Redemption 2's infamous Spider Web mystery—whose real-world/in-game puzzle hunters famously spent years chasing.",
+      "Overhead, the estate's backyard hedges are trimmed into a massive question mark beside three concentric pool rings. Heading inside reveals a hallway painting depicting the green Jade Mask from Red Dead Redemption: Undead Nightmare alongside a miniature statue, plus an acoustic guitar propped outside pointing toward a utility pole tied to a UFO party clue—connecting across the map to a related sign outside Brian's Lockup in Key Lento."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-06",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Red Dead",
+      "RDR2",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xGarbett/status/2129567380640833720",
+    "embed": "https://x.com/xGarbett/status/2129567380640833720",
+    "addedBy": "AdamStark",
+    "pos": [
+      -7085,
+      445
+    ]
+  },
+  {
+    "id": "platypus-iv-liberty-city-ship",
+    "title": "Platypus IV (Liberty City Ship)",
+    "description": "Inspect the massive cargo ship docked at Millport Port in Lummox County bearing 'PLATYPUS IV — LIBERTY CITY — 290428,' honoring Niko Bellic's vessel in GTA IV.",
+    "content": [
+      "Walk along the eastern cargo pier at Millport Port in northern Lummox County to spot a huge green-and-red freighter moored right beside the shipping cranes.",
+      "Painted clearly across the vessel's stern are the markings 'PLATYPUS IV,' 'LIBERTY CITY,' and '290428'—a direct callback to the original Platypus cargo ship aboard which Niko Bellic arrived in Liberty City during the opening of Grand Theft Auto IV, as well as GTA IV's April 29, 2008 release date."
+    ],
+    "author": "ElectronixPurge",
+    "date": "2026-12-07",
+    "tags": [
+      "Lummox County",
+      "GTA IV",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/ElectronixPurge/status/2129789085434757143",
+    "embed": "https://x.com/ElectronixPurge/status/2129789085434757143",
+    "addedBy": "AdamStark",
+    "pos": [
+      -722,
+      6930
     ]
   }
 ]

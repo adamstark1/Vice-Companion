@@ -123,7 +123,8 @@ const AVATARS = {
   techjunkie_aman: 'https://pbs.twimg.com/profile_images/1637031339244548096/O-iNPMQ6_normal.jpg',
   maybemoodz: 'https://pbs.twimg.com/profile_images/2109170546785038336/Z_Ct1qHS_normal.jpg',
   domthebomb: 'https://pbs.twimg.com/profile_images/1816636969327222784/1U4rcyWD_normal.jpg',
-  the_sh4pe: 'https://pbs.twimg.com/profile_images/2129187878466994176/I1u09kks_normal.jpg'
+  the_sh4pe: 'https://pbs.twimg.com/profile_images/2129187878466994176/I1u09kks_normal.jpg',
+  electronixpurge: 'https://pbs.twimg.com/profile_images/2127826219265826816/KP8h7wut_200x200.jpg'
 };
 const pendingAvatars = {};
 
