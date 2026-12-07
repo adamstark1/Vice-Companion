@@ -707,6 +707,27 @@ function loadTweets() {
   document.body.appendChild(s);
 }
 
+function renderBody(content, fallback) {
+  const arr = Array.isArray(content) ? content : [fallback || ''];
+  const out = [];
+  let listItems = [];
+  const flushList = () => {
+    if (!listItems.length) return;
+    out.push(`<ol class="body-list">${listItems.map(t => `<li>${t}</li>`).join('')}</ol>`);
+    listItems = [];
+  };
+  arr.forEach(p => {
+    const m = typeof p === 'string' && p.match(/^\d+\.\s+(.*)$/);
+    if (m) listItems.push(m[1]);
+    else {
+      flushList();
+      out.push(`<p>${p}</p>`);
+    }
+  });
+  flushList();
+  return out.join('');
+}
+
 function showThread(id) {
   const list = data['easter-eggs'];
   if (!list) return false;
@@ -718,7 +739,7 @@ function showThread(id) {
     return restoreEasterEggScroll();
   }
   state.returnId = i.id;
-  const paras = (Array.isArray(i.content) ? i.content : [i.description || '']).map(p => `<p>${p}</p>`).join('');
+  const paras = renderBody(i.content, i.description);
   const pts = getPoints(i.pos);
   const isFound = foundSet.has(i.id);
   const mapBtnLabel = pts.length > 1 ? `Show ${pts.length} locations on map` : 'Show on map';

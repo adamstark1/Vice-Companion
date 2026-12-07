@@ -111,6 +111,9 @@ footer p{margin:.9rem 0 0}
 .hero-img{display:block;width:100%;margin-top:1.5rem;border-radius:8px}
 .body{margin-top:1.5rem}
 .body p{margin:0 0 1rem;color:#ddd5ea;font-size:1.05rem}
+.body-list{margin:0 0 1.25rem;padding:0;list-style:none;counter-reset:step;display:flex;flex-direction:column;gap:.45rem}
+.body-list li{counter-increment:step;position:relative;padding:.55rem .85rem .55rem 2.45rem;background:rgba(255,255,255,.03);border:1px solid var(--line);border-left:2px solid var(--pink);border-radius:3px;color:#ddd5ea;font-size:.98rem;line-height:1.45}
+.body-list li::before{content:counter(step);position:absolute;left:.65rem;top:.55rem;min-width:1.35rem;text-align:center;color:var(--pink);font:700 .88rem/1.45 Inter,sans-serif}
 .acts-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-top:1.5rem}
 .btn{padding:.6rem 1.2rem;border:1px solid var(--line);border-radius:99px;font-size:.9rem;font-weight:600;background:none;color:#fff;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
 .btn:hover{border-color:var(--pink);color:var(--pink)}
