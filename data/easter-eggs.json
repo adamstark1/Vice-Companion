@@ -551,11 +551,12 @@
   {
     "id": "hidden-alien-storyline",
     "title": "Hidden Alien Storyline",
-    "description": "Get abducted by a UFO in Kelly County, solve a playable alien dream puzzle and rescue a captive alien for permanent stat boosts.",
+    "description": "Get abducted by a UFO in Kelly County, solve a playable alien dream puzzle and rescue a captive alien.",
     "content": [
-      "To begin the hidden alien storyline in Leonida, first complete Chapter 1 and optionally meet Bud—an eccentric UFO hunter who spawns at night on secluded Kelly County beaches and dirt roads standing atop his parked car shouting at the sky and rambling about Area 69—or head straight out alone as either Jason or Lucia along the dirt roads northwest of the Starlet Motel in Kelly County after 2:00 AM. When your car radio cuts out, follow a stranded vehicle's flashing headlights and a trail of scattered clothes toward an eerie blue glow in the woods, where a UFO is abducting a local woman. After the saucer drops her and you walk back to retrieve her car, the UFO returns to abduct your character—unlocking \"The Truth Is Out There\" trophy—before leaving you in a field at dawn.",
+      "To begin the hidden alien storyline in Leonida, first complete Chapter 1 and optionally meet Bud—an eccentric UFO hunter who spawns at night on secluded Kelly County beaches and dirt roads standing atop his parked car shouting at the sky and rambling about Area 69—or head straight out alone as either Jason or Lucia along the dirt roads northwest of the Starlet Motel in Kelly County at night. When your car radio cuts out, follow a stranded vehicle's flashing headlights and a trail of scattered clothes toward an eerie blue glow in the woods, where a UFO is abducting a local woman. After the saucer drops her and you walk back to retrieve her car, the UFO returns to abduct your character—unlocking \"The Truth Is Out There\" trophy—before leaving you in a field at dawn.",
       "Once back in free roam, sleep repeatedly at a safehouse as the abducted character until a playable dream sequence places you back aboard the alien spacecraft. Sneak past the alien eggs, interact with the Earth orb, and count the illuminated tally lines above the keypad door from left to right to learn your save file's unique four-digit code (such as 2134 or 2314). Inside the control room, align the four-button blue light puzzle, grab the jug of milk from the left chamber, and insert it into the machine on the right to end the dream and reveal the location of a secret terrestrial facility.",
-      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and rewards your character with a permanent boost to maximum Health, Stamina, and Focus. Speedrunners and players like IffW (https://x.com/IffW/status/2126285983620481278) have also found a five-minute shortcut: you can head straight to South Point Airfield in free roam and brute-force the 24 permutations of the digits 1, 2, 3, and 4 on the elevator keypad to claim the alien rescue and permanent stat boosts without waiting for the UFO abduction and dream."
+      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and rewards your character with a permanent boost to maximum Health, Stamina, and Focus.",
+      "Speedrunners and players like <a href=\"https://x.com/IffW/status/2126285983620481278\" target=\"_blank\" rel=\"noopener noreferrer\">IffW</a> have also found a five-minute shortcut: you can head straight to South Point Airfield in free roam and brute-force the 24 permutations of the digits 1, 2, 3, and 4 on the elevator keypad to claim the alien rescue and permanent stat boosts without waiting for the UFO abduction and dream."
     ],
     "author": "RileyRalmuto",
     "date": "2026-11-19",
@@ -568,8 +569,16 @@
     "embed": "https://x.com/RileyRalmuto/status/2123525538040238311",
     "addedBy": "AdamStark",
     "pos": [
-      -5366,
-      3476
+      [
+        -5446,
+        4755,
+        "Part 1: Kelly County Abduction Road (NW of Starlet Motel) — Drive solo at night to get abducted"
+      ],
+      [
+        -2645,
+        -4182,
+        "Part 3: Southpoint Airfield Compound (South of Hamlet) — Enter dream 4-digit keypad code & rescue the alien"
+      ]
     ]
   },
   {
@@ -1664,8 +1673,8 @@
   },
   {
     "id": "capri-corrupt-cops-kidnapping",
-    "title": "Capri Corrupt Cops Kidnapping & Dog Cage Escape",
-    "description": "Get arrested by the snobbish Capri Police Department in cheap clothes to get kidnapped to a secluded compound northwest of Tortoise Lake and locked in a dog kennel.",
+    "title": "Capri Corrupt Cops Kidnapping",
+    "description": "Get arrested by the snobbish Capri Police Department to get kidnapped.",
     "content": [
       "In the wealthy enclave of Capri in Mariana County, the local Capri Police Department (CPD) enforces an unofficial \"dress code\" against outsiders. If you stroll around Downtown Capri and the Beacon Circle pavilion wearing cheap thrift-store clothes from Port Gellhorn—or intervene when two CPD officers are harassing a gold-painted street drummer—the officers will stop you, insult your appearance, and warn that you are now \"on their list.\"",
       "Antagonize the officers during the dialogue exchange or commit a minor offense to gain a 1-star wanted level right in front of them, then keep your weapons holstered and surrender. Instead of triggering a standard \"Busted\" screen and respawning at a police station, a secret cutscene kicks off the hidden mission \"By Invitation Only\": the corrupt cops throw you into the back of their cruiser and drive you out to an isolated house northwest of Tortoise Lake at night.",
@@ -1683,13 +1692,13 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -6873,
-        273,
-        "Step 1: Downtown Capri / Beacon Circle Plaza — Antagonize the corrupt Capri police in cheap clothes and surrender to get arrested"
+        -6821,
+        207,
+        "Step 1: Downtown Capri / Beacon Circle Plaza — Antagonize the corrupt Capri police harassing to the drummer and surrender to get arrested"
       ],
       [
-        -6799,
-        324,
+        -6660,
+        822,
         "Step 2: Corrupt Cops’ Secluded Compound (NW of Tortoise Lake) — Escape the dog cage, free the captives & loot the gold CPD Moreland 850 shotgun from the SUV trunk"
       ]
     ]
@@ -2898,9 +2907,9 @@
     ]
   },
   {
-    "id": "baby-bonnet-cat-little-cuba",
-    "title": "Baby Bonnet Cat (Cat Lady Apartment)",
-    "description": "Use the snap gun to enter Room 14 inside El Lado Soleado Condominiums in Little Cuba and meet a tiny cat wearing a pink knitted bonnet.",
+    "id": "baby-bonnet-cat",
+    "title": "Baby Bonnet Cat",
+    "description": "Use the snap gun to enter Room 14 inside El Lado Soleado Condominiums in Little Cuba.",
     "content": [
       "Inside the El Lado Soleado Condominiums apartment complex on NW 3rd Avenue in central Little Cuba (Vice City)—the same building featured in Tyrone's 'Steal the Acid' robbery—players can break into Room 14 using the snap gun to uncover a bizarre Crazy Cat Lady apartment packed with pet bowls, litter boxes, and roaming felines.",
       "Among the cats wandering the apartment is one wearing a frilly pink-and-white knitted baby bonnet and bow. Studying it logs the Baby Bonnet Cat as one of Leonida's 255 cataloged animals and rare 'Other' pet variants."
@@ -2908,15 +2917,14 @@
     "author": "ifvhsteinfeld",
     "date": "2026-12-05",
     "tags": [
-      "Vice City",
-      "Easter Egg"
+      "Vice City"
     ],
     "source": "https://x.com/ifvhsteinfeld/status/2129141945318465553",
     "embed": "https://x.com/ifvhsteinfeld/status/2129141945318465553",
     "addedBy": "AdamStark",
     "pos": [
-      -1144,
-      214
+      -1129,
+      239
     ]
   },
   {
@@ -2962,16 +2970,14 @@
     "author": "iJosephX2",
     "date": "2026-12-04",
     "tags": [
-      "Vice Beach",
-      "Vice-Dale County",
-      "Easter Egg"
+      "Vice Beach"
     ],
     "source": "https://x.com/iJosephX2/status/2128952191897514089",
     "embed": "https://x.com/iJosephX2/status/2128952191897514089",
     "addedBy": "AdamStark",
     "pos": [
-      1930,
-      814
+      1910,
+      816
     ]
   },
   {
@@ -3029,9 +3035,9 @@
     ]
   },
   {
-    "id": "civil-war-cannon-smoking-port-gellhorn",
-    "title": "Smoking from a Civil War Cannon (Port Gellhorn)",
-    "description": "Take a hit from a makeshift weed-pipe Civil War cannon on Port Gellhorn's northern ridge and wake up in a lawn chair atop the water tower.",
+    "id": "civil-war-cannon-smoking",
+    "title": "Smoking from a Cannon",
+    "description": "Take a hit from a makeshift weed-pipe Civil War cannon in Port Gellhorn.",
     "content": [
       "Ride up the dirt earthworks and reenactment trenches at the northern edge of Port Gellhorn overlooking the water and railway bridges to stumble onto an absurd makeshift camp surrounded by cannons and unconscious reenactors beside an old outdoor couch.",
       "Approach the antique artillery piece rigged up as a giant bong and take a hit from its barrel—instantly triggering a hazy blackout cutscene that drops Jason or Lucia awake sitting in a white plastic lawn chair perched high atop Port Gellhorn's water tower."
@@ -3040,21 +3046,20 @@
     "date": "2026-12-03",
     "tags": [
       "Port Gellhorn",
-      "Kelly County",
-      "Easter Egg"
+      "Kelly County"
     ],
     "source": "https://x.com/xGarbett/status/2128584326367346763",
     "embed": "https://x.com/xGarbett/status/2128584326367346763",
     "addedBy": "AdamStark",
     "pos": [
-      -6285,
-      4770
+      -6261,
+      4742
     ]
   },
   {
     "id": "vcia-time-capsule-the-citizens",
     "title": "VCIA Time Capsule (\"The Citizens\")",
-    "description": "Ride the VCIA Metro Mover escalator up to the Central Terminal concourse to inspect a 1963 time capsule plaque sealed until 2143.",
+    "description": "Ride the VCIA Metro Mover escalator up to the Central Terminal concourse.",
     "content": [
       "Step off the Vice City International Airport (VCIA) Metro Mover platform and ride the escalators up into the Central Terminal marble concourse. Mounted directly above a pair of trash bins on the curved green-marble wall sits an ornate stone plaque.",
       "Inscribed 'DEDICATION CAPSTONE LAID BY THE CITIZENS — MARCH 21, 1963,' the plaque reads: 'THE TIME CAPSULE BENEATH THIS STONE CONTAINS MESSAGES AND MEMENTOS FOR THOSE STILL HERE IN 2143,' alongside tongue-in-cheek credits for 'Olympus Mons Airport Authority,' 'Menner & Sciese Aeronautical College,' and 'Tangram Architecture.'"
@@ -3064,21 +3069,20 @@
     "tags": [
       "Vice City",
       "Vice-Dale County",
-      "Easter Egg",
       "Reference"
     ],
     "source": "https://x.com/xGarbett/status/2128517487713276256",
     "embed": "https://x.com/xGarbett/status/2128517487713276256",
     "addedBy": "AdamStark",
     "pos": [
-      -1565,
-      -255
+      -2208,
+      -772
     ]
   },
   {
     "id": "need-for-speed-the-run-parody-poster",
-    "title": "Need for Speed: The Run Parody (\"Peddle and Crank Outlast\")",
-    "description": "Inspect the framed 'Peddle and Crank Outlast' poster inside the VR Gamer's Capri bedroom mocking arcade street-racing box art.",
+    "title": "Need for Speed: The Run Parody",
+    "description": "Inspect the framed 'Peddle and Crank Outlast' poster inside the VR Gamer's Capri bedroom.",
     "content": [
       "On the corner of Fortuna Street and Viola Street in Capri—directly next door to the Halloween House (just north of Capri Classic)—you can walk straight into the VR Gamer's house during his random encounter (which can also rotate to Dolphin Drive in Key Lento or Ambrosia).",
       "Inside his dual-monitor gaming bedroom hangs a framed poster for 'PEDDLE AND CRANK OUTLAST' (by JS8, Exsorbeo, and Fragment, rated 'E DERP'), a direct parody of Need for Speed: The Run featuring the melodramatic tagline: 'They killed your girl. Trashed your home. Totalled your ride and got fresh with your Mom... Now you need to prove yourself on the streets.' Threatening the VR Gamer also opens his hallway safe for the B&G Ark Royal Quantum watch and an anime-wrapped car in the garage."
@@ -3100,8 +3104,8 @@
   },
   {
     "id": "rdr2-emerald-ranch-slinger-frames",
-    "title": "RDR2 Emerald Ranch Photos (Slinger Stores)",
-    "description": "Check the glass display counters inside Slinger clothing shops to spot two framed photographs taken straight from Red Dead Redemption 2's Emerald Ranch.",
+    "title": "RDR2 Emerald Ranch Photos",
+    "description": "Check the glass display counters inside Slinger clothing shops to spot photographs taken straight from Red Dead Redemption 2's Emerald Ranch.",
     "content": [
       "Step up to the front glass accessory counter inside any Slinger apparel shop across Vice City and Vice Beach (Decor District, Ocean Beach, and Tequesta) right beside the baseball caps.",
       "Resting prominently on top of the counter are two silver-framed black-and-white/color photographs lifted straight from Red Dead Redemption 2's Emerald Ranch in New Hanover—one capturing the iconic green-roofed weathered barn with hay bales outside, and a taller frame beside it showing the ranch windmill silhouetted against the clouds."
@@ -3202,8 +3206,8 @@
   },
   {
     "id": "the-last-of-us-acoustic-guitar-pod",
-    "title": "The Last of Us Acoustic Guitar Pod (Lummox Junkyard)",
-    "description": "Duck beneath the railway truss bridge south of Lummox County Junkyard to find a round porthole hideout with an acoustic guitar nodding to TLOU Part II.",
+    "title": "The Last of Us Acoustic Guitar Pod",
+    "description": "Go to Lummox County Junkyard to find a round porthole hideout with an acoustic guitar nodding to TLOU.",
     "content": [
       "Follow the dirt path south of the Lummox County Junkyard to the creek where it passes under the rusted steel railway truss bridge (marked by concrete Jersey barriers and an orange sedan tucked beside the pillar).",
       "Near the brush sits a hollowed-out green metal cylindrical pod with a circular cutout window overlooking the valley. Stepping inside reveals a sleeping pad, a Patriot Beer box, small supplies, and an acoustic guitar propped against the wall beside the round window—echoing Ellie's signature guitar-and-porthole safe spaces from The Last of Us Part II."
@@ -3218,14 +3222,14 @@
     "embed": "https://x.com/maybemoodz/status/2126962121707532793",
     "addedBy": "AdamStark",
     "pos": [
-      -2665,
-      7415
+      -2704,
+      7445
     ]
   },
   {
-    "id": "game-horde-video-game-parodies-port-gellhorn",
-    "title": "Game Horde Video Game Parodies (Port Gellhorn)",
-    "description": "Browse the JoySystem shelves inside Port Gellhorn's Game Horde store to spot 'We Came Together,' 'Glory Souls,' and a playable arcade cabinet.",
+    "id": "game-horde-video-game-parodies",
+    "title": "Game Horde Video Game Parodies",
+    "description": "Browse the JoySystem shelves inside Port Gellhorn's Game Horde store to spot some parodies.",
     "content": [
       "Visit the Game Horde electronics and retro game shop inside the Crossroad Park Minimall in Port Gellhorn (Kelly County) and inspect its shelves packed with JoySystem (JS8) game boxes.",
       "Standout real-world parodies include 'We Came Together: I, II & III Remasters of the Remakes' (roasting The Last of Us's endless remasters), 'Glory Souls II / III' (Dark Souls), 'Righteous Slaughter: Spree-For-All' (Call of Duty), and 'Desolate Rim' (Death Stranding), alongside callbacks to Degenatron Penetrator and Camhedz. You can also buy earbuds here or beat the playable 'Bang For Your Buck' cabinet on the right side of the shop toward the Stick Fiddler trophy."
@@ -3248,7 +3252,7 @@
   {
     "id": "inkomplete-tattoo-twins-couple-cutscene",
     "title": "Inkomplete Tattoo Co. (\"Twins\" Couple Cutscene)",
-    "description": "Visit Inkomplete Tattoo Co. in Rockridge while hanging out together as Jason and Lucia for matching hand tattoos, a Relationship boost, and Tommy dialogue.",
+    "description": "Visit Inkomplete Tattoo Co. in Rockridge while hanging out together as Jason and Lucia for matching hand tattoos.",
     "content": [
       "Head into Inkomplete Tattoo Co. on Del Rio Boulevard in Rockridge (Vice City) while hanging out together as Jason and Lucia rather than solo.",
       "Visiting as a couple triggers a special hidden cutscene where the two get matching minimalist stick-figure hand tattoos—granting a Relationship boost (+heart) and prompting Jason to ask Lucia why she named Tommy after the Aramaic word for 'twin.'"
@@ -3257,22 +3261,20 @@
     "date": "2026-11-29",
     "tags": [
       "Vice City",
-      "Vice-Dale County",
-      "Boost",
-      "Easter Egg"
+      "Boost"
     ],
     "source": "https://x.com/The_Sh4pe/status/2126945669562679669",
     "embed": "https://x.com/The_Sh4pe/status/2126945669562679669",
     "addedBy": "AdamStark",
     "pos": [
-      -1215,
-      1022
+      -1203,
+      1127
     ]
   },
   {
-    "id": "washington-beach-triple-sniper-ufo-abduction",
-    "title": "Washington Beach Triple Sniper Mystery & UFO Abduction",
-    "description": "Trigger a late-night sniper ambush at the Washington Beach parking garage, watch a UFO snatch the final assassin, and claim 3 unique sniper rifles.",
+    "id": "triple-sniper-ufo-abduction",
+    "title": "Triple Sniper Mystery & UFO Abduction",
+    "description": "Trigger a late-night sniper ambush at the Washington Beach parking garage.",
     "content": [
       "Drive up to the open top deck of the multi-story parking garage in Washington Beach (Vice Beach) late at night while solo—roughly between 10:00 PM and 3:00 AM—to witness a panicked man beside a blue convertible on the phone before an unseen sniper takes him out and a glowing UFO streaks past the nearby red-lit high-rise.",
       "Following the hit lets you track down three rival-agency sniper perches across surrounding towers to collect three permanent unique rifles: ride the elevator up Crimson Palms Condominiums for the suppressed Internal Affairs FF-SR, a target Polaroid, and a dropped phone showing the shooter getting abducted by aliens.",
@@ -3284,31 +3286,30 @@
       "Vice Beach",
       "Vice-Dale County",
       "Weapon",
-      "Secret Quest",
-      "Easter Egg"
+      "Secret Quest"
     ],
     "source": "https://x.com/xGarbett/status/2127032462094037369",
     "embed": "https://x.com/xGarbett/status/2127032462094037369",
     "addedBy": "AdamStark",
     "pos": [
       [
-        1515,
-        2405,
+        1384,
+        2475,
         "Step 1: Washington Beach Parking Garage (Night, Solo) — Witness paranoid sniper hit & UFO streak"
       ],
       [
-        1622,
-        2511,
+        1603,
+        2544,
         "Sniper #1 (Crimson Palms Roof) — Internal Affairs FF-SR, target Polaroid & alien abduction phone video"
       ],
       [
-        1492,
-        2633,
+        1482,
+        2619,
         "Sniper #2 (Aichi Condominiums Roof) — Take elevator + maintenance ladder for IAA SMS-01"
       ],
       [
-        1722,
-        2186,
+        1680,
+        2316,
         "Sniper #3 (Wash Haus / Vice Beach Hotel Helipad) — Claim FIB SM-69 beside fallen agent"
       ]
     ]

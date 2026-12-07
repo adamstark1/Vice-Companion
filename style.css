@@ -111,6 +111,8 @@ footer p{margin:.9rem 0 0}
 .hero-img{display:block;width:100%;margin-top:1.5rem;border-radius:8px}
 .body{margin-top:1.5rem}
 .body p{margin:0 0 1rem;color:#ddd5ea;font-size:1.05rem}
+.body a{font-weight:700;color:var(--pink);transition:color .2s}
+.body a:hover{color:var(--orange);text-decoration:underline}
 .body-list{margin:0 0 1.25rem;padding:0;list-style:none;counter-reset:step;display:flex;flex-direction:column;gap:.45rem}
 .body-list li{counter-increment:step;position:relative;padding:.55rem .85rem .55rem 2.45rem;background:rgba(255,255,255,.03);border:1px solid var(--line);border-left:2px solid var(--pink);border-radius:3px;color:#ddd5ea;font-size:.98rem;line-height:1.45}
 .body-list li::before{content:counter(step);position:absolute;left:.65rem;top:.55rem;min-width:1.35rem;text-align:center;color:var(--pink);font:700 .88rem/1.45 Inter,sans-serif}
