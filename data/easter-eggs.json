@@ -3348,9 +3348,9 @@
     ]
   },
   {
-    "id": "platypus-iv-liberty-city-ship",
+    "id": "platypus-iv",
     "title": "Platypus IV (Liberty City Ship)",
-    "description": "Inspect the massive cargo ship docked at Millport Port in Lummox County bearing 'PLATYPUS IV — LIBERTY CITY — 290428,' honoring Niko Bellic's vessel in GTA IV.",
+    "description": "Inspect the massive cargo ship docked at Millport Port in Lummox County.",
     "content": [
       "Walk along the eastern cargo pier at Millport Port in northern Lummox County to spot a huge green-and-red freighter moored right beside the shipping cranes.",
       "Painted clearly across the vessel's stern are the markings 'PLATYPUS IV,' 'LIBERTY CITY,' and '290428'—a direct callback to the original Platypus cargo ship aboard which Niko Bellic arrived in Liberty City during the opening of Grand Theft Auto IV, as well as GTA IV's April 29, 2008 release date."
@@ -3367,7 +3367,7 @@
     "addedBy": "AdamStark",
     "pos": [
       -722,
-      6930
+      6911
     ]
   },
   {
@@ -3730,6 +3730,596 @@
     "pos": [
       -2226,
       -5773
+    ]
+  },
+  {
+    "id": "ahol-street-art-blista",
+    "title": "Ahol Street Art (112 Pieces) & Dinka Ahol Blista",
+    "description": "Scan all 112 'Geographies of Trash' street art pieces painted by Miami artist Ahol Sniffs Glue across Vice City with WAiNK to unlock the unique Dinka Ahol Blista ('85 Blista Compact) and $25,000.",
+    "content": [
+      "Hidden across the alleys, sidewalks, and trash areas of Vice City and Vice Beach are 112 eye-painted junk objects created by real-world Miami street artist Ahol Sniffs Glue for the 'Ahol Street Art (Geographies of Trash)' collection. Walk nearby until your phone alerts you ('WAiNK: Nearby Scan Detected'), hold D-Pad Up to open the WAiNK app, and press R1 / RB to scan each piece (scanned spots appear on the in-game map under Exploration > Points of Interest > Ahol Sniffs Glue).",
+      "The 112 street-level pieces span 11 object types—15 Containers, 13 Cones, 13 Pallets, 11 Buckets, 10 Mattresses, 9 Wheels, 9 Fridges, 9 Chairs, 8 Tires, 8 TVs, and 7 Armchairs—concentrated heavily in Ocean Beach (26), Downtown (13), and La Perle (12), with the rest spread across Washington Beach, Crosstown, Salton, Tequesta, Bayside, Decor District, Little Cuba, Peacock Bay, Rockridge, Southside, Balsero, Stockyard, Starfish Island, and Vice-Dale County. None are missable and they do not count toward 100% completion or the 'You WAiNKer!' trophy (note: TV 170 in Washington Beach may require early story progress to spawn, and Container 73 in Bayside can display a slightly offset in-game map marker after scanning).",
+      "Scanning all 112 / 112 pieces rewards $25,000 and unlocks the unique Dinka Ahol Blista (the classic '85 Blista Compact) at the Diablo Roofing garage in Salton—a Fine Art Standout coupe sporting Ahol's signature eyeball artwork and upgraded performance stats over the stock Dinka Blista '85 (customizable at Vice Auto Customs)."
+    ],
+    "author": "WIZARD SPONGE",
+    "date": "2026-12-02",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Vehicle",
+      "Secret Quest",
+      "Reference",
+      "Money"
+    ],
+    "source": "https://www.youtube.com/watch?v=bLBIF4by3y8",
+    "embed": "https://www.youtube.com/watch?v=bLBIF4by3y8",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        1379,
+        1443,
+        "1. Pallet 328 (Ocean Beach) — Against a blue shipping container in a cul-de-sac next to Aruna Apartments off Barlow St."
+      ],
+      [
+        1692,
+        1380,
+        "2. TV 240 (Ocean Beach) — In the trash and electrical area between Prestige Firearms and Leonida National Bank on Barlow St."
+      ],
+      [
+        1596,
+        1272,
+        "3. Fridge 53 (Ocean Beach) — In the courtyard of the alley by the Trinity Theater, next to a trash can."
+      ],
+      [
+        1820,
+        1271,
+        "4. Fridge 25 (Ocean Beach) — By a trash can in the delivery lot of Hoochie Mama's liquor store off Atlantic Ave."
+      ],
+      [
+        1369,
+        1245,
+        "5. Armchair 205 (Ocean Beach) — By the trash area between Maritime Court Luxury Apartments and the white and blue building off Harborside Ave."
+      ],
+      [
+        1685,
+        1142,
+        "6. Armchair 251 (Ocean Beach) — In the alley corner between a pink and white building and Blue Hamlet on D St."
+      ],
+      [
+        1685,
+        1090,
+        "7. Container 313 (Ocean Beach) — On an electrical box by a trash can beside the Celosa Hair & Nail salon on Thompson Ct."
+      ],
+      [
+        1823,
+        1086,
+        "8. Buckets 274 (Ocean Beach) — On a ledge up stairs in the alley behind Mart Nouveau on Atlantic Ct."
+      ],
+      [
+        1530,
+        1075,
+        "9. Pallet 234 (Ocean Beach) — Against a blue shipping container on a dirt road beside Hummingbird Park Baseball Stadium."
+      ],
+      [
+        1652,
+        963,
+        "10. Chair 145 (Ocean Beach) — Against the outside wall of Josefina Perfect Image in the walkway to Dream Shoes on Shorefront Ave."
+      ],
+      [
+        1964,
+        912,
+        "11. Pallet 134 (Ocean Beach) — Against the west side of the Dominion Hotel under a telephone pole on Shore Ct."
+      ],
+      [
+        1690,
+        805,
+        "12. TV 458 (Ocean Beach) — By a trash can in an alley next to Hobbs Milford on Thompson Ct."
+      ],
+      [
+        1948,
+        798,
+        "13. Mattress 74 (Ocean Beach) — In the alley behind Cirque de Cuisine off Fig St."
+      ],
+      [
+        1799,
+        773,
+        "14. Container 259 (Ocean Beach) — Under a garage door in the alley between Grape St and Fig St behind Palm Leaf Cafe."
+      ],
+      [
+        1808,
+        579,
+        "15. Buckets 310 (Ocean Beach) — Between a building and a staircase in the alley behind Ava Addair Gallery off Grape St."
+      ],
+      [
+        1483,
+        488,
+        "16. Pallet 253 (Ocean Beach) — Beside the Cruda y Asi customer lot behind a pink building on Huevo St."
+      ],
+      [
+        1364,
+        425,
+        "17. Buckets 271 (Ocean Beach) — By an electrical panel under an overhang of a white and teal building on Huevo St."
+      ],
+      [
+        1626,
+        388,
+        "18. Cone 162 (Ocean Beach) — Next to the back entrance of Accum Tower on Thompson Ct."
+      ],
+      [
+        1475,
+        320,
+        "19. Pallet 113 (Ocean Beach) — Against the abandoned 247 at Harborside Ave and Indigo St."
+      ],
+      [
+        1866,
+        320,
+        "20. Container 290 (Ocean Beach) — On a wall corner around the Vice-Dale Health Clinic lot by an alley off Indigo St."
+      ],
+      [
+        1814,
+        188,
+        "21. Armchair 11 (Ocean Beach) — In the alley parking lot corner behind New Shores Apartment Complex off Indigo St."
+      ],
+      [
+        1656,
+        87,
+        "22. Cone 344 (Ocean Beach) — In a small construction area beside the Climax Condominiums on Thompson Ave."
+      ],
+      [
+        1856,
+        31,
+        "23. Mattress 62 (Ocean Beach) — Against a half-wall in the small alley between two buildings on Shore Ct."
+      ],
+      [
+        1605,
+        -31,
+        "24. Buckets 195 (Ocean Beach) — On an opening of the ground floor of the Palus Developments building site on Jasmina Blvd."
+      ],
+      [
+        1893,
+        -236,
+        "25. Container 23 (Ocean Beach) — On a stone wall by a hedge on Shore Dr next to Positano Towers."
+      ],
+      [
+        2011,
+        -490,
+        "26. Pallet 434 (Ocean Beach) — Against the second garage door from the left along the walkway in the beach park."
+      ],
+      [
+        1501,
+        2182,
+        "27. Container 241 (Washington Beach) — In an alley by a ladder between Perfect Arch Vice City and Leonida National Bank on Oleander Blvd."
+      ],
+      [
+        1547,
+        2078,
+        "28. TV 121 (Washington Beach) — By a trash pile behind Caliber Watches & Jewelry on Oleander Blvd."
+      ],
+      [
+        1545,
+        1769,
+        "29. Chair 99 (Washington Beach) — Against the wall under a green staircase by Fast Eddie's Pizza on SW 4th St."
+      ],
+      [
+        1750,
+        1743,
+        "30. Container 211 (Washington Beach) — On the walkway behind the Basix grocery above the dock near the SW 4th St bridge."
+      ],
+      [
+        1922,
+        1703,
+        "31. Buckets 437 (Washington Beach) — On the street under a green dumpster next to the Hoopla building site on Shorebeach Rd."
+      ],
+      [
+        2083,
+        1470,
+        "32. Container 474 (Washington Beach) — Next to a large blue trash can on the sand near the beach off Barlow St."
+      ],
+      [
+        1353,
+        636,
+        "33. TV 170 (Washington Beach) — In an alley by a trash can between Ring of Fire Chili House and a blue building on Portside Ln."
+      ],
+      [
+        1388,
+        676,
+        "34. Tires 188 (Vice Beach) — Between two bins behind the Beach Rose apartments at Portside Ln and Harborside Ave."
+      ],
+      [
+        -799,
+        476,
+        "35. Chair 169 (Downtown) — Against the railing of the stairs to the back exit of The Vault on NW 6th St."
+      ],
+      [
+        -738,
+        449,
+        "36. Fridge 319 (Downtown) — On the sidewalk against a staircase to a garage door near the Vault club on NW 6th St."
+      ],
+      [
+        -553,
+        374,
+        "37. Cone 200 (Downtown) — Under the support pole beneath the railroad tracks at NE 5th St and NE 1st Ave."
+      ],
+      [
+        -667,
+        303,
+        "38. Container 451 (Downtown) — By the Opulens sign at an alley entrance beside the Opulens parking lot."
+      ],
+      [
+        -847,
+        258,
+        "39. Cone 492 (Downtown) — Against a wall under construction along a building site on NW 4th St."
+      ],
+      [
+        -592,
+        -70,
+        "40. Wheel 379 (Downtown) — In an alley against the Clinkers Family Jewels shop on NE 1st St."
+      ],
+      [
+        -667,
+        -131,
+        "41. Container 453 (Downtown) — In the corner by the door of the abandoned Sloppy Seconds store on North Vice Ave."
+      ],
+      [
+        -490,
+        -171,
+        "42. Chair 135 (Downtown) — Beside a door in the alley between New Quay Plaza and Petra Apartments on East Royale St."
+      ],
+      [
+        -699,
+        -280,
+        "43. Pallet 353 (Downtown) — In a small alley by the Golden Palms Suites entrance on South Vice Ave."
+      ],
+      [
+        -893,
+        -291,
+        "44. Tires 311 (Downtown) — Against a pillar under the Mariner's Hwy ramp bridge on NW 4th Ct."
+      ],
+      [
+        -1025,
+        -367,
+        "45. Cone 12 (Downtown) — At the base of a post under the I-97 bridge on NW 4th Ct, between Little Cuba and Downtown."
+      ],
+      [
+        -457,
+        -381,
+        "46. Pallet 307 (Downtown) — Against a wall in the MVP Park ramp side lot at Catalan Blvd and the Mariner's Hwy ramp."
+      ],
+      [
+        -700,
+        -542,
+        "47. Cone 29 (Downtown) — By a pile of large pipes on South Vice Ave around the bam1 condominiums."
+      ],
+      [
+        -599,
+        1908,
+        "48. Wheel 71 (La Perle) — Against the side of the Xero station at Coral Ave and Del Rio Blvd."
+      ],
+      [
+        -569,
+        1757,
+        "49. Cone 183 (La Perle) — On the brick wall around the Grey Matter Ready-Mix factory along NE 4th St."
+      ],
+      [
+        -682,
+        1683,
+        "50. Container 97 (La Perle) — On a closed-off dumpster on NW 13th St next to the Grey Matter Ready-Mix Cement factory."
+      ],
+      [
+        -941,
+        1647,
+        "51. TV 317 (La Perle) — On the sidewalk by a stack of old TVs in front of Best Priced Electrical Supplies on Del Rio Blvd."
+      ],
+      [
+        -1061,
+        1565,
+        "52. Buckets 314 (La Perle) — On an electrical box outside an abandoned building at Saltbank Rd and Del Rio Blvd."
+      ],
+      [
+        -1140,
+        1456,
+        "53. Mattress 181 (La Perle) — Against a red trash container in a construction-site lot at NW 11th Pl and Del Rio Blvd."
+      ],
+      [
+        -855,
+        1378,
+        "54. Mattress 318 (La Perle) — In the trash area of the Imperial Plaza apartments off Mirimar Dr."
+      ],
+      [
+        -1019,
+        1342,
+        "55. Fridge 136 (La Perle) — By Tropical Thrift Store next to the back gate on Del Rio Blvd."
+      ],
+      [
+        -1166,
+        1283,
+        "56. Tires 51 (La Perle) — In the Jeff's Discount Center lot under its sign on NW 11th St."
+      ],
+      [
+        -1317,
+        1212,
+        "57. Chair 98 (La Perle) — Against the gated side entrance of the small mini mall on NW 11th St in the southwest."
+      ],
+      [
+        -942,
+        1182,
+        "58. Tires 460 (La Perle) — By a large bin in the side lot of Auto Repair & Collision on NW 9th Ave."
+      ],
+      [
+        -1054,
+        1179,
+        "59. Wheel 296 (La Perle) — In the alley between Simon's Tires and Victor's Autocare on Del Rio Blvd."
+      ],
+      [
+        -455,
+        1664,
+        "60. Cone 246 (Crosstown) — Under an electric pole against the Mastodon U.S.A. factory wall at NE 14th St and NE 5th Ave."
+      ],
+      [
+        -610,
+        1499,
+        "61. Wheel 78 (Crosstown) — Against Going Spare Imports & Exports in the alley near the LPL substation."
+      ],
+      [
+        -726,
+        1217,
+        "62. Chair 436 (Crosstown) — Against the back of a tan and red building next to a couch on NE 4th Ave."
+      ],
+      [
+        -582,
+        1141,
+        "63. Fridge 442 (Crosstown) — At the base of a billboard in the empty lot at NE 10th St and Mirimar Dr."
+      ],
+      [
+        -770,
+        935,
+        "64. Tires 262 (Crosstown) — Around a bollard at a lot edge near the construction on North Vice Ave."
+      ],
+      [
+        -886,
+        848,
+        "65. Wheel 114 (Crosstown) — Against Pedro's Paint & Body Shop on the NW 2nd Ave sidewalk."
+      ],
+      [
+        -585,
+        648,
+        "66. Pallet 346 (Crosstown) — Against El Gran Salón near the trash off NE 1st Ave."
+      ],
+      [
+        -442,
+        1459,
+        "67. Mattress 168 (Bayside) — Against a broken wall in an unfinished parking lot near Catalan Blvd and NE 4th Ave."
+      ],
+      [
+        -341,
+        1369,
+        "68. Armchair 489 (Bayside) — Against a fence by a trash area in the lot of a white and teal building on Nelo Fino Dr."
+      ],
+      [
+        -569,
+        1169,
+        "69. Container 73 (Bayside) — Under the staircase of a green apartment building on Mirimar Dr near the Mirimar Dr - C bus stop."
+      ],
+      [
+        -460,
+        1034,
+        "70. TV 355 (Bayside) — On the outside corner of an abandoned building at Rialto Cswy and Mirimar Dr."
+      ],
+      [
+        -498,
+        834,
+        "71. Armchair 295 (Bayside) — By a trash can on the patio of the Cospace building on Catalan Blvd."
+      ],
+      [
+        -382,
+        2288,
+        "72. TV 367 (Decor District) — Under the entrance overhang of a teal and black building on Crockett Ter."
+      ],
+      [
+        0,
+        2255,
+        "73. Cone 435 (Decor District) — By the northern entrance of the Opulence Condominium site on Catalan Blvd."
+      ],
+      [
+        -237,
+        2238,
+        "74. Buckets 212 (Decor District) — On a dumpster outside the Têtes à Claques store under construction on NE 19th St."
+      ],
+      [
+        -430,
+        2140,
+        "75. Container 410 (Decor District) — On an electrical box outside the Vice Decor District Optometrist on NE 20th St."
+      ],
+      [
+        -180,
+        2047,
+        "76. Chair 337 (Decor District) — Against a side door of the Pizzazz building on NE 17th St."
+      ],
+      [
+        -436,
+        1845,
+        "77. Container 338 (Stockyard) — In the corner of the Coral Ave - B bus stop."
+      ],
+      [
+        -1275,
+        1005,
+        "78. Wheel 429 (Rockridge) — On the half wall between Cornerback Sports Bar and Grill and the Xero station, under the GAS sign."
+      ],
+      [
+        -1384,
+        823,
+        "79. Tires 186 (Rockridge) — In the alley behind the J&M Multi Services building on NW 9th St."
+      ],
+      [
+        -1088,
+        790,
+        "80. Cone 399 (Rockridge) — In the back parking spot of Bailey's Bail Bonds on NW 5th St."
+      ],
+      [
+        -1306,
+        667,
+        "81. Armchair 487 (Rockridge) — Against the far-left wall corner in front of Venture Apartment complex off Santiago Ave."
+      ],
+      [
+        -1230,
+        583,
+        "82. Wheel 216 (Rockridge) — Against a telephone pole in the corner of the VCA Motorsports lot on NW 8th St."
+      ],
+      [
+        -1218,
+        412,
+        "83. Armchair 215 (Little Cuba) — Under a tree in an empty lot at NE 3rd Ave and NW 4th Ave."
+      ],
+      [
+        -1284,
+        327,
+        "84. Mattress 292 (Little Cuba) — In an alley against an apartment building wall behind a fence off NW 5th St."
+      ],
+      [
+        -1091,
+        107,
+        "85. Container 415 (Little Cuba) — On a bench under an overhang next to Casa del Sol on NW 3rd Ave."
+      ],
+      [
+        -1218,
+        -47,
+        "86. Wheel 468 (Little Cuba) — In an inset wall by the construction site between Alvaro Auto Shop and Farmacia Tu Salud."
+      ],
+      [
+        -1102,
+        -108,
+        "87. Wheel 498 (Little Cuba) — Against the wall by the garage door of Euroform Automotive on Papaya Ln."
+      ],
+      [
+        -1523,
+        -30,
+        "88. Mattress 252 (Salton) — Against the SR-25 bridge next to Expresso Cafe & Liquor."
+      ],
+      [
+        -1364,
+        -422,
+        "89. Cone 163 (Salton) — At the base of the pillar holding the train tracks on SW 6th Ave."
+      ],
+      [
+        -1316,
+        -467,
+        "90. Fridge 207 (Salton) — By a trash can in the alley running parallel to Westbrook Dr between two rows of houses."
+      ],
+      [
+        -1194,
+        -711,
+        "91. Pallet 108 (Salton) — Against a metal fence between Lusting Sensations and Waterway Coastal Supply on Westbrook Dr."
+      ],
+      [
+        -1310,
+        -968,
+        "92. Buckets 171 (Salton) — Under a folding table on the porch of an old building at SW 8th Ave and SW 4th St."
+      ],
+      [
+        -1463,
+        -1318,
+        "93. Buckets 304 (Salton) — Under a bush by a half wall in front of a yellow building on SW 7th Ave."
+      ],
+      [
+        -1706,
+        393,
+        "94. Fridge 49 (Balsero) — Under a telephone pole beside Logan's Machine Shop on NW 17th St."
+      ],
+      [
+        -1228,
+        -703,
+        "95. Mattress 433 (Balsero) — Against a red, beige and yellow building across from a parking spot off SW 6th Ave."
+      ],
+      [
+        -1117,
+        -889,
+        "96. Buckets 394 (Tequesta) — Between a step ladder and a bucket at the corner of the Xero station on Bayside Dr."
+      ],
+      [
+        -862,
+        -986,
+        "97. Chair 286 (Tequesta) — Against the wall of Mine Sweeper on the Bayside Dr sidewalk."
+      ],
+      [
+        -1186,
+        -1024,
+        "98. Mattress 72 (Tequesta) — Leaning on a staircase to the second floor of an apartment complex on SW 4th St."
+      ],
+      [
+        -651,
+        -1244,
+        "99. Tires 44 (Tequesta) — In the corner of two concrete barriers in the construction lot on Harbor Sound Dr."
+      ],
+      [
+        -1202,
+        -1289,
+        "100. TV 422 (Tequesta) — By a trash can near the side entrance of Pleonex Real Estate & Brokerage on SW 5th St."
+      ],
+      [
+        -1301,
+        -1481,
+        "101. Container 54 (Tequesta) — On an electrical box under the northwest stairs of the Peacock Bay train station near Barentine Dr."
+      ],
+      [
+        -1130,
+        -1586,
+        "102. Fridge 187 (Peacock Bay) — By an electrical box in an alley behind Cafe Peacock and the Ariadne Apartments."
+      ],
+      [
+        -1249,
+        -1726,
+        "103. Pallet 432 (Peacock Bay) — Against Leonida National Bank under a ladder near Totemica on SW 5th Ave."
+      ],
+      [
+        -1144,
+        -1778,
+        "104. Fridge 199 (Peacock Bay) — In a wall corner of a white and peach apartment complex off South Vice Ave."
+      ],
+      [
+        -1359,
+        -1871,
+        "105. Buckets 129 (Peacock Bay) — On a maintenance room on the street to the Peacock Bay Playhouse lot off SW 5th Ave."
+      ],
+      [
+        -1107,
+        -2243,
+        "106. Chair 370 (Peacock Bay) — Against a railing at the top of the stairs to a side door of Banquet Bay Marina off SW 3rd Ave."
+      ],
+      [
+        -1716,
+        -1759,
+        "107. Pallet 154 (Southside) — Against the north wall of the RON gas station at SW 9th Ave and El Joven Blvd."
+      ],
+      [
+        -1817,
+        -2069,
+        "108. Cone 395 (Southside) — Against the fence of a lot under construction at SW 10th Ave and SW 11th St."
+      ],
+      [
+        -1890,
+        -2095,
+        "109. Mattress 133 (Southside) — In the trash area outside the Violet Villas gate off SW 3rd Ave."
+      ],
+      [
+        -1770,
+        -2179,
+        "110. Pallet 50 (Southside) — Against Cafeteria Sofia at the north end of Morale's mini mall at SW 3rd Ave and SW 11th Way."
+      ],
+      [
+        -952,
+        -1430,
+        "111. Cone 293 (Starfish Island) — Under a light post outside the Ryder Construction site at South Vice Ave and Harbor Sound Dr."
+      ],
+      [
+        -1587,
+        -708,
+        "112. Tires 140 (Vice-Dale County) — In the middle of the empty lot by the Arrow gas station at Bayside Dr and El Joven Blvd."
+      ],
+      [
+        -1367,
+        -382,
+        "113. Reward: Dinka Ahol Blista & $25,000 (Diablo Roofing Garage, Salton) — Unlocks automatically after scanning all 112 pieces"
+      ]
     ]
   }
 ]
