@@ -1043,19 +1043,7 @@
     "content": [
       "Beyond visiting the Starfish Island mansion itself, players can unlock Tommy Vercetti's signature blue Hawaiian shirt (\"The Street\" outfit) through an elaborate Vice City nostalgia puzzle discovered by MemeioYT.",
       "Step 0 — Badger R&D Radio Tower (Key Lento): Climb the hill and ascend the stairs and ladders to the top, flip the power lever ON, and press the red button on the adjacent Koch board so the monitor flashes the 2002 Malibu Club palm logo alongside \"LPL SUBSTATION?\" and directional symbols. Before heading down, grab Thelma (Delights) collectible card from the desk right beside the button.",
-      "Once activated, visit all 12 Leonida Power & Light (LPL) substations in exact order within 24 in-game hours—without fast traveling, switching characters, dying, or getting arrested—so their blue wall graffiti spells the classic 2002 GTA: Vice City cheat \"LIFEISPASSINGMEBY\" (inputs: D, D, ., A, ., A, A, A, ., W, D, W). Each target switch is marked with purple tape:",
-      "1. 'L' — Southern Downtown Vice City (across the river from Tequesta): Enter the left building from the gate — [Press D]",
-      "2. 'iF' — Balsero (northwest of Vice City): Circle around the side to the rear entrance (one guard) — [Press D]",
-      "3. 'Ei' — North of Key Lento (above Kenton): Break inside (triggers an alarm, so move fast) — [Press .]",
-      "4. 'S' — Penmarch Isle (behind the northern Vice Beach hospital): Skip the guarded main office for the tiny hut under the pylons — [Press A]",
-      "5. 'P' — Northern Vice City (between Bayside and La Perle): Head down the left side of the building — [Pull .]",
-      "6. 'A' — Northern Port Gellhorn (north of Moses): Watch out if wanted after Chapter 2 — [Pull A]",
-      "7. 'Ss' — Southeast of Hamlet: Small building with 'LPL' above the door — [Press A]",
-      "8. 'iN' — Gloriana Key (south of Catalan Bay): Big power plant; hop the fence by the main gate — [Press A]",
-      "9. 'G' — Western outskirts of Hamlet (north of Boone Speedway): Circle behind 'Substation Utilities' — [Pull .]",
-      "10. 'Me' — Racetrack south of Port Gellhorn: Exterior lever near the Chapter 3 search zone — [Pull W]",
-      "11. 'B' — Southern Hamlet: Check the wall carefully as #7 and #9 are nearby — [Pull D]",
-      "12. 'Y' — Breakwater Quarry (north of Mariana County, southwest of VCIA): Hit the quarry switch — [Pull W]",
+      "Once activated, visit all 12 Leonida Power & Light (LPL) substations in exact order within 24 in-game hours—without fast traveling, switching characters, dying, or getting arrested—so their blue wall graffiti spells the classic 2002 GTA: Vice City cheat \"LIFEISPASSINGMEBY\" (inputs: D, D, ., A, ., A, A, A, ., W, D, W). Each target switch is marked with purple tape.",
       "Finale — Reactor 2 (19:00–06:00): Completing all 12 triggers a text reading \"U-235 REACTOR2 19-06.\" Pick up body armor and a parachute at Big Shots Ammunition beside the heavily guarded LPL Turtle Head Power Station, then approach Reactor 2 solo between 19:00 and 06:00 (you can drive past the first gate to hijack the helipad chopper and parachute onto Reactor 2 following the purple lightning bolts). Pull the left-side lever and step into the glowing purple portal.",
       "1986 Malibu Club & Rewards: Inside the low-poly PS2 recreation of the Malibu Club, you can grab a beer, dance, spot Lance Vance in his Cop Land police uniform doing the iconic \"Lance Vance Dance\" (alongside a blocky PS2-style Ricardo Diaz cameo in the crowd), and climb the stairs left of the bar to meet Kent Paul (newly voiced by Danny Dyer). You then wake up outside wearing Tommy's shirt on the Western Malibu Zombie Bobber—followed by a call revealing Kent Paul traveled back to 2026 with you.",
       "Kent Paul Aftermath & Secret Calls: After returning to 2026, Kent Paul calls Jason four times in total from an unknown number (never saving to your phone contacts)—marveling at the modern \"20/20 3D\" graphics, singing West Ham's \"I'm forever blowing bubbles\" from a club, commenting on modern drugs, and finally getting into a bar brawl over people speaking Spanish. An in-game Star Stalk article (\"Kent Paul snorting from fountain of youth\") also reports him partying at The Vault nightclub looking unaged since the '80s, and visiting Rita the Psychic in Grayson triggers bonus dialogue acknowledging that you brought someone back."
@@ -1080,62 +1068,62 @@
       [
         -939,
         -654,
-        "Substation 1 ('L' — Southern Downtown Vice City) — Press D button"
+        "Substation 1 ('L' — Southern Downtown Vice City, across from Tequesta) — Enter the left building from the gate — [Press D]"
       ],
       [
         -2718,
         967,
-        "Substation 2 ('iF' — West of Balsero, Vice City) — Press D button"
+        "Substation 2 ('iF' — Balsero, NW Vice City) — Circle around the side to the rear entrance (one guard) — [Press D]"
       ],
       [
         -2057,
         -5623,
-        "Substation 3 ('Ei' — Northeast Key Lento) — Press . (Dot) button"
+        "Substation 3 ('Ei' — North of Key Lento, above Kenton) — Break inside (triggers an alarm, move fast) — [Press .]"
       ],
       [
         1044,
         2264,
-        "Substation 4 ('S' — North Vice Beach Hospital) — Press A button"
+        "Substation 4 ('S' — Penmarch Isle, North Vice Beach Hospital) — Skip the guarded main office for the tiny hut under the pylons — [Press A]"
       ],
       [
         -608,
         1534,
-        "Substation 5 ('P' — North Vice City / West of Bayside) — Pull . (Dot) lever"
+        "Substation 5 ('P' — Northern Vice City, between Bayside & La Perle) — Head down the left side of the building — [Pull .]"
       ],
       [
         -6490,
         3470,
-        "Substation 6 ('A' — North Port Gellhorn) — Pull A lever"
+        "Substation 6 ('A' — Northern Port Gellhorn, north of Moses) — Watch out if wanted after Chapter 2 — [Pull A]"
       ],
       [
         -2191,
         -3390,
-        "Substation 7 ('Ss' — Southeast Hamlet) — Press A button"
+        "Substation 7 ('Ss' — Southeast Hamlet) — Small building with 'LPL' above the door — [Press A]"
       ],
       [
         728,
         -1357,
-        "Substation 8 ('iN' — Gloriana Key, South of Catalan Bay) — Press A button"
+        "Substation 8 ('iN' — Gloriana Key, South of Catalan Bay) — Big power plant; hop the fence by the main gate — [Press A]"
       ],
       [
         -2994,
         -3171,
-        "Substation 9 ('G' — West Hamlet) — Pull . (Dot) lever"
+        "Substation 9 ('G' — Western Hamlet, north of Boone Speedway) — Circle behind 'Substation Utilities' — [Pull .]"
       ],
       [
         -6483,
         2725,
-        "Substation 10 ('Me' — Racetrack Southeast of Port Gellhorn) — Pull W lever"
+        "Substation 10 ('Me' — Racetrack SE of Port Gellhorn) — Exterior lever near the Chapter 3 search zone — [Pull W]"
       ],
       [
         -2829,
         -3584,
-        "Substation 11 ('B' — South Hamlet) — Pull D lever"
+        "Substation 11 ('B' — Southern Hamlet) — Check the wall carefully as #7 and #9 are nearby — [Pull D]"
       ],
       [
         -3763,
         -1707,
-        "Substation 12 ('Y' — Breakwater Quarry, SW of Airport) — Pull W lever"
+        "Substation 12 ('Y' — Breakwater Quarry, SW of VCIA) — Hit the quarry switch — [Pull W]"
       ],
       [
         -1586,
