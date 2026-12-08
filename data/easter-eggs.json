@@ -3390,5 +3390,40 @@
       -722,
       6930
     ]
+  },
+  {
+    "id": "no-paws-clause-furry-encounter",
+    "title": "No Paws Clause (Furry Rescue)",
+    "description": "Save Chase the fox furry from VCPD at night in Vice City to unlock the Furverts' Peacock Estates armory and the unique Furry DW-9 SMG.",
+    "content": [
+      "Under Leonida's fictional 'No Paws Clause' legislation—touted in Anti-Furry Association TV PSAs and Vice City Horn articles—wearing fursuits is outlawed across the state. Starting in Chapter 3, players roaming Vice City solo at night (roughly 9:00 PM to 4:00 AM) as either Jason or Lucia can trigger a missable dynamic random encounter involving an underground furry resistance group called The Furverts.",
+      "The encounter rotates dynamically across several Vice City patrol spots—including Bayside (around NE 15th St and Catalan Blvd), Miramar Drive in Crosstown (across from the Chapter 3 apartment near the Roesen Southside Mission church), and near Cipher Mall / Fleeca Field. Watch for a police helicopter spotlighting Chase, a man in an orange fox fursuit cornered by VCPD officers. Pull up immediately and select Offer Ride / Offer Help before police shoot him, or the mission is permanently lost for that playthrough.",
+      "Rescuing Chase triggers an immediate 3-star wanted level. Drive to the marked parking garage (such as on Del Rio Blvd or MVP Parking) to clear the heat—or lose the cops directly—where fellow Furverts Apex and Spirit meet you. Switch into their white van while Spirit drives off in your car as a decoy (your vehicle is returned undamaged afterward), then drive carefully to their mansion compound in Peacock Estates (Gable Drive, third mansion from the end in southern Vice City—note that several online guides mistakenly list Starfish Island instead).",
+      "Inside the mansion's garage armory, Chase offers a permanent reward choice between the unique, unmodifiable Furry DW-9 combat SMG (granted by default if you don't pick) or $12,500–$20,000 in cash. Taking the SMG is recommended since cash locks the gun out permanently, and completing the mission also keeps the Peacock Estates armory open for free weapons, ammo, and body armor."
+    ],
+    "author": "Pirat_Nation",
+    "date": "2026-11-18",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Weapon",
+      "Secret Quest",
+      "Missable"
+    ],
+    "source": "https://x.com/Pirat_Nation/status/2123184452339650719",
+    "embed": "https://x.com/Pirat_Nation/status/2123184452339650719",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -328,
+        1745,
+        "Start (Bayside / NE 15th St) — Dynamic night spawn (Ch.3+, 9 PM–4 AM; also Crosstown / Cipher Mall)"
+      ],
+      [
+        -1071,
+        -2651,
+        "Finale: Furverts Hideout (Gable Drive, Peacock Estates) — Claim unique Furry DW-9 SMG or cash & unlock armory"
+      ]
+    ]
   }
 ]
