@@ -1018,7 +1018,7 @@
   {
     "id": "vercetti-estate-reference",
     "title": "Vercetti Estate Reference",
-    "description": "Cross the bridge onto Starfish Island in Vice City to explore the modernized grounds of the Vercetti Estate.",
+    "description": "Go to Starfish Island in Vice City to explore the Vercetti Estate.",
     "content": [
       "Longtime franchise fans exploring Vice City can cross the bridge onto Starfish Island—the gated enclave of waterfront mansions situated between mainland Vice City and Ocean Beach—to visit a modernized incarnation of the iconic Vercetti Estate. Located on the same prime waterfront plot where Tommy Vercetti seized Ricardo Diaz's mansion in 2002's Grand Theft Auto: Vice City, the grand cream-colored residence retains its unmistakable white façade columns, sweeping front steps, and central courtyard fountain.",
       "Players can freely drive past the Starfish Island guardhouse and walk the estate grounds in free roam without triggering a wanted level. Although the mansion's front doors are locked—leaving its modeled rooms only visible through the windows—a gaudy leopard-print Big Cat Furia supercar frequently spawns right in the circular driveway, and a jet-ski sits waiting by the rear dock overlooking the Vice City skyline. Rockstar also explicitly canonized the property's name in the GTA 6 Ultimate Edition via the Hawk & Little Morgan Revolvers, whose description notes their palm-tree-etched grips were \"sourced from the Vercetti Estate.\""
@@ -1033,8 +1033,8 @@
     "embed": "https://x.com/watchGTAclips/status/2127871748267766101",
     "addedBy": "AdamStark",
     "pos": [
-      799,
-      494
+      902,
+      668
     ]
   },
   {
@@ -2247,26 +2247,25 @@
   },
   {
     "id": "couch-potato-mustang-357",
-    "title": "Hanging Couch & Couch Potato Mustang .357",
-    "description": "Shoot down a dilapidated couch suspended from a tree across from Dunk's Trailer in Port Gellhorn and sit on it to claim a unique taped-up .357 revolver.",
+    "title": "Hanging Couch & Weapon",
+    "description": "Shoot down a couch suspended from a tree across to claim a unique taped-up .357 revolver.",
     "content": [
       "Across the street from Dunk's Trailer on Tanglewood Lane—tucked directly behind Freedom Tattoo in central Port Gellhorn, Kelly County—a weathered sofa hangs suspended in mid-air by two ropes tied to a large tree.",
-      "Discovered and shared by ShaoKahn3604, players who shoot both suspension ropes drop the couch onto the grass below. Sitting down on the fallen couch causes Jason or Lucia to pause, feel around inside the cushions, and pull out a free unique weapon: the Couch Potato Mustang .357.",
+      "Players who shoot both suspension ropes drop the couch onto the grass below. Sitting down on the fallen couch causes Jason or Lucia to pause, feel around inside the cushions, and pull out a free unique weapon: the Couch Potato Mustang .357.",
       "A beat-up, rusted variant of the Duke Mustang .357 wrapped in white grip tape, the revolver can be picked up as early as Chapter 2 and plays cleanly into Rockstar's classic 'couch potato' visual gag."
     ],
     "author": "ShaoKahn3604",
     "date": "2026-11-26",
     "tags": [
       "Port Gellhorn",
-      "Weapon",
-      "Easter Egg"
+      "Weapon"
     ],
     "source": "https://x.com/ShaoKahn3604/status/2126096720622924116",
     "embed": "https://x.com/ShaoKahn3604/status/2126096720622924116",
     "addedBy": "AdamStark",
     "pos": [
-      -6422,
-      3672
+      -6457,
+      3681
     ]
   },
   {
@@ -3483,20 +3482,19 @@
   {
     "id": "badlife999-juice-wrld-snapmatic",
     "title": "@badlife999 (Juice WRLD Snapmatic Tribute)",
-    "description": "Browse the in-game Snapmatic feed to spot @badlife999, a dirt-biking account with #BikeLife, #Beserker, and 999 nods widely seen as a Juice WRLD homage.",
+    "description": "Browse the in-game Snapmatic feed to spot @badlife999, widely believed to be a Juice WRLD homage.",
     "content": [
       "Open the in-game Snapmatic social feed on your phone to discover @badlife999, an account featuring seven posts of a dreadlocked dirt-bike rider pulling stunts (including wheelies across Kelly County) with the bio \"The roughest rider on Planet Earth FR #BikeLife #Beserker\"—also popping up in comments on @daveyEarl's Thrillbilly Mud Club posts.",
-      "Fans and outlets widely treat the profile as a subtle tribute to the late rapper Juice WRLD, pointing to his signature 999 branding in the handle, #BikeLife (referencing his love of dirt bikes and unreleased track \"Dirt Bike\" / \"Bike Life\"), and #Beserker (nodding to his unreleased song \"Go Berserk\"), alongside in-game comments like \"I LOVE MY BADLIFE 🖤\" and \"I can hear this image and its music to my ears.\" While Rockstar has not officially confirmed the homage and occasional dreadlocked street NPCs are just random lookalikes with no fixed spawn, this Snapmatic profile has no set map location (pinned to the generic dock marker)."
+      "Fans and outlets widely treat the profile as a subtle tribute to the late rapper Juice WRLD, pointing to his signature 999 branding in the handle, #BikeLife (referencing his love of dirt bikes and unreleased track \"Dirt Bike\" / \"Bike Life\"), and #Beserker (nodding to his unreleased song \"Go Berserk\"), alongside in-game comments like \"I LOVE MY BADLIFE 🖤\" and \"I can hear this image and its music to my ears.\""
     ],
-    "author": "Vice Rewind",
-    "date": "2026-11-23",
+    "author": "notbobbalam",
+    "date": "2026-11-18",
     "tags": [
       "Snapmatic",
-      "Reference",
-      "Easter Egg"
+      "Reference"
     ],
-    "source": "https://www.youtube.com/shorts/dOw-avrdm24",
-    "embed": "https://www.youtube.com/shorts/dOw-avrdm24",
+    "source": "https://x.com/notbobbalam/status/2123158321859527160",
+    "embed": "https://x.com/notbobbalam/status/2123158321859527160",
     "addedBy": "AdamStark",
     "pos": [
       -13,
@@ -3564,6 +3562,197 @@
         -6009,
         "3. The Freedom Raft (SW Ocean / Riquezas Keys) — Abandoned raft adrift with a volleyball on board"
       ]
+    ]
+  },
+  {
+    "id": "dumpster-lawyer",
+    "title": "Dumpster Lawyer",
+    "description": "Meet a shady attorney operating out of dumpsters across Vice City.",
+    "content": [
+      "Rotating across more than 45 alleyway dumpsters throughout Vice City and Vice Beach (including Stockyard, Northern Rockridge, Bayside, Little Cuba, and Ocean Beach), the eccentric 'Dumpster Lawyer'—dressed in a dark suit, glasses, and bow tie—pops out of dumpsters to offer shady legal representation, nodding to Better Call Saul and Fear and Loathing in Las Vegas.",
+      "On your first meeting, he asks for 'uppers, downers, prescription, or narcotics' (such as Zombix pills); handing them over earns eccentric legal advice ('never leave a paper trail') and puts you on his good side. Once you've helped him, passing a dumpster alley while actively wanted by the police—even at a 6-star wanted level, as clipped by <a href=\"https://x.com/realradec/status/2125382094180303317\" target=\"_blank\" rel=\"noopener noreferrer\">@realradec</a>—can prompt him to invite you inside his diploma-lined dumpster 'office' to hide and clear your wanted level.",
+      "Bringing him narcotics, pills, or stash-bag loot during repeat encounters completes his storyline and rewards the unique Klose Dumpster K17 MCD—a non-customizable full-auto 9mm pistol scrawled with conspiracy theories."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-23",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Secret Quest",
+      "Weapon",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2125005521141010869",
+    "embed": "https://x.com/xGarbett/status/2125005521141010869",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -450,
+        1743,
+        "1. Stockyard Alley (Pay 'n' Spray / Tamarro Bar) — Dynamic spawn (give pills for advice; rotates across 45+ spots)"
+      ],
+      [
+        -1254,
+        116,
+        "2. Little Cuba (Near Martez Empenos) — Wanted-level spot (hide in his dumpster 'office' to clear up to 6 stars)"
+      ],
+      [
+        1658,
+        579,
+        "3. Ocean Beach (Near Alpha Sports) — Repeat narcotics drop (unlocks unique Dumpster K17 MCD pistol)"
+      ]
+    ]
+  },
+  {
+    "id": "police-poodle",
+    "title": "Police Poodle",
+    "description": "Spot a miniature poodle dressed in a novelty cop uniform.",
+    "content": [
+      "Patrolling the sidewalks of Vice Beach—including along Ocean Drive right outside the iconic Ocean View Hotel and in front of the Vice Beach Police Department entrance on Shorefront Avenue—players can spot a tiny poodle wearing a full miniature police uniform.",
+      "In-game, the 255-animal compendium logs it under the rare 'Other' category as 'a poodle dressed in a novelty cop costume by a well-meaning human.' Lock on and hold Study to register it in your Animals tracker, or walk up to praise and pet the tiny officer for a Focus boost."
+    ],
+    "author": "auroranerdBR",
+    "date": "2026-12-02",
+    "tags": [
+      "Vice Beach",
+      "Boost"
+    ],
+    "source": "https://x.com/auroranerdBR/status/2128139737089106006",
+    "embed": "https://x.com/auroranerdBR/status/2128139737089106006s",
+    "addedBy": "AdamStark",
+    "pos": [
+      1988,
+      652
+    ]
+  },
+  {
+    "id": "festive-poodle",
+    "title": "Festive Poodle",
+    "description": "Visit the backyard of Key Lento's waterfront Christmas House to meet and pet a poodle dressed in a red-and-white Santa outfit.",
+    "content": [
+      "Along the northwestern shoreline of Key Lento near the intersection of Sunset Drive and Laguna Drive—north of the Key Lento Police Station and roughly half a mile southwest of Jason's starting stilt house—stands a year-round Christmas House decked out with Santas, snowmen, candy canes, and glowing holiday lights (easiest to spot at night).",
+      "Head behind the decorated house to find the Festive Poodle wandering the yard in a red-and-white holiday costume. You can study it to log one of Leonida's 23 'Other Animals,' pet and feed it treats for a Focus boost, and scan both the Christmas House and the 'Nagasaki Rudolph Tao' speedboat parked outside using WAiNK."
+    ],
+    "author": "Dragonsubmann",
+    "date": "2026-12-06",
+    "tags": [
+      "Key Lento",
+      "Boost"
+    ],
+    "source": "https://www.youtube.com/watch?v=M4r_Kb9_Xug",
+    "embed": "https://www.youtube.com/watch?v=M4r_Kb9_Xug",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2797,
+      -6143
+    ]
+  },
+  {
+    "id": "diva-poodle",
+    "title": "Diva Poodle",
+    "description": "Visit Onyx Salon in Vice City's Decor District.",
+    "content": [
+      "Outside the Onyx Salon pet and hair boutique in Vice City's upscale Decor District, players can encounter the Diva Poodle—a pampered poodle sporting an extravagant show-dog trim and dyed fur.",
+      "Logged under the compendium's rare 'Other Animals' category (often referred to as Diva Dog), it commonly hangs around the salon entrance—and changing your hairstyle inside Onyx Salon can help it appear right outside. Lock on to Study it for your tracker and pet it for a Focus boost."
+    ],
+    "author": "FIVESTARCRANK",
+    "date": "2026-11-22",
+    "tags": [
+      "Vice City",
+      "Boost"
+    ],
+    "source": "https://x.com/FIVESTARCRANK/status/2124401846236119070",
+    "embed": "https://x.com/FIVESTARCRANK/status/2124401846236119070",
+    "addedBy": "AdamStark",
+    "pos": [
+      -169,
+      2187
+    ]
+  },
+  {
+    "id": "rainbow-poodle",
+    "title": "Rainbow Poodle",
+    "description": "Walk into the Creative Market courtyard in Vice City's Decor District to find a local hanging out with a blue-and-rainbow mohawk poodle.",
+    "content": [
+      "Inside the open-air Creative Market courtyard in the western block of Vice City's Decor District—just off Crockett Terrace beside The Toss Spot food truck—walk past the mural wall toward the outdoor patio tables to spot a local resident relaxing with a brightly dyed Rainbow Poodle sporting a multicolor mohawk.",
+      "Studying the dog registers another rare 'Other Animal' entry in your 255-animal compendium, and you can ask its owner for permission to pet it or feed it a dog treat for a Focus stat boost."
+    ],
+    "author": "Postmode",
+    "date": "2026-12-06",
+    "tags": [
+      "Vice City",
+      "Boost"
+    ],
+    "source": "https://www.youtube.com/watch?v=yWYXK068-jU",
+    "embed": "https://www.youtube.com/watch?v=yWYXK068-jU",
+    "addedBy": "AdamStark",
+    "pos": [
+      -320,
+      2169
+    ]
+  },
+  {
+    "id": "cartoon-labrador",
+    "title": "Cartoon Labrador",
+    "description": "Check the trashed house-party property in southeastern Key Lento to meet a Labrador covered in marker-pen cartoon doodles.",
+    "content": [
+      "In the southeastern corner of Key Lento, the aftermath of a wild house party leaves the property littered with trash, party debris, a Spiderweb Coquette, and a very patient white Labrador whose fur has been scribbled all over with black marker-pen cartoon features and doodles.",
+      "Studying the pup logs 'Cartoon Labrador' under the 'Other Animals' section of the compendium, and you can also scan it with WAiNK or pet it around the yard."
+    ],
+    "author": "TrophyLink",
+    "date": "2026-12-03",
+    "tags": [
+      "Key Lento",
+      "Boost"
+    ],
+    "source": "https://www.youtube.com/watch?v=c2an84YlIzM",
+    "embed": "https://www.youtube.com/watch?v=c2an84YlIzM",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1869,
+      -5342
+    ]
+  },
+  {
+    "id": "pretty-pig",
+    "title": "Pretty Pig",
+    "description": "Explore the Prairie Court trailer park behind McCarthy's Fresh Fruit & Veg in Port Gellhorn to encounter a pig wearing a frilly pink dress.",
+    "content": [
+      "In central Port Gellhorn (Kelly County) off US-9, cut past the right side of McCarthy's Fresh Fruit & Veg drive-in into the Prairie Court trailer park behind it—near the field where Wyman's abandoned '67 Transgressor car part spawns.",
+      "Tied to a free-roam random encounter, a large pig dressed up in a ruffled pink polka-dot dress wanders the yard behind the trailers. Lock on to Study it for the 'Pretty Pig' entry under Other Animals (if it isn't there at first, leave the block and loop back later)."
+    ],
+    "author": "TrophyLink",
+    "date": "2026-12-03",
+    "tags": [
+      "Port Gellhorn"
+    ],
+    "source": "https://www.youtube.com/watch?v=Yb4gR9ez2RY",
+    "embed": "https://www.youtube.com/watch?v=Yb4gR9ez2RY",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6503,
+      3774
+    ]
+  },
+  {
+    "id": "snowbird-raccoon",
+    "title": "Snowbird Raccoon",
+    "description": "Meet an eccentric woman walking her leashed pet raccoon near Chihuahua Hotdogs in Key Lento.",
+    "content": [
+      "Near the Chihuahua Hotdogs stand in Key Lento, players can stumble upon an unusual local encounter: a woman strolling down the street walking her pet raccoon on a leash.",
+      "Talking to the owner opens up multiple dialogue pathways, and targeting the critter with Study registers 'Snowbird Raccoon' under the rare 'Other Animals' category in your compendium."
+    ],
+    "author": "How To Gaming",
+    "date": "2026-12-06",
+    "tags": [
+      "Key Lento"
+    ],
+    "source": "https://www.youtube.com/watch?v=10ZtwDK2zD0",
+    "embed": "https://www.youtube.com/watch?v=10ZtwDK2zD0",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2226,
+      -5773
     ]
   }
 ]
