@@ -125,7 +125,10 @@ const AVATARS = {
   domthebomb: 'https://pbs.twimg.com/profile_images/1816636969327222784/1U4rcyWD_normal.jpg',
   the_sh4pe: 'https://pbs.twimg.com/profile_images/2129187878466994176/I1u09kks_normal.jpg',
   electronixpurge: 'https://pbs.twimg.com/profile_images/2127826219265826816/KP8h7wut_200x200.jpg',
-  watchgtaclips: 'https://pbs.twimg.com/profile_images/2127160497963155456/b24MWCpa_normal.jpg'
+  bluethunderreal: 'https://pbs.twimg.com/profile_images/2128182645792337920/3_ptu99C_200x200.jpg',
+  afroteka: 'https://yt3.googleusercontent.com/M3LvUo164Myn5NtZwu2u3G9XvXyivOmPvauzbBziwp8zmvhRRXKu_oww6xEs9SWSKkZhmYIaY5c=s900-c-k-c0x00ffffff-no-rj',
+  watchgtaclips: 'https://pbs.twimg.com/profile_images/2127160497963155456/b24MWCpa_normal.jpg',
+  'vice rewind': 'https://yt3.googleusercontent.com/ie7Qp60AmvxNoioRlmxv64bmY49u-vESX1Hu5BaRMCmh1V3L24OXHt7DVioCh0VU3MniLXoZbw=s900-c-k-c0x00ffffff-no-rj'
 };
 const pendingAvatars = {};
 

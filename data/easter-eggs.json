@@ -3426,5 +3426,81 @@
         "Finale: Furverts Hideout (Gable Drive, Peacock Estates) — Claim unique Furry DW-9 SMG or cash & unlock armory"
       ]
     ]
+  },
+  {
+    "id": "key-lento-immortal-terminator-npc",
+    "title": "Key Lento 'Immortal Man' / Terminator NPC",
+    "description": "Climb Key Lento's Badger R&D radio tower, grab the sniper rifle, and zoom in on lone pedestrians below—one will stare back, slit his throat, and hunt you relentlessly.",
+    "content": [
+      "High above Key Lento in Mariana County, the Badger R&D Radio Tower—just southwest of Jason's starting house—is the most reliable spot to trigger Grand Theft Auto VI's terrifying 'Immortal Man' (or 'Terminator NPC') encounter, though similar spawns have also been reported near Vespucci Island and Buckskin Swamp.",
+      "Climb the stairs and ladders to the upper platform to grab the SM-69 Sniper Rifle leaning against the railing (along with the nearby parachute), then scan lone pedestrians walking or standing empty-handed below—often a man in a plain light-blue t-shirt without a phone or cigarette—through your scope without firing.",
+      "When you target the right NPC, he freezes, stares straight up into your scope, and draws a thumb across his throat as eerie music starts. He shrugs off sniper headshots and vehicles, teleports straight onto the tower behind you if you look away, and kills with one punch. To survive or defeat him, either jump with the tower parachute until the music fades, wait roughly 90 seconds for him to disengage, burn him with fire/Molotovs, or knock him out in close-quarters melee combat for a $2,000 cash drop."
+    ],
+    "author": "BlueThunderReal",
+    "date": "2026-11-24",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "Horror",
+      "Money",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/BlueThunderReal/status/2125025234567008678",
+    "embed": "https://x.com/BlueThunderReal/status/2125025234567008678",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2648,
+      -6035
+    ]
+  },
+  {
+    "id": "jasons-house-gta5-paint-colors",
+    "title": "Jason's Bedroom Paint Colors (GTA V Trio Tribute)",
+    "description": "During Chapter 1 house repairs in Key Lento, Jason's three bedroom wall colors—Tropical Green, Stormy Blue, and Pastel Peach—nod to Franklin, Michael, and Trevor from GTA V.",
+    "content": [
+      "Inside Jason Duval's starting stilt house in Key Lento (Mariana County), players get a missable Chapter 1 side objective to fix up the home—unlocking after 'Gone Fishing' and disappearing permanently once you start 'Coming Home' to pick Lucia up from prison.",
+      "After screwing the drywall panels onto the damaged bedroom wall opposite the bed, interact with the RimmPaint latex cans beside the dresser to choose a permanent wall color. All three options mirror the signature character-wheel colors of Grand Theft Auto V's three protagonists: Tropical Green for Franklin Clinton (green), Stormy Blue for Michael De Santa (blue), and Pastel Peach for Trevor Philips (orange).",
+      "Completing the optional house repairs (front steps, leaky roof, back porch railing, drywall, and painting) raises Jason and Lucia's early Relationship Level—while ignoring them lowers it—though the paint shade itself is purely cosmetic, cannot be repainted afterward, and does not affect Lucia's dialogue."
+    ],
+    "author": "Afroteka",
+    "date": "2026-11-27",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "GTA V",
+      "Reference",
+      "Missable",
+      "Boost"
+    ],
+    "source": "https://www.youtube.com/shorts/_3WWr2WP4gU",
+    "embed": "https://www.youtube.com/shorts/_3WWr2WP4gU",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2355,
+      -5535
+    ]
+  },
+  {
+    "id": "badlife999-juice-wrld-snapmatic",
+    "title": "@badlife999 (Juice WRLD Snapmatic Tribute)",
+    "description": "Browse the in-game Snapmatic feed to spot @badlife999, a dirt-biking account with #BikeLife, #Beserker, and 999 nods widely seen as a Juice WRLD homage.",
+    "content": [
+      "Open the in-game Snapmatic social feed on your phone to discover @badlife999, an account featuring seven posts of a dreadlocked dirt-bike rider pulling stunts (including wheelies across Kelly County) with the bio \"The roughest rider on Planet Earth FR #BikeLife #Beserker\"—also popping up in comments on @daveyEarl's Thrillbilly Mud Club posts.",
+      "Fans and outlets widely treat the profile as a subtle tribute to the late rapper Juice WRLD, pointing to his signature 999 branding in the handle, #BikeLife (referencing his love of dirt bikes and unreleased track \"Dirt Bike\" / \"Bike Life\"), and #Beserker (nodding to his unreleased song \"Go Berserk\"), alongside in-game comments like \"I LOVE MY BADLIFE 🖤\" and \"I can hear this image and its music to my ears.\" While Rockstar has not officially confirmed the homage and occasional dreadlocked street NPCs are just random lookalikes with no fixed spawn, this Snapmatic profile has no set map location (pinned to the generic dock marker)."
+    ],
+    "author": "Vice Rewind",
+    "date": "2026-11-23",
+    "tags": [
+      "Snapmatic",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://www.youtube.com/shorts/dOw-avrdm24",
+    "embed": "https://www.youtube.com/shorts/dOw-avrdm24",
+    "addedBy": "AdamStark",
+    "pos": [
+      -13,
+      243
+    ]
   }
 ]
