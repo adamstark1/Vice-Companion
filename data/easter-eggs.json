@@ -1040,7 +1040,7 @@
   {
     "id": "tommy-vercetti-outfit-portal",
     "title": "Tommy Vercetti's Outfit Portal",
-    "description": "Complete a 24-hour puzzle across the Badger R&D tower and 12 LPL electrical substations spelling \"LIFEISPASSINGMEBY\" to enter a 2002 Malibu Club portal featuring Kent Paul and Lance Vance.",
+    "description": "Complete a puzzle across the Badger R&D tower and 12 LPL electrical substations spelling \"LIFEISPASSINGMEBY\".",
     "content": [
       "Beyond visiting the Starfish Island mansion itself, players can unlock Tommy Vercetti's signature blue Hawaiian shirt (\"The Street\" outfit) through an elaborate Vice City nostalgia puzzle discovered by MemeioYT.",
       "Step 0 — Badger R&D Radio Tower (Key Lento): Climb the hill and ascend the stairs and ladders to the top, flip the power lever ON, and press the red button on the adjacent Koch board so the monitor flashes the 2002 Malibu Club palm logo alongside \"LPL SUBSTATION?\" and directional symbols. Before heading down, grab Thelma (Delights) collectible card from the desk right beside the button.",
@@ -1098,8 +1098,8 @@
         "Substation 4 ('S' — North Vice Beach Hospital) — Press A button"
       ],
       [
-        -601,
-        1546,
+        -608,
+        1534,
         "Substation 5 ('P' — North Vice City / West of Bayside) — Pull . (Dot) lever"
       ],
       [
@@ -1108,8 +1108,8 @@
         "Substation 6 ('A' — North Port Gellhorn) — Pull A lever"
       ],
       [
-        -2192,
-        -3441,
+        -2191,
+        -3390,
         "Substation 7 ('Ss' — Southeast Hamlet) — Press A button"
       ],
       [
@@ -1118,13 +1118,13 @@
         "Substation 8 ('iN' — Gloriana Key, South of Catalan Bay) — Press A button"
       ],
       [
-        -2989,
-        -3186,
+        -2994,
+        -3171,
         "Substation 9 ('G' — West Hamlet) — Pull . (Dot) lever"
       ],
       [
-        -6493,
-        2735,
+        -6483,
+        2725,
         "Substation 10 ('Me' — Racetrack Southeast of Port Gellhorn) — Pull W lever"
       ],
       [
@@ -1138,8 +1138,8 @@
         "Substation 12 ('Y' — Breakwater Quarry, SW of Airport) — Pull W lever"
       ],
       [
-        -1590,
-        -3497,
+        -1586,
+        -3593,
         "Finale: LPL Turtle Head Power Station (Reactor 2, 19:00–06:00) — Enter 2002 Malibu Club Portal"
       ]
     ]
