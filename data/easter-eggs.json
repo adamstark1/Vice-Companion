@@ -2437,7 +2437,7 @@
     "content": [
       "Inside the tranquil grounds of Deep Roots Memorial Sanctuary in South Vice-Dale County—located northeast of Hamlet and directly south of Vice City International Airport—lies a subtle tribute to Rockstar and Remedy's beloved noir shooter series, Max Payne.",
       "First shared by Reddit user u/Complete_Ad_2270 and spotlighted on X by SynthPotato, follow the interior cemetery paths past the small round pond to the manicured rows near the Cast Away ('Wilson') volleyball grave. Flanked by two stone vases stands a dark gray headstone engraved 'PAYNE / UNTIL WE MEET AGAIN,' paired with a grass-level bronze plaque reading 'GENESIS PAYNE' (Born March 30, 1953 – Died August 16, 2006).",
-      "Surrounding stones carry the names Chris Payne and Isaiah Payne, while the central circular columbarium buildings just north of the rows house touching real-world memorial plaques honoring family members lost by Rockstar Games developers during GTA 6's production. <span class=\"memorial-rip\">Rest in peace!</span>"
+      "Surrounding stones in the same section also carry the Payne surname, including markers for Chris Payne and Isaiah Payne."
     ],
     "author": "SynthPotato",
     "date": "2026-11-27",
@@ -3501,6 +3501,70 @@
     "pos": [
       -13,
       243
+    ]
+  },
+  {
+    "id": "deep-roots-rockstar-developer-memorials",
+    "title": "Rockstar Developer Memorials (Deep Roots Sanctuary)",
+    "description": "Visit the circular columbarium inside Deep Roots Memorial Sanctuary to read real-world tribute plaques honoring loved ones lost by Rockstar Games developers during GTA VI's production.",
+    "content": [
+      "Inside the northern circular plaza of Deep Roots Memorial Sanctuary in South Vice-Dale County—located northeast of Hamlet and directly south of Vice City International Airport—covered marble columbarium walkways house touching real-world memorial plaques honoring loved ones lost by Rockstar Games developers during Grand Theft Auto VI's production.",
+      "Step beneath the open-sided stone colonnades surrounding the central buildings to view wall after wall of dark granite niches inscribed with real names and dates. Lead tools programmer Bradley Stone (@BradTheStone) shared footage of his plaque for his daughter Evelyn Stone (8-APR-2023), lost at five months of pregnancy, thanking Rockstar for giving staff a lasting space inside Leonida to remember their families.",
+      "Production designer Terrance Radcliff (<a href=\"https://x.com/SincereSounds/status/2124552200945062045\" target=\"_blank\" rel=\"noopener noreferrer\">@SincereSounds</a>) likewise shared his side-by-side plaques honoring his late father Elhuntry Radcliff (14-AUG-2022) and first daughter Jade Radcliff (28-JAN-2025), while QA developer Matt Green paid tribute to his mother Beverly 'Bev' Green (30-MAR-2026), who had reluctantly bought him GTA: Vice City as a child. <span class=\"memorial-rip\">Rest in peace!</span>"
+    ],
+    "author": "BradTheStone",
+    "date": "2026-11-27",
+    "tags": [
+      "Vice-Dale County",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/BradTheStone/status/2126104281858355239",
+    "embed": "https://x.com/BradTheStone/status/2126104281858355239",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2280,
+      -2125
+    ]
+  },
+  {
+    "id": "cast-away-wilson-volleyball-easter-eggs",
+    "title": "Cast Away ('Wilson') Grave & Volleyballs",
+    "description": "Pay respects at Wilson's 1999 grave and interactive volleyball in Deep Roots Cemetery, then spot stray volleyballs on a Chapter 1 Shoeless Keys beach and the ocean-drifting Freedom Raft.",
+    "content": [
+      "Grand Theft Auto VI hides multiple nods to Robert Zemeckis's 2000 survival drama Cast Away and its famous volleyball companion, Wilson—starting inside Deep Roots Memorial Sanctuary in South Vice-Dale County (northeast of Hamlet and south of Vice City International Airport).",
+      "1. Deep Roots Cemetery ('WILSON 1999' Grave): Follow the interior cemetery paths near the small round pond—just along the same manicured row as the Max Payne memorial headstone—to find a grass-level bronze plaque reading 'WILSON' and '1999' (referencing the year the movie was filmed and when Chuck Noland loses Wilson at sea). Resting beside the stone is a blue, white, and yellow volleyball that triggers a 'VOLLEYBALL' prompt, letting you pick it up, aim, and throw it.",
+      "2. Shoeless Keys / Chapter 1 Island Volleyballs: Out in Gambit Bay northwest of Key Lento (where Chapter 1 begins), a rocky tidal shore on the Shoeless Keys island holding Message in a Bottle #3 features another beached volleyball resting beside a smashed can in a saltwater pool. Players on Reddit have also reported spotting a volleyball painted with Wilson's signature red handprint motif on one of the small Chapter 1 islands.",
+      "3. The Freedom Raft (Riquezas Keys Open Ocean): Far off the southwestern edge of the map west of Mile Zero Air Station and Riquezas Keys, an abandoned makeshift raft—featured in <a href=\"https://www.youtube.com/watch?v=VqEkFUA5lAU&t=362s\" target=\"_blank\" rel=\"noopener noreferrer\">ZacCoxTV's ocean secrets showcase</a>—drifts in deep water flying a 'No taxes' flag and a banner reading 'GET ABOARD THE FREEDOM RAFT,' with a blue-and-white volleyball tucked behind the wooden pallets on deck (often debated by players as both a Cast Away / Truman Show wink and the possible escape vessel of Belville's missing 'Self-Aware NPC')."
+    ],
+    "author": "xGarbett",
+    "date": "2026-11-27",
+    "tags": [
+      "Vice-Dale County",
+      "Key Lento",
+      "Leonida Keys",
+      "Movie",
+      "Reference",
+      "Easter Egg"
+    ],
+    "source": "https://x.com/xGarbett/status/2126406385688539595",
+    "embed": "https://x.com/xGarbett/status/2126406385688539595",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2282,
+        -2232,
+        "1. Deep Roots Cemetery — 'WILSON 1999' plaque & interactive volleyball (near the round pond)"
+      ],
+      [
+        -2835,
+        -5472,
+        "2. Shoeless Keys / Gambit Bay — Beached volleyball by Message in a Bottle #3 (Chapter 1 area)"
+      ],
+      [
+        -10728,
+        -6009,
+        "3. The Freedom Raft (SW Ocean / Riquezas Keys) — Abandoned raft adrift with a volleyball on board"
+      ]
     ]
   }
 ]
