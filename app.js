@@ -2,6 +2,7 @@ const $ = s => document.querySelector(s);
 const REPO_URL = 'https://github.com/adamstark1/Vice-Companion';
 const FOUND_COLOR = '#25f49a';
 const FOUND_KEY = 'vc_found';
+const SUB_FOUND_KEY = 'vc_sub_found';
 const SHOW_FOUND_KEY = 'vc_show_found';
 const USER_CACHE_KEY = 'vc_user';
 const VALID_ID_RE = /^[a-z0-9-]{1,64}$/;
@@ -48,7 +49,9 @@ const data = {}, layers = {}, markers = {}, overviewMarkers = {};
 const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false, showFound: loadShowFound(), returnId: '' };
 let map, focusLayer, revealObserver;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
+let activeThreadId = '';
 const foundSet = loadFoundSet();
+const subFoundMap = loadSubFoundMap();
 
 const AVATARS = {
   xgarbett: 'https://pbs.twimg.com/profile_images/1450888241033453581/m8C8Y9_J_normal.jpg',
@@ -173,9 +176,104 @@ function saveCachedUser(user) {
 function sanitizeIds(arr) {
   if (!Array.isArray(arr)) return [];
   const validKnown = data['easter-eggs'] ? new Set(data['easter-eggs'].map(i => i.id)) : null;
-  return arr
-    .filter(x => typeof x === 'string' && VALID_ID_RE.test(x) && (!validKnown || validKnown.has(x)))
-    .slice(0, 200);
+  const seen = new Set();
+  const out = [];
+  for (const x of arr) {
+    if (typeof x === 'string' && VALID_ID_RE.test(x) && (!validKnown || validKnown.has(x)) && !seen.has(x)) {
+      seen.add(x);
+      out.push(x);
+      if (out.length >= 2000) break;
+    }
+  }
+  return out;
+}
+
+function getEEById(id) {
+  const list = data['easter-eggs'];
+  return list ? list.find(x => x.id === id) || null : null;
+}
+
+function getPointCount(item) {
+  return item ? getPoints(item.pos).length : 0;
+}
+
+function sanitizeSubFoundRaw(raw) {
+  const out = Object.create(null);
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  const hasData = Boolean(data['easter-eggs']);
+  let count = 0;
+  for (const [id, arr] of Object.entries(raw)) {
+    if (count >= 2000) break;
+    if (!VALID_ID_RE.test(id) || !Array.isArray(arr)) continue;
+    let maxN = 2000;
+    if (hasData) {
+      const item = getEEById(id);
+      const n = getPointCount(item);
+      if (!item || n <= 1) continue;
+      maxN = n;
+    }
+    const clean = [...new Set(arr.filter(x => Number.isInteger(x) && x >= 0 && x < maxN))].sort((a, b) => a - b);
+    if (clean.length) {
+      out[id] = new Set(clean);
+      count++;
+    }
+  }
+  return out;
+}
+
+function normalizeAllFound() {
+  let changed = false;
+  const hasData = Boolean(data['easter-eggs']);
+  if (hasData) {
+    const validIds = sanitizeIds([...foundSet]);
+    if (validIds.length !== foundSet.size) changed = true;
+    foundSet.clear();
+    validIds.forEach(id => foundSet.add(id));
+  }
+  for (const id of Object.keys(subFoundMap)) {
+    if (!VALID_ID_RE.test(id) || foundSet.has(id)) {
+      delete subFoundMap[id];
+      changed = true;
+      continue;
+    }
+    const set = subFoundMap[id];
+    if (!(set instanceof Set)) {
+      delete subFoundMap[id];
+      changed = true;
+      continue;
+    }
+    if (!hasData) {
+      const clean = [...set].filter(x => Number.isInteger(x) && x >= 0 && x < 2000);
+      if (!clean.length) {
+        delete subFoundMap[id];
+        changed = true;
+      } else if (clean.length !== set.size) {
+        subFoundMap[id] = new Set(clean.sort((a, b) => a - b));
+        changed = true;
+      }
+      continue;
+    }
+    const item = getEEById(id);
+    const n = getPointCount(item);
+    if (!item || n <= 1) {
+      delete subFoundMap[id];
+      changed = true;
+      continue;
+    }
+    const clean = [...new Set([...set].filter(x => Number.isInteger(x) && x >= 0 && x < n))].sort((a, b) => a - b);
+    if (!clean.length) {
+      delete subFoundMap[id];
+      changed = true;
+    } else if (clean.length >= n) {
+      foundSet.add(id);
+      delete subFoundMap[id];
+      changed = true;
+    } else if (clean.length !== set.size) {
+      subFoundMap[id] = new Set(clean);
+      changed = true;
+    }
+  }
+  return changed;
 }
 
 function readCookieFound() {
@@ -200,12 +298,55 @@ function loadFoundSet() {
   return new Set([...readLocalFound(), ...readCookieFound()]);
 }
 
+function loadSubFoundMap() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SUB_FOUND_KEY) || '{}');
+    const clean = sanitizeSubFoundRaw(raw);
+    for (const id of Object.keys(clean)) {
+      if (foundSet.has(id)) delete clean[id];
+    }
+    return clean;
+  } catch {
+    return Object.create(null);
+  }
+}
+
+function serializeSubFound(mapObj = subFoundMap) {
+  const out = {};
+  for (const id of Object.keys(mapObj).sort()) {
+    if (foundSet.has(id)) continue;
+    const set = mapObj[id];
+    if (!set || !set.size) continue;
+    out[id] = [...set].sort((a, b) => a - b);
+  }
+  return out;
+}
+
+function isPointFound(id, idx) {
+  if (foundSet.has(id)) return true;
+  return Boolean(subFoundMap[id] && subFoundMap[id].has(idx));
+}
+
+function getSubFoundCount(id) {
+  return subFoundMap[id] ? subFoundMap[id].size : 0;
+}
+
+function getFoundPointCount(item) {
+  if (!item) return 0;
+  const n = getPointCount(item);
+  if (foundSet.has(item.id)) return n;
+  return Math.min(n, getSubFoundCount(item.id));
+}
+
 function saveLocalFound() {
   const arr = sanitizeIds([...foundSet]);
   const raw = JSON.stringify(arr);
   try { localStorage.setItem(FOUND_KEY, raw); } catch {}
   try {
     document.cookie = `${FOUND_KEY}=${encodeURIComponent(raw)};path=/;max-age=31536000;SameSite=Lax`;
+  } catch {}
+  try {
+    localStorage.setItem(SUB_FOUND_KEY, JSON.stringify(serializeSubFound()));
   } catch {}
 }
 
@@ -216,8 +357,10 @@ function isFirebaseConfigured() {
 function syncCloudFound() {
   if (!fbDb || !currentUser) return Promise.resolve();
   const cleanFound = sanitizeIds([...foundSet]);
+  const cleanSubFound = serializeSubFound();
   return fbDb.collection('users').doc(currentUser.uid).set({
     found: cleanFound,
+    subFound: cleanSubFound,
     updatedAt: Date.now()
   }).catch(() => {});
 }
@@ -241,13 +384,54 @@ function refreshFoundUI() {
     renderHome();
     updateMapPins();
     renderProfile();
+    if (activeThreadId) syncThreadFoundUI(activeThreadId);
   }
 }
 
 function toggleFound(id, isChecked) {
   if (!VALID_ID_RE.test(id)) return;
-  if (isChecked) foundSet.add(id);
-  else foundSet.delete(id);
+  if (isChecked) {
+    foundSet.add(id);
+    delete subFoundMap[id];
+  } else {
+    foundSet.delete(id);
+    delete subFoundMap[id];
+  }
+  refreshFoundUI();
+  syncCloudFound();
+}
+
+function toggleSubFound(id, idx, isChecked) {
+  if (!VALID_ID_RE.test(id) || !Number.isInteger(idx) || idx < 0) return;
+  const item = getEEById(id);
+  const n = getPointCount(item);
+  if (n <= 1) {
+    toggleFound(id, isChecked);
+    return;
+  }
+  if (idx >= n) return;
+  if (isChecked) {
+    if (!foundSet.has(id)) {
+      if (!subFoundMap[id]) subFoundMap[id] = new Set();
+      subFoundMap[id].add(idx);
+      if (subFoundMap[id].size >= n) {
+        foundSet.add(id);
+        delete subFoundMap[id];
+      }
+    }
+  } else {
+    if (foundSet.has(id)) {
+      foundSet.delete(id);
+      const next = new Set();
+      for (let k = 0; k < n; k++) {
+        if (k !== idx) next.add(k);
+      }
+      if (next.size) subFoundMap[id] = next;
+    } else if (subFoundMap[id]) {
+      subFoundMap[id].delete(idx);
+      if (subFoundMap[id].size === 0) delete subFoundMap[id];
+    }
+  }
   refreshFoundUI();
   syncCloudFound();
 }
@@ -267,14 +451,41 @@ function initFirebase() {
       if (currentUser && fbDb) {
         try {
           const snap = await fbDb.collection('users').doc(currentUser.uid).get();
-          const cloudList = snap.exists && Array.isArray(snap.data()?.found) ? sanitizeIds(snap.data().found) : [];
-          let addedFromLocal = false;
+          const cloudData = snap.exists ? snap.data() || {} : {};
+          const cloudList = Array.isArray(cloudData.found) ? sanitizeIds(cloudData.found) : [];
           const cloudSet = new Set(cloudList);
-          foundSet.forEach(id => {
-            if (!cloudSet.has(id)) addedFromLocal = true;
-          });
+          const cloudSub = sanitizeSubFoundRaw(cloudData.subFound);
           cloudSet.forEach(id => foundSet.add(id));
-          if (!snap.exists || addedFromLocal) {
+          for (const [id, cSet] of Object.entries(cloudSub)) {
+            if (foundSet.has(id)) continue;
+            if (!subFoundMap[id]) subFoundMap[id] = new Set();
+            cSet.forEach(idx => subFoundMap[id].add(idx));
+          }
+          normalizeAllFound();
+          let needsCloudSync = !snap.exists;
+          if (!needsCloudSync) {
+            foundSet.forEach(id => {
+              if (!cloudSet.has(id)) needsCloudSync = true;
+            });
+          }
+          if (!needsCloudSync) {
+            for (const [id, lSet] of Object.entries(subFoundMap)) {
+              const cSet = cloudSub[id];
+              if (!cSet || cSet.size !== lSet.size || [...lSet].some(idx => !cSet.has(idx))) {
+                needsCloudSync = true;
+                break;
+              }
+            }
+          }
+          if (!needsCloudSync) {
+            for (const id of Object.keys(cloudSub)) {
+              if (foundSet.has(id) || !subFoundMap[id]) {
+                needsCloudSync = true;
+                break;
+              }
+            }
+          }
+          if (needsCloudSync) {
             await syncCloudFound();
           }
         } catch {}
@@ -365,10 +576,9 @@ Promise.all(Object.keys(CATS).map(k =>
     .catch(() => { failed.push(k); return []; })
     .then(j => data[k] = k === 'vehicles' ? [] : j)
 )).then(() => {
-  const validIds = sanitizeIds([...foundSet]);
-  foundSet.clear();
-  validIds.forEach(id => foundSet.add(id));
+  const normalizedChanged = normalizeAllFound();
   saveLocalFound();
+  if (normalizedChanged && currentUser && fbDb) syncCloudFound();
   ['outfits', 'vehicles'].forEach(k => {
     $('#l-' + k).innerHTML = '';
   });
@@ -398,8 +608,10 @@ function ago(d) {
 
 const tags = i => {
   const isFound = i.id && foundSet.has(i.id);
+  const n = getPointCount(i);
+  const subCount = !isFound && i.id && n > 1 ? getFoundPointCount(i) : 0;
   const list = [
-    ...(isFound ? ['<span class="tag-found"><i>Found</i></span>'] : []),
+    ...(isFound ? ['<span class="tag-found"><i>Found</i></span>'] : subCount > 0 ? [`<span class="tag-partial"><i>${subCount} / ${n} Found</i></span>`] : []),
     ...(i.tags || []).map(t => `<span><i>${t}</i></span>`)
   ];
   return list.length ? `<div class="tags">${list.join('')}</div>` : '';
@@ -734,6 +946,111 @@ function renderBody(content, fallback) {
   return out.join('');
 }
 
+let foundWidthTimer = null;
+function applyFoundToggleVisual(checked) {
+  const cb = $('#found-cb');
+  const lbl = $('#found-label');
+  const txt = $('#found-text');
+  if (cb) cb.checked = checked;
+  if (txt && lbl && lbl.classList.contains('on') !== checked) {
+    const startW = txt.offsetWidth;
+    const nextSpan = txt.querySelector(checked ? '.ft-done' : '.ft-mark');
+    const endW = nextSpan ? nextSpan.offsetWidth : startW;
+    txt.style.width = `${startW}px`;
+    txt.offsetWidth;
+    txt.style.width = `${endW}px`;
+    clearTimeout(foundWidthTimer);
+    foundWidthTimer = setTimeout(() => { txt.style.width = ''; }, 300);
+  }
+  if (lbl) {
+    const wasOn = lbl.classList.contains('on');
+    lbl.classList.remove('unchecking');
+    if (wasOn && !checked) {
+      lbl.offsetWidth;
+      lbl.classList.add('unchecking');
+    }
+    lbl.classList.toggle('on', checked);
+  }
+}
+
+function syncThreadFoundUI(id) {
+  if (!id || activeThreadId !== id) return;
+  const thread = $('#ee-thread');
+  if (!thread || thread.hidden) return;
+  const i = getEEById(id);
+  if (!i) return;
+  const isFound = foundSet.has(id);
+  applyFoundToggleVisual(isFound);
+  const tBox = $('#thread-tags');
+  if (tBox) tBox.innerHTML = tags(i);
+  const pts = getPoints(i.pos);
+  if (pts.length > 1) {
+    const foundPts = getFoundPointCount(i);
+    const pct = Math.round((foundPts / pts.length) * 100);
+    const box = $('#sub-steps-box');
+    if (box) box.classList.toggle('is-done', foundPts >= pts.length);
+    const pill = $('#sub-prog-pill');
+    if (pill) {
+      pill.textContent = `${foundPts} / ${pts.length} Found`;
+      pill.className = 'sub-prog' + (foundPts >= pts.length ? ' done' : foundPts > 0 ? ' partial' : '');
+    }
+    const fill = $('#sub-prog-fill');
+    if (fill) fill.style.width = `${pct}%`;
+    document.querySelectorAll('#sub-steps-list .sub-step-item').forEach(row => {
+      const idx = Number(row.dataset.idx);
+      const ptFound = isPointFound(id, idx);
+      row.classList.toggle('is-found', ptFound);
+      const subCb = row.querySelector('input[data-sub-idx]');
+      if (subCb) subCb.checked = ptFound;
+    });
+  }
+}
+
+function formatStepLabel(pt, idx) {
+  const raw = (pt.label || '').trim();
+  if (!raw) return `Location #${idx + 1}`;
+  if (/^(?:#?\d+\b|Step\s+\d+\b|Substation\s+\d+\b|Finale\b)/i.test(raw)) return raw;
+  return `#${idx + 1} — ${raw}`;
+}
+
+function buildSubStepsChecklist(i, pts) {
+  if (pts.length <= 1) return '';
+  const foundPts = getFoundPointCount(i);
+  const pct = Math.round((foundPts / pts.length) * 100);
+  const isDone = foundPts >= pts.length;
+  const progCls = isDone ? ' done' : foundPts > 0 ? ' partial' : '';
+  const itemsHtml = pts.map((pt, idx) => {
+    const ptFound = isPointFound(i.id, idx);
+    const lblText = formatStepLabel(pt, idx);
+    const searchVal = `${idx + 1} ${lblText}`.toLowerCase().replace(/"/g, '&quot;');
+    return `<div class="sub-step-item${ptFound ? ' is-found' : ''}" data-idx="${idx}" data-search="${searchVal}">
+      <label class="sub-check">
+        <input type="checkbox" id="sub-cb-${idx}" data-sub-idx="${idx}"${ptFound ? ' checked' : ''}>
+        <span class="found-box"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></span>
+      </label>
+      <label class="sub-step-lbl" for="sub-cb-${idx}">${lblText}</label>
+      <a class="sub-pin-go" href="#/map/easter-eggs:${i.id}:${idx}">Map →</a>
+    </div>`;
+  }).join('');
+  const filterHtml = pts.length > 15
+    ? '<input class="sub-filter" id="sub-filter" type="search" placeholder="Filter locations (# or name)..." autocomplete="off">'
+    : '';
+  return `<details class="sub-steps-box${isDone ? ' is-done' : ''}" id="sub-steps-box"${pts.length <= 15 ? ' open' : ''}>
+    <summary class="sub-steps-head">
+      <span class="sub-steps-title">Locations</span>
+      <span class="sub-steps-meta">
+        <span class="sub-prog${progCls}" id="sub-prog-pill">${foundPts} / ${pts.length} Found</span>
+        <span class="sub-caret" aria-hidden="true"></span>
+      </span>
+    </summary>
+    <div class="sub-prog-bar"><div class="sub-prog-fill" id="sub-prog-fill" style="width:${pct}%"></div></div>
+    <div class="sub-steps-inner">
+      ${filterHtml}
+      <div class="sub-steps-list" id="sub-steps-list">${itemsHtml}</div>
+    </div>
+  </details>`;
+}
+
 function showThread(id) {
   const list = data['easter-eggs'];
   if (!list) return false;
@@ -741,9 +1058,11 @@ function showThread(id) {
   $('#ee-list').hidden = !!i;
   $('#ee-thread').hidden = !i;
   if (!i) {
+    activeThreadId = '';
     $('#ee-thread').innerHTML = '';
     return restoreEasterEggScroll();
   }
+  activeThreadId = i.id;
   state.returnId = i.id;
   const paras = renderBody(i.content, i.description);
   const pts = getPoints(i.pos);
@@ -753,6 +1072,7 @@ function showThread(id) {
     <h2>${i.title}</h2><div id="thread-tags">${tags(i)}</div>${meta(i)}
     ${i.image ? `<img class="hero-img" src="${i.image}" alt="${i.title}">` : ''}
     <div class="body">${paras}</div>
+    ${buildSubStepsChecklist(i, pts)}
     ${embed(i.embed)}
     <div class="acts-row">
       <label class="btn found-toggle ${isFound ? 'on' : ''}" id="found-label">
@@ -766,32 +1086,25 @@ function showThread(id) {
     </div>`;
   const cb = $('#found-cb');
   if (cb) {
-    let widthTimer = null;
     cb.onchange = () => {
-      const checked = cb.checked;
-      const lbl = $('#found-label');
-      const txt = $('#found-text');
-      if (txt) {
-        const startW = txt.offsetWidth;
-        const nextSpan = txt.querySelector(checked ? '.ft-done' : '.ft-mark');
-        const endW = nextSpan ? nextSpan.offsetWidth : startW;
-        txt.style.width = `${startW}px`;
-        txt.offsetWidth;
-        txt.style.width = `${endW}px`;
-        clearTimeout(widthTimer);
-        widthTimer = setTimeout(() => { txt.style.width = ''; }, 300);
-      }
-      if (lbl) {
-        lbl.classList.remove('unchecking');
-        if (!checked) {
-          lbl.offsetWidth;
-          lbl.classList.add('unchecking');
-        }
-        lbl.classList.toggle('on', checked);
-      }
-      toggleFound(i.id, checked);
-      const tBox = $('#thread-tags');
-      if (tBox) tBox.innerHTML = tags(i);
+      toggleFound(i.id, cb.checked);
+    };
+  }
+  const subListEl = $('#sub-steps-list');
+  if (subListEl) {
+    subListEl.onchange = e => {
+      const subCb = e.target.closest('input[data-sub-idx]');
+      if (!subCb) return;
+      toggleSubFound(i.id, Number(subCb.dataset.subIdx), subCb.checked);
+    };
+  }
+  const subFilterEl = $('#sub-filter');
+  if (subFilterEl) {
+    subFilterEl.oninput = e => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll('#sub-steps-list .sub-step-item').forEach(row => {
+        row.hidden = Boolean(q && !(row.dataset.search || '').includes(q));
+      });
     };
   }
   if (/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(i.embed || '')) loadTweets();
@@ -858,7 +1171,10 @@ function route() {
   document.title = PAGE_TITLES[page] ? `${PAGE_TITLES[page]} | Vice Companion` : 'Vice Companion';
   updateSubmitLink(page);
   let handledScroll = false;
-  if (page !== 'easter-eggs') state.returnId = '';
+  if (page !== 'easter-eggs') {
+    state.returnId = '';
+    activeThreadId = '';
+  }
   if (page === 'home') initScrollAnimations();
   if (page === 'easter-eggs') handledScroll = showThread(arg);
   if (page === 'profile') {
@@ -875,10 +1191,13 @@ function setDefaultMapView() {
   map.setView([-500, -2500], 1, { animate: false });
 }
 
-function buildPinIcon(k, id, stepNum = 0) {
-  const isFound = k === 'easter-eggs' && foundSet.has(id);
-  const color = isFound ? FOUND_COLOR : CATS[k].color;
-  const cls = isFound ? 'pin pin-found' : 'pin';
+function buildPinIcon(k, id, stepNum = 0, idx = -1, totalPts = 1) {
+  const isEE = k === 'easter-eggs';
+  const fullFound = isEE && foundSet.has(id);
+  const ptFound = isEE && (idx >= 0 ? isPointFound(id, idx) : fullFound);
+  const isPartial = isEE && idx < 0 && !fullFound && totalPts > 1 && getSubFoundCount(id) > 0;
+  const color = ptFound ? FOUND_COLOR : CATS[k].color;
+  const cls = ptFound ? 'pin pin-found' : isPartial ? 'pin pin-partial' : 'pin';
   const numBadge = stepNum > 0 ? `<b class="pin-num" style="--c:${color}">${stepNum}</b>` : '';
   return L.divIcon({
     className: cls,
@@ -892,21 +1211,51 @@ function buildPinIcon(k, id, stepNum = 0) {
 function buildPinPopup(k, i, pt, idx, totalPts, isOverview = false) {
   const c = CATS[k];
   const link = k === 'easter-eggs' ? `#/${k}/${i.id}` : `#/${k}`;
-  const isFound = k === 'easter-eggs' && foundSet.has(i.id);
-  const accent = isFound ? FOUND_COLOR : c.color;
-  const foundTag = isFound ? '<span class="pop-tag pop-tag-found"><i>Found</i></span>' : '';
+  const isEE = k === 'easter-eggs';
+  const fullFound = isEE && foundSet.has(i.id);
+  const ptFound = isEE && isPointFound(i.id, idx);
+  const partialCount = isEE && !fullFound && totalPts > 1 ? getFoundPointCount(i) : 0;
+  const isOvMulti = isOverview && totalPts > 1;
+  const activeFound = isOvMulti ? fullFound : ptFound;
+  const accent = activeFound ? FOUND_COLOR : c.color;
+  let statusTag = '';
+  if (isOvMulti) {
+    if (fullFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
+    else if (partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${partialCount} / ${totalPts} Found</i></span>`;
+  } else {
+    if (ptFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
+    else if (partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${partialCount} / ${totalPts} Found</i></span>`;
+  }
   const locLabel = totalPts > 1
     ? (isOverview ? `${totalPts} Locations · Start (#1)` : `Location ${idx + 1} / ${totalPts}`)
     : c.label;
   const catTag = `<span class="pop-tag"><i>${locLabel}</i></span>`;
   const stepNote = pt.label ? `<div class="pop-step">${pt.label}</div>` : '';
+  let foundBtnHtml = '';
+  if (isEE) {
+    const btnLabel = isOvMulti
+      ? (fullFound ? '✓ Found All' : 'Mark All Found')
+      : (ptFound ? '✓ Found' : 'Mark Found');
+    const subAttr = !isOvMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
+    foundBtnHtml = `<button class="pop-found-btn${activeFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}>${btnLabel}</button>`;
+  }
   return `<div class="pop-card" style="--c:${accent}">
-    <div class="pop-tags">${foundTag}${catTag}</div>
+    <div class="pop-tags">${statusTag}${catTag}</div>
     <h4 class="pop-title">${i.title}</h4>
     ${stepNote}
     ${i.description ? `<p class="pop-desc">${i.description}</p>` : ''}
-    <a class="pop-btn" href="${link}">Open ${c.label} →</a>
+    <div class="pop-acts">
+      <a class="pop-btn" href="${link}">Open ${c.label} →</a>
+      ${foundBtnHtml}
+    </div>
   </div>`;
+}
+
+function updateMarkerVisual(m, icon, popupHtml) {
+  const wasOpen = m.isPopupOpen();
+  m.setIcon(icon);
+  m.setPopupContent(popupHtml);
+  if (wasOpen && !m.isPopupOpen()) m.openPopup();
 }
 
 function updateMapPins() {
@@ -916,14 +1265,21 @@ function updateMapPins() {
     const pts = getPoints(i.pos);
     const ov = overviewMarkers[key];
     if (ov && pts[0]) {
-      ov.setIcon(buildPinIcon('easter-eggs', i.id, 0));
-      ov.setPopupContent(buildPinPopup('easter-eggs', i, pts[0], 0, pts.length, true));
+      updateMarkerVisual(
+        ov,
+        buildPinIcon('easter-eggs', i.id, 0, -1, pts.length),
+        buildPinPopup('easter-eggs', i, pts[0], 0, pts.length, true)
+      );
     }
     const itemMarkers = markers[key];
     if (!itemMarkers) return;
     itemMarkers.forEach((m, idx) => {
-      m.setIcon(buildPinIcon('easter-eggs', i.id, pts.length > 1 ? idx + 1 : 0));
-      if (pts[idx]) m.setPopupContent(buildPinPopup('easter-eggs', i, pts[idx], idx, pts.length, false));
+      if (!pts[idx]) return;
+      updateMarkerVisual(
+        m,
+        buildPinIcon('easter-eggs', i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
+        buildPinPopup('easter-eggs', i, pts[idx], idx, pts.length, false)
+      );
     });
   });
 }
@@ -1075,6 +1431,20 @@ function initMap(focus) {
     createLeonidaTileLayer().addTo(map);
     map.setMaxBounds([[-22000, -22000], [24000, 18000]]);
     focusLayer = L.layerGroup().addTo(map);
+    $('#map').addEventListener('click', e => {
+      const btn = e.target.closest('.pop-found-btn');
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const id = btn.dataset.foundId;
+      if (!id) return;
+      const nextChecked = !btn.classList.contains('on');
+      if (btn.dataset.foundIdx !== undefined) {
+        toggleSubFound(id, Number(btn.dataset.foundIdx), nextChecked);
+      } else {
+        toggleFound(id, nextChecked);
+      }
+    }, true);
     map.on('click', e => {
       if (!e.originalEvent || !e.originalEvent.shiftKey) return;
       const x = Math.round(e.latlng.lng);
@@ -1095,14 +1465,14 @@ function initMap(focus) {
         const pts = getPoints(i.pos);
         const startPt = pts[0];
         const ovMarker = L.marker([startPt.coord[1], startPt.coord[0]], {
-          icon: buildPinIcon(k, i.id, 0)
+          icon: buildPinIcon(k, i.id, 0, -1, pts.length)
         }).bindPopup(buildPinPopup(k, i, startPt, 0, pts.length, true), popupOpts);
         overviewMarkers[key] = ovMarker;
         catMarkers.push(ovMarker);
 
         const itemMarkers = pts.map((pt, idx) =>
           L.marker([pt.coord[1], pt.coord[0]], {
-            icon: buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0)
+            icon: buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length)
           }).bindPopup(buildPinPopup(k, i, pt, idx, pts.length, false), popupOpts)
         );
         markers[key] = itemMarkers;
@@ -1150,7 +1520,17 @@ function initMap(focus) {
   const showAllBtn = $('#show-all-pins');
   focusLayer.clearLayers();
 
-  if (focus && markers[focus] && markers[focus].length) {
+  let markerKey = focus || '';
+  let focusIdx = -1;
+  if (markerKey && !markers[markerKey]) {
+    const m = markerKey.match(/^(.+):(\d+)$/);
+    if (m && markers[m[1]]) {
+      markerKey = m[1];
+      focusIdx = Number(m[2]);
+    }
+  }
+
+  if (markerKey && markers[markerKey] && markers[markerKey].length) {
     Object.keys(CATS).forEach(k => {
       if (map.hasLayer(layers[k])) map.removeLayer(layers[k]);
       const btn = $(`#filters button[data-k="${k}"]`);
@@ -1158,12 +1538,14 @@ function initMap(focus) {
     });
     if (showAllBtn) showAllBtn.hidden = false;
 
-    const ms = markers[focus];
+    const ms = markers[markerKey];
     ms.forEach(m => focusLayer.addLayer(m));
+    const hasValidIdx = focusIdx >= 0 && focusIdx < ms.length;
+    const openTarget = hasValidIdx ? ms[focusIdx] : ms[0];
 
-    if (ms.length === 1) {
-      const targetZoom = 3;
-      const ptPx = map.project(ms[0].getLatLng(), targetZoom);
+    if (hasValidIdx || ms.length === 1) {
+      const targetZoom = hasValidIdx && ms.length > 1 ? 4 : 3;
+      const ptPx = map.project(openTarget.getLatLng(), targetZoom);
       const centerLatLng = map.unproject([ptPx.x, ptPx.y - 110], targetZoom);
       map.setView(centerLatLng, targetZoom, { animate: false });
     } else {
@@ -1177,7 +1559,7 @@ function initMap(focus) {
     }
     requestAnimationFrame(() => {
       map.invalidateSize({ animate: false });
-      ms[0].openPopup();
+      openTarget.openPopup();
     });
   } else {
     if (showAllBtn) showAllBtn.hidden = true;
