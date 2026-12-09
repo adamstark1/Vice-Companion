@@ -33,6 +33,14 @@ const SUBMIT_TYPES = {
   profile: 'unspecified'
 };
 const PAGES = ['home', 'easter-eggs', 'outfits', 'vehicles', 'map', 'profile'];
+const CDN_IMG_BASE = 'https://cdn.jsdelivr.net/gh/adamstark1/Vice-Companion@main/';
+const USE_LOCAL_ASSETS = location.protocol === 'file:' || ['localhost', '127.0.0.1', ''].includes(location.hostname);
+function resolveAssetUrl(path) {
+  if (!path) return '';
+  if (/^(?:https?:|data:|blob:)/i.test(path)) return path;
+  const clean = String(path).replace(/^\/+/, '');
+  return USE_LOCAL_ASSETS ? clean : CDN_IMG_BASE + clean;
+}
 const MAP_TILE_URL = 'https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/maps/tiles/6/day/{z}/{z},{y},{x}.jpg';
 const MAP_RANGES = {
   0: [[0, 0], [2, 3]],
@@ -44,12 +52,15 @@ const MAP_RANGES = {
   6: [[34, 34], [167, 206]]
 };
 const PAGE_SIZE = 10;
+const VEH_PAGE_SIZE = 6;
 const PROF_INIT_SIZE = 3;
-const data = {}, layers = {}, markers = {}, overviewMarkers = {};
-const state = { letter: '', q: '', limit: PAGE_SIZE, profLimit: PROF_INIT_SIZE, subSteps: false, showFound: loadShowFound(), returnId: '' };
-let map, focusLayer, revealObserver;
+const data = {}, markers = {}, overviewMarkers = {};
+const state = { letter: '', q: '', limit: PAGE_SIZE, vehLimit: VEH_PAGE_SIZE, profLimit: PROF_INIT_SIZE, vehProfLimit: VEH_PAGE_SIZE, subSteps: false, mapCats: new Set(Object.keys(CATS)), showFound: loadShowFound(), returnId: '', vehQ: '', vehClass: '', vehSort: 'date', vehReturnId: '' };
+const vehTileCache = new Map();
+let map, pinsLayer, focusLayer, activeClusters = [], revealObserver;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
 let activeThreadId = '';
+let activeThreadCat = '';
 const foundSet = loadFoundSet();
 const subFoundMap = loadSubFoundMap();
 
@@ -132,7 +143,9 @@ const AVATARS = {
   afroteka: 'https://yt3.googleusercontent.com/M3LvUo164Myn5NtZwu2u3G9XvXyivOmPvauzbBziwp8zmvhRRXKu_oww6xEs9SWSKkZhmYIaY5c=s900-c-k-c0x00ffffff-no-rj',
   watchgtaclips: 'https://pbs.twimg.com/profile_images/2127160497963155456/b24MWCpa_normal.jpg',
   'vice rewind': 'https://yt3.googleusercontent.com/ie7Qp60AmvxNoioRlmxv64bmY49u-vESX1Hu5BaRMCmh1V3L24OXHt7DVioCh0VU3MniLXoZbw=s900-c-k-c0x00ffffff-no-rj',
-  bradthestone: 'https://pbs.twimg.com/profile_images/1793891679763562496/n4yvA0oK_200x200.jpg'
+  bradthestone: 'https://pbs.twimg.com/profile_images/1793891679763562496/n4yvA0oK_200x200.jpg',
+  adamstark: 'https://github.com/adamstark1.png?size=96',
+  adamstark1: 'https://github.com/adamstark1.png?size=96'
 };
 const pendingAvatars = {};
 
@@ -173,9 +186,20 @@ function saveCachedUser(user) {
   } catch {}
 }
 
+const TRACKABLE_CATS = ['easter-eggs', 'vehicles'];
+const isTrackableCat = k => TRACKABLE_CATS.includes(k);
+
+function hasTrackableData() {
+  return Boolean(data['easter-eggs'] && data.vehicles);
+}
+
+function getKnownTrackableItems() {
+  return [...(data['easter-eggs'] || []), ...(data.vehicles || [])];
+}
+
 function sanitizeIds(arr) {
   if (!Array.isArray(arr)) return [];
-  const validKnown = data['easter-eggs'] ? new Set(data['easter-eggs'].map(i => i.id)) : null;
+  const validKnown = hasTrackableData() ? new Set(getKnownTrackableItems().map(i => i.id)) : null;
   const seen = new Set();
   const out = [];
   for (const x of arr) {
@@ -188,9 +212,32 @@ function sanitizeIds(arr) {
   return out;
 }
 
-function getEEById(id) {
-  const list = data['easter-eggs'];
-  return list ? list.find(x => x.id === id) || null : null;
+function getItemById(id, cat = '') {
+  if (cat) {
+    const list = data[cat];
+    return list ? list.find(x => x.id === id) || null : null;
+  }
+  return getKnownTrackableItems().find(x => x.id === id) || null;
+}
+
+function getLinkedIds(id) {
+  const seen = new Set();
+  const queue = [id];
+  const all = getKnownTrackableItems();
+  while (queue.length) {
+    const cur = queue.shift();
+    if (!cur || seen.has(cur)) continue;
+    seen.add(cur);
+    for (const item of all) {
+      if (item.id === cur) {
+        if (typeof item.linkedId === 'string') queue.push(item.linkedId);
+        if (Array.isArray(item.linkedIds)) item.linkedIds.forEach(x => queue.push(x));
+      } else if (item.linkedId === cur || (Array.isArray(item.linkedIds) && item.linkedIds.includes(cur))) {
+        queue.push(item.id);
+      }
+    }
+  }
+  return [...seen];
 }
 
 function getPointCount(item) {
@@ -200,14 +247,14 @@ function getPointCount(item) {
 function sanitizeSubFoundRaw(raw) {
   const out = Object.create(null);
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
-  const hasData = Boolean(data['easter-eggs']);
+  const hasData = hasTrackableData();
   let count = 0;
   for (const [id, arr] of Object.entries(raw)) {
     if (count >= 2000) break;
     if (!VALID_ID_RE.test(id) || !Array.isArray(arr)) continue;
     let maxN = 2000;
     if (hasData) {
-      const item = getEEById(id);
+      const item = getItemById(id);
       const n = getPointCount(item);
       if (!item || n <= 1) continue;
       maxN = n;
@@ -223,7 +270,7 @@ function sanitizeSubFoundRaw(raw) {
 
 function normalizeAllFound() {
   let changed = false;
-  const hasData = Boolean(data['easter-eggs']);
+  const hasData = hasTrackableData();
   if (hasData) {
     const validIds = sanitizeIds([...foundSet]);
     if (validIds.length !== foundSet.size) changed = true;
@@ -253,7 +300,7 @@ function normalizeAllFound() {
       }
       continue;
     }
-    const item = getEEById(id);
+    const item = getItemById(id);
     const n = getPointCount(item);
     if (!item || n <= 1) {
       delete subFoundMap[id];
@@ -271,6 +318,18 @@ function normalizeAllFound() {
     } else if (clean.length !== set.size) {
       subFoundMap[id] = new Set(clean);
       changed = true;
+    }
+  }
+  if (hasData) {
+    const seed = [...foundSet];
+    for (const id of seed) {
+      for (const targetId of getLinkedIds(id)) {
+        if (!foundSet.has(targetId)) {
+          foundSet.add(targetId);
+          delete subFoundMap[targetId];
+          changed = true;
+        }
+      }
     }
   }
   return changed;
@@ -381,21 +440,25 @@ function refreshFoundUI() {
   saveLocalFound();
   if (data['easter-eggs']) {
     renderPosts();
+    renderVehicles();
     renderHome();
     updateMapPins();
     renderProfile();
-    if (activeThreadId) syncThreadFoundUI(activeThreadId);
+    if (activeThreadId) syncThreadFoundUI(activeThreadId, activeThreadCat);
   }
 }
 
 function toggleFound(id, isChecked) {
   if (!VALID_ID_RE.test(id)) return;
-  if (isChecked) {
-    foundSet.add(id);
-    delete subFoundMap[id];
-  } else {
-    foundSet.delete(id);
-    delete subFoundMap[id];
+  for (const targetId of getLinkedIds(id)) {
+    if (!VALID_ID_RE.test(targetId)) continue;
+    if (isChecked) {
+      foundSet.add(targetId);
+      delete subFoundMap[targetId];
+    } else {
+      foundSet.delete(targetId);
+      delete subFoundMap[targetId];
+    }
   }
   refreshFoundUI();
   syncCloudFound();
@@ -403,7 +466,7 @@ function toggleFound(id, isChecked) {
 
 function toggleSubFound(id, idx, isChecked) {
   if (!VALID_ID_RE.test(id) || !Number.isInteger(idx) || idx < 0) return;
-  const item = getEEById(id);
+  const item = getItemById(id);
   const n = getPointCount(item);
   if (n <= 1) {
     toggleFound(id, isChecked);
@@ -417,11 +480,23 @@ function toggleSubFound(id, idx, isChecked) {
       if (subFoundMap[id].size >= n) {
         foundSet.add(id);
         delete subFoundMap[id];
+        for (const targetId of getLinkedIds(id)) {
+          if (targetId !== id && getPointCount(getItemById(targetId)) <= 1) {
+            foundSet.add(targetId);
+            delete subFoundMap[targetId];
+          }
+        }
       }
     }
   } else {
     if (foundSet.has(id)) {
       foundSet.delete(id);
+      for (const targetId of getLinkedIds(id)) {
+        if (targetId !== id && getPointCount(getItemById(targetId)) <= 1) {
+          foundSet.delete(targetId);
+          delete subFoundMap[targetId];
+        }
+      }
       const next = new Set();
       for (let k = 0; k < n; k++) {
         if (k !== idx) next.add(k);
@@ -574,16 +649,17 @@ Promise.all(Object.keys(CATS).map(k =>
   fetch(`data/${k}.json?v=${Date.now()}`)
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .catch(() => { failed.push(k); return []; })
-    .then(j => data[k] = k === 'vehicles' ? [] : j)
+    .then(j => data[k] = j)
 )).then(() => {
   const normalizedChanged = normalizeAllFound();
   saveLocalFound();
   if (normalizedChanged && currentUser && fbDb) syncCloudFound();
-  ['outfits', 'vehicles'].forEach(k => {
-    $('#l-' + k).innerHTML = '';
-  });
+  const outfitsEl = $('#l-outfits');
+  if (outfitsEl) outfitsEl.innerHTML = '';
   buildAZ();
+  buildVehControls();
   renderPosts();
+  renderVehicles();
   renderHome();
   renderProfile();
   if (failed.length) {
@@ -594,6 +670,7 @@ Promise.all(Object.keys(CATS).map(k =>
 addEventListener('hashchange', route);
 document.addEventListener('click', e => {
   if (e.target.closest('a[href="#/easter-eggs"]:not(.back)')) state.returnId = '';
+  if (e.target.closest('a[href="#/vehicles"]:not(.back)')) state.vehReturnId = '';
 });
 
 const first = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '')[0].toUpperCase();
@@ -630,13 +707,20 @@ const avatar = (src, fallback, name, key) => {
 };
 
 const meta = i => {
+  if (!i.author) {
+    const uploader = (i.addedBy || 'AdamStark').trim();
+    const key = (i.avatarHandle || uploader).toLowerCase();
+    const primary = i.avatar || AVATARS[key] || `https://github.com/${uploader}.png?size=96`;
+    const fallback = `https://unavatar.io/github/${uploader}`;
+    return `<div class="meta">${avatar(primary, fallback, uploader, key)}<b>${uploader}</b>${i.date ? `<span>· ${ago(i.date)}</span>` : ''}</div>`;
+  }
   const { handle: h, tweetId } = sourceInfo(i);
   const key = h.toLowerCase();
   if (h && !i.avatar && !AVATARS[key]) resolveAvatar(h, tweetId);
   const primary = i.avatar || AVATARS[key] || (h ? `https://unavatar.io/x/${h}` : '');
   const fallback = h ? `https://unavatar.io/twitter/${h}` : '';
   const by = i.addedBy ? `<span class="added-by">· added by <b class="by">${i.addedBy}</b></span>` : '';
-  return `<div class="meta">${avatar(primary, fallback, i.author, key)}<b>${i.author || 'Unknown'}</b>${i.date ? `<span>· ${ago(i.date)}</span>` : ''}${by}</div>`;
+  return `<div class="meta">${avatar(primary, fallback, i.author, key)}<b>${i.author}</b>${i.date ? `<span>· ${ago(i.date)}</span>` : ''}${by}</div>`;
 };
 
 function post(i, extraClass = '', delay = 0) {
@@ -645,7 +729,7 @@ function post(i, extraClass = '', delay = 0) {
   const style = delay ? ` style="--d:${delay}s"` : '';
   return `<a class="${cls}" href="#/easter-eggs/${i.id}" data-id="${i.id}"${style}>
     <div class="post-main"><h3>${i.title}</h3><p>${i.description || ''}</p>${tags(i)}${meta(i)}</div>
-    ${i.image ? `<img src="${i.image}" alt="" loading="lazy">` : ''}
+    ${i.image ? `<img src="${resolveAssetUrl(i.image)}" alt="" loading="lazy">` : ''}
     <span class="go">→</span></a>`;
 }
 
@@ -681,6 +765,314 @@ function initScrollAnimations() {
   document.querySelectorAll('#p-home .reveal:not(.in)').forEach(el => revealObserver.observe(el));
 }
 
+const VEH_PH_SVG = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M6.4 5.2C6.8 4.4 7.6 4 8.5 4h7c.9 0 1.7.4 2.1 1.2L19 8.2h1.2c.6 0 1 .4 1 1v.8c0 .5-.4.9-.9.9h-.8l.5 1.1v5.6c0 .8-.6 1.4-1.4 1.4h-1.2c-.8 0-1.4-.6-1.4-1.4V16H8v1.6c0 .8-.6 1.4-1.4 1.4H5.4C4.6 19 4 18.4 4 17.6V12l.5-1.1h-.8c-.5 0-.9-.4-.9-.9v-.8c0-.6.4-1 1-1H5l1.4-3ZM8.4 6 7 9.4h10L15.6 6H8.4ZM6 12.6a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 0 0-2.2 0Zm9.8 0a1.1 1.1 0 1 0 2.2 0 1.1 1.1 0 0 0-2.2 0Z"/></svg>';
+
+function formatMoney(n) {
+  return Number.isFinite(Number(n)) ? '$' + Number(n).toLocaleString('en-US') : '';
+}
+
+function buildVehTopBadges(v) {
+  const isFound = v.id && foundSet.has(v.id);
+  const n = getPointCount(v);
+  const subCount = !isFound && v.id && n > 1 ? getFoundPointCount(v) : 0;
+  const priceText = v.sellPrice ? formatMoney(v.sellPrice) : (v.sellNote || '');
+  const statusBadge = isFound
+    ? '<span class="veh-badge found"><i>Found</i></span>'
+    : subCount > 0
+      ? `<span class="veh-badge partial"><i>${subCount} / ${n} Found</i></span>`
+      : '';
+  const priceBadge = priceText ? `<span class="veh-badge price"><i>${priceText}</i></span>` : '';
+  return `${statusBadge}${priceBadge}`;
+}
+
+function vehicleCard(v, extraClass = '', delay = 0) {
+  const isFound = v.id && foundSet.has(v.id);
+  const cls = ['veh-tile', isFound ? 'is-found' : '', extraClass].filter(Boolean).join(' ');
+  const style = delay ? ` style="--d:${delay}s"` : '';
+  const imgSrc = resolveAssetUrl(v.image);
+  const imgFb = v.image ? String(v.image).replace(/^\/+/, '') : '';
+  const fbAttr = imgFb && imgSrc !== imgFb ? ` data-fb="${imgFb}"` : '';
+  const onErr = fbAttr
+    ? 'onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.remove()}"'
+    : 'onerror="this.remove()"';
+  const subParts = [
+    v.class || '',
+    v.tracker ? `${v.tracker} Tracker` : '',
+    (v.tags || []).find(t => t !== v.class && t !== 'Vehicle') || ''
+  ].filter(Boolean);
+  return `<a class="${cls}" href="#/vehicles/${v.id}" data-id="${v.id}"${style}>
+    <div class="veh-media">
+      <div class="veh-ph">${VEH_PH_SVG}<span class="veh-ph-cls">${v.class || 'Vehicle'}</span></div>
+      ${imgSrc ? `<img src="${imgSrc}"${fbAttr} alt="${v.title}" referrerpolicy="no-referrer" ${onErr}>` : ''}
+    </div>
+    <div class="veh-top">${buildVehTopBadges(v)}</div>
+    <div class="veh-overlay">
+      <h3 class="veh-title">${v.title}</h3>
+      ${subParts.length ? `<span class="veh-sub">${subParts.join(' · ')}</span>` : ''}
+    </div>
+  </a>`;
+}
+
+function syncShowFoundButtons() {
+  ['#show-found', '#show-found-veh'].forEach(sel => {
+    const b = $(sel);
+    if (!b) return;
+    b.classList.toggle('on', state.showFound);
+    b.setAttribute('aria-checked', state.showFound ? 'true' : 'false');
+  });
+}
+
+function toggleShowFoundState() {
+  state.showFound = !state.showFound;
+  try { localStorage.setItem(SHOW_FOUND_KEY, state.showFound ? '1' : '0'); } catch {}
+  syncShowFoundButtons();
+  state.limit = PAGE_SIZE;
+  state.vehLimit = VEH_PAGE_SIZE;
+  renderPosts();
+  renderVehicles();
+}
+
+function buildVehControls() {
+  const allVeh = data.vehicles || [];
+  const bar = $('#veh-bar');
+  const qEl = $('#q-veh');
+  if (qEl) {
+    qEl.oninput = e => {
+      state.vehQ = e.target.value.trim().toLowerCase().replace(/^#/, '');
+      state.vehLimit = VEH_PAGE_SIZE;
+      renderVehicles();
+    };
+  }
+  const showBtn = $('#show-found-veh');
+  if (showBtn) {
+    syncShowFoundButtons();
+    showBtn.onclick = toggleShowFoundState;
+  }
+  if (!bar) return;
+  const classes = [...new Set(allVeh.map(v => v.class).filter(Boolean))].sort();
+  const sortOpts = [
+    ['date', 'Newest'],
+    ['price-desc', 'Highest Price'],
+    ['price-asc', 'Lowest Price'],
+    ['name', 'Name (A–Z)']
+  ];
+  const curSortLbl = (sortOpts.find(o => o[0] === state.vehSort) || sortOpts[0])[1];
+  bar.innerHTML = `<div class="veh-classes">
+      <button class="veh-chip${!state.vehClass ? ' on' : ''}" type="button" data-veh-cls="">All</button>
+      ${classes.map(c => `<button class="veh-chip${state.vehClass === c ? ' on' : ''}" type="button" data-veh-cls="${c}">${c}</button>`).join('')}
+    </div>
+    <div class="veh-sort" id="veh-sort">
+      <button class="veh-sort-btn" id="veh-sort-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Sort vehicles">
+        <span class="veh-sort-lbl">Sort</span>
+        <span class="veh-sort-val" id="veh-sort-val">${curSortLbl}</span>
+        <svg class="veh-sort-chev" viewBox="0 0 12 8" width="11" height="7" aria-hidden="true"><path d="M1.5 1.5L6 6l4.5-4.5"/></svg>
+      </button>
+      <div class="veh-sort-menu" id="veh-sort-menu" role="listbox" hidden>
+        ${sortOpts.map(([val, lbl]) => `<button class="veh-sort-opt${state.vehSort === val ? ' on' : ''}" type="button" role="option" aria-selected="${state.vehSort === val ? 'true' : 'false'}" data-sort="${val}"><span>${lbl}</span><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></button>`).join('')}
+      </div>
+    </div>`;
+  const setSortMenuOpen = open => {
+    const wrap = $('#veh-sort');
+    const btn = $('#veh-sort-btn');
+    const menu = $('#veh-sort-menu');
+    if (!wrap || !btn || !menu) return;
+    wrap.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menu.hidden = !open;
+  };
+  bar.onclick = e => {
+    const sortBtn = e.target.closest('#veh-sort-btn');
+    if (sortBtn) {
+      const wrap = $('#veh-sort');
+      setSortMenuOpen(!(wrap && wrap.classList.contains('open')));
+      return;
+    }
+    const sortOpt = e.target.closest('button[data-sort]');
+    if (sortOpt) {
+      const val = sortOpt.dataset.sort;
+      const opt = sortOpts.find(o => o[0] === val);
+      if (opt) {
+        state.vehSort = val;
+        state.vehLimit = VEH_PAGE_SIZE;
+        const valEl = $('#veh-sort-val');
+        if (valEl) valEl.textContent = opt[1];
+        bar.querySelectorAll('button[data-sort]').forEach(o => {
+          const on = o.dataset.sort === val;
+          o.classList.toggle('on', on);
+          o.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        renderVehicles();
+      }
+      setSortMenuOpen(false);
+      return;
+    }
+    const clsBtn = e.target.closest('button[data-veh-cls]');
+    if (!clsBtn) return;
+    const next = clsBtn.dataset.vehCls;
+    state.vehClass = state.vehClass === next ? '' : next;
+    state.vehLimit = VEH_PAGE_SIZE;
+    bar.querySelectorAll('button[data-veh-cls]').forEach(b => b.classList.toggle('on', b.dataset.vehCls === state.vehClass));
+    renderVehicles();
+  };
+  if (!document._vcSortDismissBound) {
+    document._vcSortDismissBound = true;
+    document.addEventListener('click', e => {
+      const wrap = $('#veh-sort');
+      if (wrap && wrap.classList.contains('open') && (!e.target || !e.target.closest || !e.target.closest('#veh-sort'))) {
+        wrap.classList.remove('open');
+        const btn = $('#veh-sort-btn'), menu = $('#veh-sort-menu');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+        if (menu) menu.hidden = true;
+      }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        const wrap = $('#veh-sort');
+        if (wrap && wrap.classList.contains('open')) {
+          wrap.classList.remove('open');
+          const btn = $('#veh-sort-btn'), menu = $('#veh-sort-menu');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+          if (menu) menu.hidden = true;
+        }
+      }
+    });
+  }
+  const moreVehBtn = $('#more-veh');
+  if (moreVehBtn) {
+    moreVehBtn.onclick = () => {
+      state.vehLimit += VEH_PAGE_SIZE;
+      renderVehicles();
+    };
+  }
+}
+
+function getFilteredVehicles() {
+  const allVeh = data.vehicles || [];
+  return allVeh
+    .filter(v => {
+      const isFound = foundSet.has(v.id);
+      if (!state.showFound && isFound && state.vehQ !== 'found') return false;
+      const matchClass = !state.vehClass || v.class === state.vehClass;
+      const matchQ = !state.vehQ || (state.vehQ === 'found'
+        ? isFound
+        : [v.title, v.description, v.class, v.standoutSet, v.tracker, v.author, ...(v.tags || []), ...(isFound ? ['found'] : [])].filter(Boolean).join(' ').toLowerCase().includes(state.vehQ));
+      return matchClass && matchQ;
+    })
+    .sort((a, b) => {
+      if (state.vehSort === 'price-desc') {
+        const diff = (Number(b.sellPrice) || 0) - (Number(a.sellPrice) || 0);
+        if (diff !== 0) return diff;
+      } else if (state.vehSort === 'price-asc') {
+        const diff = (Number(a.sellPrice) || Infinity) - (Number(b.sellPrice) || Infinity);
+        if (diff !== 0) return diff;
+      } else if (state.vehSort === 'name') {
+        return (a.title || '').localeCompare(b.title || '');
+      }
+      return (b.date || '').localeCompare(a.date || '');
+    });
+}
+
+function syncVehTileNode(el, v) {
+  el.classList.toggle('is-found', Boolean(v.id && foundSet.has(v.id)));
+  const top = el.querySelector('.veh-top');
+  if (top) top.innerHTML = buildVehTopBadges(v);
+}
+
+function getOrCreateVehTile(gridId, v) {
+  const cacheKey = `${gridId}:${v.id}`;
+  let el = v.id ? vehTileCache.get(cacheKey) : null;
+  if (el) {
+    syncVehTileNode(el, v);
+    return el;
+  }
+  const tpl = document.createElement('template');
+  tpl.innerHTML = vehicleCard(v);
+  el = tpl.content ? tpl.content.firstElementChild : tpl.firstElementChild;
+  if (el && v.id) vehTileCache.set(cacheKey, el);
+  return el;
+}
+
+function renderVehicleGridNodes(grid, visible) {
+  if (!grid) return;
+  if (typeof grid.appendChild === 'function' && typeof grid.insertBefore === 'function' && typeof document.createElement === 'function') {
+    const emptyEl = grid.querySelector('.empty');
+    if (emptyEl && typeof emptyEl.remove === 'function') emptyEl.remove();
+    const gridId = grid.id || 'veh';
+    const targetIds = new Set(visible.map(v => v.id));
+    [...grid.children].forEach(ch => {
+      if (!ch.classList || !ch.classList.contains('veh-tile') || !targetIds.has(ch.dataset.id)) {
+        if (typeof ch.remove === 'function') ch.remove();
+      }
+    });
+    visible.forEach((v, idx) => {
+      const node = getOrCreateVehTile(gridId, v);
+      if (!node) return;
+      const curAtIdx = grid.children[idx] || null;
+      if (curAtIdx !== node) grid.insertBefore(node, curAtIdx);
+    });
+    return;
+  }
+  const existing = [...grid.children].filter(el => el.classList && el.classList.contains('veh-tile'));
+  const prefixMatches = existing.length > 0 && existing.length <= visible.length && existing.every((el, idx) => el.dataset.id === visible[idx].id);
+  if (prefixMatches) {
+    for (let idx = 0; idx < existing.length; idx++) syncVehTileNode(existing[idx], visible[idx]);
+    if (visible.length > existing.length) {
+      grid.insertAdjacentHTML('beforeend', visible.slice(existing.length).map(v => vehicleCard(v)).join(''));
+    }
+  } else {
+    grid.innerHTML = visible.map(v => vehicleCard(v)).join('');
+  }
+}
+
+function renderVehicles() {
+  const grid = $('#l-vehicles');
+  const countEl = $('#veh-count');
+  if (!grid || !countEl) return;
+  const allVeh = data.vehicles || [];
+  const list = getFilteredVehicles();
+  const visible = list.slice(0, state.vehLimit);
+  const foundTotal = allVeh.filter(v => foundSet.has(v.id)).length;
+  countEl.textContent = `Showing ${visible.length} of ${list.length} ${list.length === 1 ? 'vehicle' : 'vehicles'} · ${foundTotal} / ${allVeh.length} found`;
+  const emptyText = !state.showFound && allVeh.length && foundTotal === allVeh.length && !state.vehClass && !state.vehQ
+    ? 'All vehicles are marked as found!'
+    : 'No vehicle matches your search.';
+  if (!visible.length) {
+    grid.innerHTML = `<p class="empty">${emptyText}</p>`;
+  } else {
+    renderVehicleGridNodes(grid, visible);
+  }
+  const moreBtn = $('#more-veh');
+  if (moreBtn) {
+    moreBtn.hidden = list.length <= visible.length;
+    moreBtn.textContent = 'Show more';
+  }
+}
+
+function restoreVehicleScroll() {
+  const targetId = state.vehReturnId;
+  if (!targetId) return false;
+  state.vehReturnId = '';
+  let list = getFilteredVehicles();
+  let idx = list.findIndex(x => x.id === targetId);
+  if (idx === -1 && (state.vehClass || state.vehQ)) {
+    state.vehClass = '';
+    state.vehQ = '';
+    const qEl = $('#q-veh');
+    if (qEl) qEl.value = '';
+    document.querySelectorAll('#veh-bar button[data-veh-cls]').forEach(b => b.classList.toggle('on', b.dataset.vehCls === ''));
+    list = getFilteredVehicles();
+    idx = list.findIndex(x => x.id === targetId);
+  }
+  if (idx === -1) return false;
+  const needed = Math.ceil((idx + 1) / VEH_PAGE_SIZE) * VEH_PAGE_SIZE;
+  state.vehLimit = Math.max(state.vehLimit, needed);
+  renderVehicles();
+  const el = document.querySelector(`#l-vehicles .veh-tile[data-id="${targetId}"]`);
+  if (!el) return false;
+  el.scrollIntoView({ behavior: 'instant', block: 'center' });
+  return true;
+}
+
 function buildAZ() {
   const have = new Set(data['easter-eggs'].map(i => first(i.title)));
   $('#az').innerHTML = '<button data-l="" class="on">All</button>' +
@@ -700,16 +1092,8 @@ function buildAZ() {
   };
   const showFoundBtn = $('#show-found');
   if (showFoundBtn) {
-    showFoundBtn.classList.toggle('on', state.showFound);
-    showFoundBtn.setAttribute('aria-checked', state.showFound ? 'true' : 'false');
-    showFoundBtn.onclick = () => {
-      state.showFound = !state.showFound;
-      try { localStorage.setItem(SHOW_FOUND_KEY, state.showFound ? '1' : '0'); } catch {}
-      showFoundBtn.classList.toggle('on', state.showFound);
-      showFoundBtn.setAttribute('aria-checked', state.showFound ? 'true' : 'false');
-      state.limit = PAGE_SIZE;
-      renderPosts();
-    };
+    syncShowFoundButtons();
+    showFoundBtn.onclick = toggleShowFoundState;
   }
   const moreBtn = $('#more-ee');
   if (moreBtn) {
@@ -805,7 +1189,7 @@ function renderHome() {
       <h2>Recently Added Vehicles</h2>
       <a href="#/vehicles">All Vehicles →</a>
     </div>
-    <div class="grid">${recentVehicles.length ? recentVehicles.map((i, idx) => card('vehicles', i, 'reveal', idx * 0.08)).join('') : soonCard('vehicles')}</div>
+    <div class="${recentVehicles.length ? 'veh-grid' : 'grid'}">${recentVehicles.length ? recentVehicles.map((i, idx) => vehicleCard(i, 'reveal', idx * 0.08)).join('') : soonCard('vehicles')}</div>
 
     <div class="recent-head reveal" style="--c:${CATS.outfits.color}">
       <h2>Recently Added Outfits</h2>
@@ -828,10 +1212,19 @@ function renderProfile() {
   const canShowLess = visibleFound.length > PROF_INIT_SIZE;
   const totalEE = allEE.length;
   const foundCount = foundItems.length;
-  const pct = totalEE ? Math.round((foundCount / totalEE) * 100) : 0;
-  const remaining = Math.max(0, totalEE - foundCount);
-  const mappedTotal = allEE.filter(hasPos).length;
-  const mappedFound = foundItems.filter(hasPos).length;
+  const eePct = totalEE ? Math.round((foundCount / totalEE) * 100) : 0;
+  const allVeh = data.vehicles || [];
+  const foundVehItems = allVeh
+    .filter(i => foundSet.has(i.id))
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const totalVeh = allVeh.length;
+  const vehFoundCount = foundVehItems.length;
+  const vehPct = totalVeh ? Math.round((vehFoundCount / totalVeh) * 100) : 0;
+  const totalAll = totalEE + totalVeh;
+  const foundAll = foundCount + vehFoundCount;
+  const overallPct = totalAll ? Math.round((foundAll / totalAll) * 100) : 0;
+  const mappedTotal = allEE.filter(hasPos).length + allVeh.filter(hasPos).length;
+  const mappedFound = foundItems.filter(hasPos).length + foundVehItems.filter(hasPos).length;
 
   const userHtml = currentUser
     ? `<div class="prof-card synced">
@@ -868,20 +1261,60 @@ function renderProfile() {
     ${userHtml}
     <div class="stats-grid">
       <div class="stat-box"><span class="stat-label">Easter Eggs Found</span><span class="stat-num green">${foundCount} / ${totalEE}</span></div>
-      <div class="stat-box"><span class="stat-label">Completion Rate</span><span class="stat-num">${pct}%</span></div>
-      <div class="stat-box"><span class="stat-label">Remaining to Find</span><span class="stat-num">${remaining}</span></div>
+      <div class="stat-box"><span class="stat-label">Vehicles Found</span><span class="stat-num green">${vehFoundCount} / ${totalVeh}</span></div>
+      <div class="stat-box"><span class="stat-label">Overall Completion</span><span class="stat-num">${overallPct}%</span></div>
       <div class="stat-box"><span class="stat-label">Mapped Pins Found</span><span class="stat-num">${mappedFound} / ${mappedTotal}</span></div>
     </div>
-    <div class="prog-wrap">
-      <div class="prog-head"><span>Progress</span><span>${foundCount} / ${totalEE} (${pct}%)</span></div>
-      <div class="prog-bar"><div class="prog-fill" style="width:${pct}%"></div></div>
+    <div class="prog-grid">
+      <div class="prog-wrap prog-wrap-ee" style="--c:${CATS['easter-eggs'].color}">
+        <div class="prog-head"><span>Easter Eggs Progress</span><span>${foundCount} / ${totalEE} (${eePct}%)</span></div>
+        <div class="prog-bar"><div class="prog-fill" style="width:${eePct}%"></div></div>
+      </div>
+      <div class="prog-wrap prog-wrap-veh" style="--c:${CATS.vehicles.color}">
+        <div class="prog-head"><span>Vehicles Progress</span><span>${vehFoundCount} / ${totalVeh} (${vehPct}%)</span></div>
+        <div class="prog-bar"><div class="prog-fill" style="width:${vehPct}%"></div></div>
+      </div>
     </div>
     <div class="recent-head" style="--c:${FOUND_COLOR}">
       <h2>Found Easter Eggs (${foundCount})</h2>
       <a href="#/easter-eggs">All Easter Eggs →</a>
     </div>
     ${visibleFound.length ? `<div class="posts recent-posts">${visibleFound.map(i => post(i)).join('')}</div>${profBtns}` : '<p class="empty">You have not marked any Easter Eggs as found yet. Open any Easter Egg and check "Mark as Found" to track your progress.</p>'}
+    ${foundVehItems.length ? `<div class="recent-head" style="--c:${CATS.vehicles.color}">
+      <h2>Found Vehicles (${foundVehItems.length})</h2>
+      <a href="#/vehicles">All Vehicles →</a>
+    </div>
+    <div class="veh-grid" id="prof-veh-grid"></div>
+    <div class="more-wrap veh-more-wrap" id="prof-veh-more-wrap" hidden></div>` : ''}
   `;
+
+  function updateProfileVehiclesSection() {
+    const pGrid = $('#prof-veh-grid');
+    const pWrap = $('#prof-veh-more-wrap');
+    if (!pGrid || !foundVehItems.length) return;
+    const visibleVeh = foundVehItems.slice(0, state.vehProfLimit);
+    renderVehicleGridNodes(pGrid, visibleVeh);
+    if (!pWrap) return;
+    const canMoreVeh = foundVehItems.length > visibleVeh.length;
+    const canLessVeh = visibleVeh.length > VEH_PAGE_SIZE;
+    pWrap.hidden = !(canMoreVeh || canLessVeh);
+    pWrap.innerHTML = `${canMoreVeh ? '<button class="btn more-btn" id="more-prof-veh" type="button">Show more</button>' : ''}${canLessVeh ? '<button class="btn more-btn" id="less-prof-veh" type="button">Show less</button>' : ''}`;
+    const moreVeh = $('#more-prof-veh');
+    if (moreVeh) {
+      moreVeh.onclick = () => {
+        state.vehProfLimit += VEH_PAGE_SIZE;
+        updateProfileVehiclesSection();
+      };
+    }
+    const lessVeh = $('#less-prof-veh');
+    if (lessVeh) {
+      lessVeh.onclick = () => {
+        state.vehProfLimit = VEH_PAGE_SIZE;
+        updateProfileVehiclesSection();
+      };
+    }
+  }
+  updateProfileVehiclesSection();
 
   const inBtn = $('#auth-in-btn');
   if (inBtn) inBtn.onclick = signInWithGoogle;
@@ -914,14 +1347,14 @@ function embed(u) {
   return `<div class="embed"><blockquote class="twitter-video" data-status="hidden" data-theme="dark" data-dnt="true"><a href="${href}">Watch the video on X ↗</a></blockquote></div>`;
 }
 
-function loadTweets() {
-  if (window.twttr && twttr.widgets) { twttr.widgets.load($('#ee-thread')); return; }
+function loadTweets(targetEl = $('#ee-thread')) {
+  if (window.twttr && twttr.widgets) { twttr.widgets.load(targetEl); return; }
   if (document.getElementById('x-widgets')) return;
   const s = document.createElement('script');
   s.id = 'x-widgets';
   s.async = true;
   s.src = 'https://platform.x.com/widgets.js';
-  s.onload = () => twttr.widgets.load($('#ee-thread'));
+  s.onload = () => twttr.widgets.load(targetEl);
   document.body.appendChild(s);
 }
 
@@ -973,16 +1406,22 @@ function applyFoundToggleVisual(checked) {
   }
 }
 
-function syncThreadFoundUI(id) {
+function syncThreadFoundUI(id, cat = activeThreadCat || 'easter-eggs') {
   if (!id || activeThreadId !== id) return;
-  const thread = $('#ee-thread');
+  const thread = $(cat === 'vehicles' ? '#veh-thread' : '#ee-thread');
   if (!thread || thread.hidden) return;
-  const i = getEEById(id);
+  const i = getItemById(id, cat);
   if (!i) return;
+  const anchor = thread.querySelector('#sub-steps-box') || thread.querySelector('.acts-row');
+  const beforeTop = anchor && anchor.getBoundingClientRect ? anchor.getBoundingClientRect().top : 0;
   const isFound = foundSet.has(id);
   applyFoundToggleVisual(isFound);
   const tBox = $('#thread-tags');
   if (tBox) tBox.innerHTML = tags(i);
+  if (anchor && anchor.getBoundingClientRect && typeof window.scrollBy === 'function') {
+    const delta = anchor.getBoundingClientRect().top - beforeTop;
+    if (Math.abs(delta) > 0.5) window.scrollBy({ top: delta, left: 0, behavior: 'instant' });
+  }
   const pts = getPoints(i.pos);
   if (pts.length > 1) {
     const foundPts = getFoundPointCount(i);
@@ -1013,7 +1452,7 @@ function formatStepLabel(pt, idx) {
   return `#${idx + 1} — ${raw}`;
 }
 
-function buildSubStepsChecklist(i, pts) {
+function buildSubStepsChecklist(i, pts, cat = 'easter-eggs') {
   if (pts.length <= 1) return '';
   const foundPts = getFoundPointCount(i);
   const pct = Math.round((foundPts / pts.length) * 100);
@@ -1029,7 +1468,7 @@ function buildSubStepsChecklist(i, pts) {
         <span class="found-box"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></span>
       </label>
       <label class="sub-step-lbl" for="sub-cb-${idx}">${lblText}</label>
-      <a class="sub-pin-go" href="#/map/easter-eggs:${i.id}:${idx}">Map →</a>
+      <a class="sub-pin-go" href="#/map/${cat}:${i.id}:${idx}">Map →</a>
     </div>`;
   }).join('');
   const filterHtml = pts.length > 15
@@ -1054,15 +1493,19 @@ function buildSubStepsChecklist(i, pts) {
 function showThread(id) {
   const list = data['easter-eggs'];
   if (!list) return false;
+  const vehThread = $('#veh-thread');
+  if (vehThread) vehThread.innerHTML = '';
   const i = id ? list.find(x => x.id === id) : null;
   $('#ee-list').hidden = !!i;
   $('#ee-thread').hidden = !i;
   if (!i) {
     activeThreadId = '';
+    activeThreadCat = '';
     $('#ee-thread').innerHTML = '';
     return restoreEasterEggScroll();
   }
   activeThreadId = i.id;
+  activeThreadCat = 'easter-eggs';
   state.returnId = i.id;
   const paras = renderBody(i.content, i.description);
   const pts = getPoints(i.pos);
@@ -1070,7 +1513,7 @@ function showThread(id) {
   const mapBtnLabel = pts.length > 1 ? `Show ${pts.length} locations on map` : 'Show on map';
   $('#ee-thread').innerHTML = `<a class="back" href="#/easter-eggs">← All Easter Eggs</a>
     <h2>${i.title}</h2><div id="thread-tags">${tags(i)}</div>${meta(i)}
-    ${i.image ? `<img class="hero-img" src="${i.image}" alt="${i.title}">` : ''}
+    ${i.image ? `<img class="hero-img" src="${resolveAssetUrl(i.image)}" alt="${i.title}">` : ''}
     <div class="body">${paras}</div>
     ${buildSubStepsChecklist(i, pts)}
     ${embed(i.embed)}
@@ -1107,7 +1550,111 @@ function showThread(id) {
       });
     };
   }
-  if (/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(i.embed || '')) loadTweets();
+  if (/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(i.embed || '')) loadTweets($('#ee-thread'));
+  return false;
+}
+
+function buildVehSpecs(v) {
+  const respRaw = v.respawns !== undefined ? (typeof v.respawns === 'boolean' ? (v.respawns ? 'Yes' : 'No') : String(v.respawns)) : '';
+  const respCls = /^no\b/i.test(respRaw) ? 'no' : /^yes\b/i.test(respRaw) ? 'yes' : '';
+  const rows = [
+    v.sellPrice ? { lbl: 'Sell Price', val: v.sellNote || formatMoney(v.sellPrice), cls: 'price' } : (v.sellNote ? { lbl: 'Sell Price', val: v.sellNote, cls: 'price' } : null),
+    v.registerCost ? { lbl: 'Register Cost', val: formatMoney(v.registerCost), cls: 'orange' } : null,
+    v.class ? { lbl: 'Class', val: v.class, cls: '' } : null,
+    v.tracker ? { lbl: 'Tracker', val: v.tracker, cls: '' } : null,
+    respRaw ? { lbl: 'Respawns', val: respRaw, cls: respCls } : null
+  ].filter(Boolean);
+  if (!rows.length) return '';
+  return `<div class="veh-kv-grid">${rows.map(r => `<div class="veh-kv"><span class="veh-kv-lbl">${r.lbl}</span><span class="veh-kv-val ${r.cls}">${r.val}</span></div>`).join('')}</div>`;
+}
+
+const VEH_STAT_ROWS = [
+  ['speed', 'Speed'],
+  ['acceleration', 'Acceleration'],
+  ['asphalt', 'Asphalt Handling'],
+  ['offroad', 'Off-Road Handling'],
+  ['strength', 'Strength']
+];
+
+function buildVehPerfStats(v) {
+  if (!v || !v.stats || typeof v.stats !== 'object') return '';
+  const rows = VEH_STAT_ROWS.filter(([k]) => Number.isFinite(Number(v.stats[k])));
+  if (!rows.length) return '';
+  const rowsHtml = rows.map(([k, lbl]) => {
+    const val = Math.max(0, Math.min(10, Number(v.stats[k])));
+    const segs = Array.from({ length: 5 }, (_, idx) => {
+      const fill = Math.max(0, Math.min(1, (val - idx * 2) / 2)) * 100;
+      return `<span class="veh-perf-seg"><i style="width:${fill.toFixed(0)}%"></i></span>`;
+    }).join('');
+    return `<div class="veh-perf-row">
+      <span class="veh-perf-lbl">${lbl}</span>
+      <div class="veh-perf-segs" aria-hidden="true">${segs}</div>
+      <span class="veh-perf-num">${val.toFixed(1)}</span>
+    </div>`;
+  }).join('');
+  return `<div class="veh-perf">
+    <div class="veh-perf-head"><h3>Performance</h3><span>Out of 10</span></div>
+    <div class="veh-perf-list">${rowsHtml}</div>
+  </div>`;
+}
+
+function showVehicleThread(id) {
+  const list = data.vehicles;
+  if (!list) return false;
+  const eeThread = $('#ee-thread');
+  if (eeThread) eeThread.innerHTML = '';
+  const v = id ? list.find(x => x.id === id) : null;
+  const listEl = $('#veh-list');
+  const threadEl = $('#veh-thread');
+  if (!listEl || !threadEl) return false;
+  listEl.hidden = !!v;
+  threadEl.hidden = !v;
+  if (!v) {
+    activeThreadId = '';
+    activeThreadCat = '';
+    threadEl.innerHTML = '';
+    return restoreVehicleScroll();
+  }
+  activeThreadId = v.id;
+  activeThreadCat = 'vehicles';
+  state.vehReturnId = v.id;
+  const paras = renderBody(v.content, v.description);
+  const pts = getPoints(v.pos);
+  const isFound = foundSet.has(v.id);
+  const mapBtnLabel = pts.length > 1 ? `Show ${pts.length} locations on map` : 'Show on map';
+  threadEl.innerHTML = `<a class="back" href="#/vehicles">← All Vehicles</a>
+    <h2>${v.title}</h2><div id="thread-tags">${tags(v)}</div>${meta(v)}
+    <div class="body">${paras}</div>
+    ${buildSubStepsChecklist(v, pts, 'vehicles')}
+    ${(buildVehSpecs(v) || buildVehPerfStats(v)) ? `<section class="veh-data-box">${buildVehSpecs(v)}${buildVehPerfStats(v)}</section>` : ''}
+    <div class="acts-row">
+      <label class="btn found-toggle ${isFound ? 'on' : ''}" id="found-label">
+        <input type="checkbox" id="found-cb" ${isFound ? 'checked' : ''}>
+        <span class="found-box"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></span>
+        <span class="found-text" id="found-text"><span class="ft-mark">Mark as Found</span><span class="ft-done">Found</span></span>
+      </label>
+      ${pts.length ? `<a class="btn" href="#/map/vehicles:${v.id}">${mapBtnLabel}</a>` : ''}
+      <a class="btn star-btn" href="${REPO_URL}" target="_blank" rel="noopener noreferrer">★ Star Repo</a>
+    </div>`;
+  const cb = $('#found-cb');
+  if (cb) cb.onchange = () => toggleFound(v.id, cb.checked);
+  const subListEl = $('#sub-steps-list');
+  if (subListEl) {
+    subListEl.onchange = e => {
+      const subCb = e.target.closest('input[data-sub-idx]');
+      if (!subCb) return;
+      toggleSubFound(v.id, Number(subCb.dataset.subIdx), subCb.checked);
+    };
+  }
+  const subFilterEl = $('#sub-filter');
+  if (subFilterEl) {
+    subFilterEl.oninput = e => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll('#sub-steps-list .sub-step-item').forEach(row => {
+        row.hidden = Boolean(q && !(row.dataset.search || '').includes(q));
+      });
+    };
+  }
   return false;
 }
 
@@ -1148,7 +1695,7 @@ function card(k, i, extraClass = '', delay = 0) {
   const pts = getPoints(i.pos);
   const locText = pts.length > 1 ? `Show ${pts.length} locations on map →` : 'Show on map →';
   return `<article class="${cls}" style="${style}">
-    ${i.image ? `<img src="${i.image}" alt="${i.title}" loading="lazy">` : ''}
+    ${i.image ? `<img src="${resolveAssetUrl(i.image)}" alt="${i.title}" loading="lazy">` : ''}
     <div><span class="tag">${c.label}</span><h3>${i.title}</h3><p>${i.description || ''}</p>
     ${pts.length ? `<a class="loc" href="#/map/${k}:${i.id}">${locText}</a>` : ''}</div></article>`;
 }
@@ -1171,16 +1718,21 @@ function route() {
   document.title = PAGE_TITLES[page] ? `${PAGE_TITLES[page]} | Vice Companion` : 'Vice Companion';
   updateSubmitLink(page);
   let handledScroll = false;
-  if (page !== 'easter-eggs') {
-    state.returnId = '';
+  if (page !== 'easter-eggs') state.returnId = '';
+  if (page !== 'vehicles') state.vehReturnId = '';
+  if (page !== 'easter-eggs' && page !== 'vehicles') {
     activeThreadId = '';
+    activeThreadCat = '';
   }
   if (page === 'home') initScrollAnimations();
   if (page === 'easter-eggs') handledScroll = showThread(arg);
+  if (page === 'vehicles') handledScroll = showVehicleThread(arg);
   if (page === 'profile') {
     state.profLimit = PROF_INIT_SIZE;
+    state.vehProfLimit = VEH_PAGE_SIZE;
     renderProfile();
   }
+  if (page !== 'map' && map) map.closePopup();
   if (page === 'map') {
     scrollTo({ top: 0, left: 0, behavior: 'instant' });
     if (data['easter-eggs']) initMap(arg);
@@ -1192,10 +1744,10 @@ function setDefaultMapView() {
 }
 
 function buildPinIcon(k, id, stepNum = 0, idx = -1, totalPts = 1) {
-  const isEE = k === 'easter-eggs';
-  const fullFound = isEE && foundSet.has(id);
-  const ptFound = isEE && (idx >= 0 ? isPointFound(id, idx) : fullFound);
-  const isPartial = isEE && idx < 0 && !fullFound && totalPts > 1 && getSubFoundCount(id) > 0;
+  const canTrack = isTrackableCat(k);
+  const fullFound = canTrack && foundSet.has(id);
+  const ptFound = canTrack && (idx >= 0 ? isPointFound(id, idx) : fullFound);
+  const isPartial = canTrack && idx < 0 && !fullFound && totalPts > 1 && getSubFoundCount(id) > 0;
   const color = ptFound ? FOUND_COLOR : CATS[k].color;
   const cls = ptFound ? 'pin pin-found' : isPartial ? 'pin pin-partial' : 'pin';
   const numBadge = stepNum > 0 ? `<b class="pin-num" style="--c:${color}">${stepNum}</b>` : '';
@@ -1208,40 +1760,88 @@ function buildPinIcon(k, id, stepNum = 0, idx = -1, totalPts = 1) {
   });
 }
 
-function buildPinPopup(k, i, pt, idx, totalPts, isOverview = false) {
-  const c = CATS[k];
-  const link = k === 'easter-eggs' ? `#/${k}/${i.id}` : `#/${k}`;
-  const isEE = k === 'easter-eggs';
-  const fullFound = isEE && foundSet.has(i.id);
-  const ptFound = isEE && isPointFound(i.id, idx);
-  const partialCount = isEE && !fullFound && totalPts > 1 ? getFoundPointCount(i) : 0;
+function getPinEntryState(entry) {
+  const { k, item, idx, totalPts, isOverview } = entry;
+  const canTrack = isTrackableCat(k);
+  const fullFound = canTrack && foundSet.has(item.id);
   const isOvMulti = isOverview && totalPts > 1;
-  const activeFound = isOvMulti ? fullFound : ptFound;
-  const accent = activeFound ? FOUND_COLOR : c.color;
-  let statusTag = '';
-  if (isOvMulti) {
-    if (fullFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
-    else if (partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${partialCount} / ${totalPts} Found</i></span>`;
+  const ptFound = canTrack && (isOvMulti ? fullFound : isPointFound(item.id, idx));
+  const partialCount = canTrack && !fullFound && totalPts > 1 ? getFoundPointCount(item) : 0;
+  const isPartial = canTrack && isOvMulti && !fullFound && partialCount > 0;
+  const color = ptFound ? FOUND_COLOR : CATS[k].color;
+  return { canTrack, fullFound, isOvMulti, ptFound, partialCount, isPartial, color };
+}
+
+function buildSplitPinIcon(entries) {
+  const states = entries.map(getPinEntryState);
+  const allFound = states.every(s => s.ptFound);
+  const anyFound = states.some(s => s.ptFound || s.isPartial);
+  const cls = allFound ? 'pin pin-split pin-found' : anyFound ? 'pin pin-split pin-partial' : 'pin pin-split';
+  const colors = states.map(s => s.color);
+  let bg = '';
+  if (colors.length === 2) {
+    bg = `linear-gradient(135deg, ${colors[0]} 0 calc(50% - 0.9px), rgba(255,255,255,.95) calc(50% - 0.9px) calc(50% + 0.9px), ${colors[1]} calc(50% + 0.9px) 100%)`;
   } else {
-    if (ptFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
-    else if (partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${partialCount} / ${totalPts} Found</i></span>`;
+    const step = 360 / colors.length;
+    const halfSep = Math.min(7, step * 0.14);
+    const stops = [];
+    colors.forEach((col, i) => {
+      const a0 = +(i * step).toFixed(2);
+      const a1 = +((i + 1) * step).toFixed(2);
+      stops.push(`rgba(255,255,255,.95) ${a0}deg ${+(a0 + halfSep).toFixed(2)}deg`);
+      stops.push(`${col} ${+(a0 + halfSep).toFixed(2)}deg ${+(a1 - halfSep).toFixed(2)}deg`);
+      stops.push(`rgba(255,255,255,.95) ${+(a1 - halfSep).toFixed(2)}deg ${a1}deg`);
+    });
+    bg = `conic-gradient(${stops.join(',')})`;
   }
+  return L.divIcon({
+    className: cls,
+    html: `<i style="background:${bg}"></i>`,
+    iconSize: [18, 18],
+    iconAnchor: [9, 9],
+    popupAnchor: [0, -11]
+  });
+}
+
+function buildPopupItemHtml(entry, compact = false) {
+  const { k, item: i, pt, idx, totalPts, isOverview } = entry;
+  const c = CATS[k];
+  const st = getPinEntryState(entry);
+  const link = st.canTrack ? `#/${k}/${i.id}` : `#/${k}`;
+  const accent = st.ptFound ? FOUND_COLOR : c.color;
+  let statusTag = '';
+  if (st.ptFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
+  else if (st.partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${st.partialCount} / ${totalPts} Found</i></span>`;
   const locLabel = totalPts > 1
     ? (isOverview ? `${totalPts} Locations · Start (#1)` : `Location ${idx + 1} / ${totalPts}`)
     : c.label;
-  const catTag = `<span class="pop-tag"><i>${locLabel}</i></span>`;
+  const catTag = compact && totalPts > 1
+    ? `<span class="pop-tag"><i>${c.label}</i></span><span class="pop-tag"><i>${locLabel}</i></span>`
+    : `<span class="pop-tag"><i>${locLabel}</i></span>`;
   const stepNote = pt.label ? `<div class="pop-step">${pt.label}</div>` : '';
   let foundBtnHtml = '';
-  if (isEE) {
-    const btnLabel = isOvMulti
-      ? (fullFound ? '✓ Found All' : 'Mark All Found')
-      : (ptFound ? '✓ Found' : 'Mark Found');
-    const subAttr = !isOvMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
-    foundBtnHtml = `<button class="pop-found-btn${activeFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}>${btnLabel}</button>`;
+  if (st.canTrack) {
+    const btnLabel = st.isOvMulti
+      ? (st.fullFound ? '✓ Found All' : 'Mark All Found')
+      : (st.ptFound ? '✓ Found' : 'Mark Found');
+    const subAttr = !st.isOvMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
+    foundBtnHtml = `<button class="pop-found-btn${st.ptFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}>${btnLabel}</button>`;
   }
-  return `<div class="pop-card" style="--c:${accent}">
+  let vehMediaHtml = '';
+  if (k === 'vehicles' && i.image) {
+    const imgSrc = resolveAssetUrl(i.image);
+    const imgFb = String(i.image).replace(/^\/+/, '');
+    const fbAttr = imgFb && imgSrc !== imgFb ? ` data-fb="${imgFb}"` : '';
+    const onErr = fbAttr
+      ? 'onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.parentElement.remove()}"'
+      : 'onerror="this.parentElement.remove()"';
+    vehMediaHtml = `<div class="pop-veh-media"><img src="${imgSrc}"${fbAttr} alt="${i.title}" referrerpolicy="no-referrer" ${onErr}></div>`;
+  }
+  const wrapCls = compact ? 'pop-multi-item' : 'pop-card';
+  return `<div class="${wrapCls}" style="--c:${accent}">
     <div class="pop-tags">${statusTag}${catTag}</div>
     <h4 class="pop-title">${i.title}</h4>
+    ${vehMediaHtml}
     ${stepNote}
     ${i.description ? `<p class="pop-desc">${i.description}</p>` : ''}
     <div class="pop-acts">
@@ -1251,36 +1851,57 @@ function buildPinPopup(k, i, pt, idx, totalPts, isOverview = false) {
   </div>`;
 }
 
+function buildPinPopup(k, i, pt, idx, totalPts, isOverview = false) {
+  return buildPopupItemHtml({ k, item: i, pt, idx, totalPts, isOverview }, false);
+}
+
+function buildClusterPopup(entries) {
+  const hasMedia = entries.some(e => e.k === 'vehicles' && e.item && e.item.image);
+  return `<div class="pop-card pop-multi${hasMedia ? ' has-media' : ''}">
+    <div class="pop-multi-head">${entries.length} Pins at this Location</div>
+    <div class="pop-multi-list">${entries.map(entry => buildPopupItemHtml(entry, true)).join('')}</div>
+  </div>`;
+}
+
 function updateMarkerVisual(m, icon, popupHtml) {
-  const wasOpen = m.isPopupOpen();
+  const mapEl = $('#p-map');
+  const mapVisible = Boolean(map && !(mapEl && mapEl.hidden));
+  const wasOpen = mapVisible && m.isPopupOpen();
   m.setIcon(icon);
   m.setPopupContent(popupHtml);
+  if (!mapVisible && m.isPopupOpen() && typeof m.closePopup === 'function') m.closePopup();
   if (wasOpen && !m.isPopupOpen()) m.openPopup();
 }
 
 function updateMapPins() {
-  if (!map || !data['easter-eggs']) return;
-  data['easter-eggs'].filter(hasPos).forEach(i => {
-    const key = `easter-eggs:${i.id}`;
-    const pts = getPoints(i.pos);
-    const ov = overviewMarkers[key];
-    if (ov && pts[0]) {
-      updateMarkerVisual(
-        ov,
-        buildPinIcon('easter-eggs', i.id, 0, -1, pts.length),
-        buildPinPopup('easter-eggs', i, pts[0], 0, pts.length, true)
-      );
-    }
-    const itemMarkers = markers[key];
-    if (!itemMarkers) return;
-    itemMarkers.forEach((m, idx) => {
-      if (!pts[idx]) return;
-      updateMarkerVisual(
-        m,
-        buildPinIcon('easter-eggs', i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
-        buildPinPopup('easter-eggs', i, pts[idx], idx, pts.length, false)
-      );
+  if (!map) return;
+  TRACKABLE_CATS.forEach(k => {
+    if (!data[k]) return;
+    data[k].filter(hasPos).forEach(i => {
+      const key = `${k}:${i.id}`;
+      const pts = getPoints(i.pos);
+      const ov = overviewMarkers[key];
+      if (ov && pts[0]) {
+        updateMarkerVisual(
+          ov,
+          buildPinIcon(k, i.id, 0, -1, pts.length),
+          buildPinPopup(k, i, pts[0], 0, pts.length, true)
+        );
+      }
+      const itemMarkers = markers[key];
+      if (!itemMarkers) return;
+      itemMarkers.forEach((m, idx) => {
+        if (!pts[idx]) return;
+        updateMarkerVisual(
+          m,
+          buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
+          buildPinPopup(k, i, pts[idx], idx, pts.length, false)
+        );
+      });
     });
+  });
+  activeClusters.forEach(cm => {
+    updateMarkerVisual(cm.marker, buildSplitPinIcon(cm.entries), buildClusterPopup(cm.entries));
   });
 }
 
@@ -1333,21 +1954,71 @@ function createLeonidaTileLayer() {
   return layer;
 }
 
+const SAME_SPOT_UNITS_SQ = 20 * 20;
+const MAP_CAT_ORDER = Object.keys(CATS);
+
 function syncMapCategoryLayers() {
-  if (!map) return;
-  Object.keys(CATS).forEach(k => {
-    if (!layers[k] || !data[k]) return;
-    layers[k].clearLayers();
+  if (!map || !pinsLayer) return;
+  pinsLayer.clearLayers();
+  activeClusters = [];
+  if (focusLayer && focusLayer.getLayers().length) return;
+
+  const activeItems = [];
+  MAP_CAT_ORDER.forEach(k => {
+    if (!state.mapCats.has(k) || !data[k]) return;
     data[k].filter(hasPos).forEach(i => {
       const key = `${k}:${i.id}`;
       const itemMarkers = markers[key] || [];
       if (state.subSteps && itemMarkers.length > 1) {
-        itemMarkers.forEach(m => layers[k].addLayer(m));
+        itemMarkers.forEach(m => {
+          if (m && m._baseLatLng && m._vcMeta) activeItems.push({ m, ll: m._baseLatLng, meta: m._vcMeta });
+        });
       } else if (overviewMarkers[key]) {
-        layers[k].addLayer(overviewMarkers[key]);
+        const ov = overviewMarkers[key];
+        if (ov._baseLatLng && ov._vcMeta) activeItems.push({ m: ov, ll: ov._baseLatLng, meta: ov._vcMeta });
       }
     });
   });
+
+  const visited = new Uint8Array(activeItems.length);
+  const popupOpts = { autoPanPaddingTopLeft: [24, 24], autoPanPaddingBottomRight: [24, 24] };
+  for (let i = 0; i < activeItems.length; i++) {
+    if (visited[i]) continue;
+    visited[i] = 1;
+    const cluster = [activeItems[i]];
+    for (let q = 0; q < cluster.length; q++) {
+      const cur = cluster[q];
+      for (let j = 0; j < activeItems.length; j++) {
+        if (visited[j]) continue;
+        const dLat = activeItems[j].ll.lat - cur.ll.lat;
+        const dLng = activeItems[j].ll.lng - cur.ll.lng;
+        if (dLat * dLat + dLng * dLng <= SAME_SPOT_UNITS_SQ) {
+          visited[j] = 1;
+          cluster.push(activeItems[j]);
+        }
+      }
+    }
+    if (cluster.length === 1) {
+      pinsLayer.addLayer(cluster[0].m);
+      continue;
+    }
+    cluster.sort((a, b) => {
+      const cDiff = MAP_CAT_ORDER.indexOf(a.meta.k) - MAP_CAT_ORDER.indexOf(b.meta.k);
+      if (cDiff !== 0) return cDiff;
+      return (a.m._vcOrder || '').localeCompare(b.m._vcOrder || '');
+    });
+    let sumLat = 0, sumLng = 0;
+    cluster.forEach(x => { sumLat += x.ll.lat; sumLng += x.ll.lng; });
+    const avgLat = sumLat / cluster.length;
+    const avgLng = sumLng / cluster.length;
+    const entries = cluster.map(x => x.meta);
+    const splitMarker = L.marker([avgLat, avgLng], {
+      icon: buildSplitPinIcon(entries),
+      riseOnHover: true
+    }).bindPopup(buildClusterPopup(entries), popupOpts);
+    pinsLayer.addLayer(splitMarker);
+    activeClusters.push({ marker: splitMarker, entries });
+  }
 }
 
 function patchPopupAutoPan() {
@@ -1358,13 +2029,15 @@ function patchPopupAutoPan() {
   L.Popup.prototype._adjustPan = function () {
     if (this._map === map && this._container && this.options.autoPan) {
       const m = this._map;
+      const container = m.getContainer();
+      const mapPage = $('#p-map');
+      let rect = container.getBoundingClientRect();
+      if ((mapPage && mapPage.hidden) || rect.width === 0 || rect.height === 0) return;
       const bar = $('.bar');
       const barBottom = bar ? Math.max(0, Math.ceil(bar.getBoundingClientRect().bottom)) : 0;
       const marginBottom = parseInt(getComputedStyle(this._container).marginBottom, 10) || 0;
       const popupH = (this._container.offsetHeight || 0) + marginBottom;
       const basePad = 24;
-
-      let rect = m.getContainer().getBoundingClientRect();
       let topCovered = Math.max(0, barBottom - rect.top);
       let bottomCovered = Math.max(0, rect.bottom - window.innerHeight);
       let visibleTop = Math.max(rect.top, barBottom);
@@ -1430,6 +2103,7 @@ function initMap(focus) {
     });
     createLeonidaTileLayer().addTo(map);
     map.setMaxBounds([[-22000, -22000], [24000, 18000]]);
+    pinsLayer = L.layerGroup().addTo(map);
     focusLayer = L.layerGroup().addTo(map);
     $('#map').addEventListener('click', e => {
       const btn = e.target.closest('.pop-found-btn');
@@ -1459,28 +2133,34 @@ function initMap(focus) {
         .openOn(map);
     });
     Object.entries(CATS).forEach(([k, c]) => {
-      const catMarkers = [];
       data[k].filter(hasPos).forEach(i => {
         const key = `${k}:${i.id}`;
         const pts = getPoints(i.pos);
         const startPt = pts[0];
         const ovMarker = L.marker([startPt.coord[1], startPt.coord[0]], {
-          icon: buildPinIcon(k, i.id, 0, -1, pts.length)
+          icon: buildPinIcon(k, i.id, 0, -1, pts.length),
+          riseOnHover: true
         }).bindPopup(buildPinPopup(k, i, startPt, 0, pts.length, true), popupOpts);
+        ovMarker._baseLatLng = L.latLng(startPt.coord[1], startPt.coord[0]);
+        ovMarker._vcOrder = `${k}:${i.id}:ov`;
+        ovMarker._vcMeta = { k, item: i, pt: startPt, idx: 0, totalPts: pts.length, isOverview: true };
         overviewMarkers[key] = ovMarker;
-        catMarkers.push(ovMarker);
 
-        const itemMarkers = pts.map((pt, idx) =>
-          L.marker([pt.coord[1], pt.coord[0]], {
-            icon: buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length)
-          }).bindPopup(buildPinPopup(k, i, pt, idx, pts.length, false), popupOpts)
-        );
+        const itemMarkers = pts.map((pt, idx) => {
+          const m = L.marker([pt.coord[1], pt.coord[0]], {
+            icon: buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
+            riseOnHover: true
+          }).bindPopup(buildPinPopup(k, i, pt, idx, pts.length, false), popupOpts);
+          m._baseLatLng = L.latLng(pt.coord[1], pt.coord[0]);
+          m._vcOrder = `${k}:${i.id}:${idx}`;
+          m._vcMeta = { k, item: i, pt, idx, totalPts: pts.length, isOverview: false };
+          return m;
+        });
         markers[key] = itemMarkers;
       });
-      layers[k] = L.layerGroup(catMarkers).addTo(map);
     });
     $('#filters').innerHTML = Object.entries(CATS).map(([k, c]) =>
-      `<button class="on" data-k="${k}" style="--c:${c.color}">${c.label}</button>`).join('') +
+      `<button class="${state.mapCats.has(k) ? 'on' : ''}" data-k="${k}" style="--c:${c.color}">${c.label}</button>`).join('') +
       `<button id="toggle-substeps" class="${state.subSteps ? 'on' : ''}" style="--c:#a855f7">Sub-steps</button>` +
       `<button class="show-all-pins" id="show-all-pins" hidden>Show all pins</button>`;
     $('#filters').onclick = e => {
@@ -1490,15 +2170,15 @@ function initMap(focus) {
         location.hash = '#/map';
         return;
       }
+      map.closePopup();
       if (b.id === 'toggle-substeps') {
         state.subSteps = b.classList.toggle('on');
-        map.closePopup();
         if (focusLayer && focusLayer.getLayers().length) {
           focusLayer.clearLayers();
           const showAllBtn = $('#show-all-pins');
           if (showAllBtn) showAllBtn.hidden = true;
           Object.keys(CATS).forEach(k => {
-            if (!map.hasLayer(layers[k])) map.addLayer(layers[k]);
+            state.mapCats.add(k);
             const btn = $(`#filters button[data-k="${k}"]`);
             if (btn) btn.classList.add('on');
           });
@@ -1511,7 +2191,12 @@ function initMap(focus) {
         const showAllBtn = $('#show-all-pins');
         if (showAllBtn) showAllBtn.hidden = true;
       }
-      map[b.classList.toggle('on') ? 'addLayer' : 'removeLayer'](layers[b.dataset.k]);
+      const k = b.dataset.k;
+      if (k && CATS[k]) {
+        if (b.classList.toggle('on')) state.mapCats.add(k);
+        else state.mapCats.delete(k);
+      }
+      syncMapCategoryLayers();
     };
     setDefaultMapView();
   }
@@ -1531,8 +2216,10 @@ function initMap(focus) {
   }
 
   if (markerKey && markers[markerKey] && markers[markerKey].length) {
+    pinsLayer.clearLayers();
+    activeClusters = [];
     Object.keys(CATS).forEach(k => {
-      if (map.hasLayer(layers[k])) map.removeLayer(layers[k]);
+      state.mapCats.delete(k);
       const btn = $(`#filters button[data-k="${k}"]`);
       if (btn) btn.classList.remove('on');
     });
@@ -1545,11 +2232,11 @@ function initMap(focus) {
 
     if (hasValidIdx || ms.length === 1) {
       const targetZoom = hasValidIdx && ms.length > 1 ? 4 : 3;
-      const ptPx = map.project(openTarget.getLatLng(), targetZoom);
+      const ptPx = map.project(openTarget._baseLatLng || openTarget.getLatLng(), targetZoom);
       const centerLatLng = map.unproject([ptPx.x, ptPx.y - 110], targetZoom);
       map.setView(centerLatLng, targetZoom, { animate: false });
     } else {
-      const groupBounds = L.latLngBounds(ms.map(m => m.getLatLng()));
+      const groupBounds = L.latLngBounds(ms.map(m => m._baseLatLng || m.getLatLng()));
       map.fitBounds(groupBounds, {
         paddingTopLeft: [70, 220],
         paddingBottomRight: [70, 70],
@@ -1564,7 +2251,7 @@ function initMap(focus) {
   } else {
     if (showAllBtn) showAllBtn.hidden = true;
     Object.keys(CATS).forEach(k => {
-      if (!map.hasLayer(layers[k])) map.addLayer(layers[k]);
+      state.mapCats.add(k);
       const btn = $(`#filters button[data-k="${k}"]`);
       if (btn) btn.classList.add('on');
     });
