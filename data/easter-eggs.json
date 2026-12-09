@@ -1,5 +1,71 @@
 [
   {
+    "id": "barbie-dream-house-waning-sands",
+    "title": "Barbie House & Pink Cadillac Loot",
+    "description": "Infiltrate the pink flamingo-covered 'Barbie' mansion on Flamingo Parkway in Waning Sands for the $20,000 Harold Toye card, cocaine flamingos, and a pink '59 Cadillac.",
+    "content": [
+      "At the southern end of Waning Sands along Flamingo Parkway—right before the bridge to Flamingo Island—stands a bright bubblegum-pink gated estate dubbed the \"Barbie House,\" guarded by NPC security and covered in pink lawn flamingos.",
+      "Sneak past the guards and lockpick the side service door of the detached all-pink garage near the front driveway. On a shelf against the back wall inside the garage sits the rare \"Harold Toye (Pink)\" Vice City Flamingos collectible card, which sells at pawn shops for $20,000 without erasing your collection progress.",
+      "Activating Focus Mode also highlights destructible Cocaine Flamingos inside the garage and behind the mansion (smashing them drops cocaine bricks), while the garage centerpiece—the <a href=\"#/vehicles/albany-cotton-candy-devanity\">Albany Cotton Candy Devanity</a>—can be stolen and registered as a permanent Girlypop Standout vehicle."
+    ],
+    "author": "Complex",
+    "date": "2026-12-01",
+    "tags": [
+      "Waning Sands",
+      "Reference",
+      "Money"
+    ],
+    "source": "https://x.com/Complex/status/2127559132790091866",
+    "embed": "https://x.com/Complex/status/2127559132790091866",
+    "addedBy": "AdamStark",
+    "pos": [
+      815,
+      3506
+    ]
+  },
+  {
+    "id": "morohoshi-lamborghini-diablo-infernus",
+    "title": "Morohoshi-san's Neon Diablo (Infernus '96)",
+    "description": "Spot the pink-chrome, blue-underglow '96 Pegassi Infernus homage to Tokyo car icon Shinichi Morohoshi at Vice City car meets—or build one at Euroform Automotive.",
+    "content": [
+      "During street-race scenes in Rockstar's Extended Look trailer and at informal Vice City car meets once unlocked in Chapter 3, eagle-eyed car fans can spot a metallic pink-purple '96 Pegassi Infernus glowing with vivid blue underglow, racing door numbers, windshield banner, and gold wheels—a direct nod to infamous Japanese bosozoku/supercar tuner Shinichi Morohoshi's neon-lit Lamborghini Diablo SV.",
+      "Unlike fixed Standout vehicles, this Morohoshi-style build appears dynamically at Chapter 3 Hit 'N' Run VC meets and informal car meets (including the Ocean Beach parking garage, Vice Dock at night, La Perle, and Salton) as well as Yago Jiménez's 'Bumper to Bumper' street-racing storyline.",
+      "To own an identical tribute build permanently, grab a guaranteed purple '96 Infernus from Level 7 of the Crosstown Police Station garage (stairwell keypad code 5270, requires Key Cloner) and customize it at Euroform Automotive with Hot Pink / Bright Purple metallic paint, the VBLVD Racer livery ($1,440), blue neon underglow, gold Track Wheel Kit rims, and a rear spoiler."
+    ],
+    "author": "greddyv1",
+    "date": "2026-11-25",
+    "tags": [
+      "Vice City",
+      "Reference",
+      "Vehicle"
+    ],
+    "source": "https://x.com/greddyv1/status/2125579470559904141",
+    "embed": "https://x.com/greddyv1/status/2125579470559904141",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        1430,
+        1325,
+        "Ocean Beach — Hit 'N' Run VC Car Meet / Parking Garage"
+      ],
+      [
+        -40,
+        28,
+        "Vice Dock (Downtown) — Nighttime Informal Car Meet"
+      ],
+      [
+        -634,
+        1946,
+        "La Perle — Hit 'N' Run VC Car Meet"
+      ],
+      [
+        -1242,
+        -520,
+        "Salton — Hit 'N' Run VC Car Meet"
+      ]
+    ]
+  },
+  {
     "id": "haymarket-killer-clown",
     "title": "Haymarket Killer Clown",
     "description": "Ride the balloon-filled elevator in the Haymarket building at night for a killer clown jumpscare, then check Snapmatic and the hallway floor to uncover Benny \"Boo\" Bedson's \"Scared Shit\" prank show.",
@@ -525,7 +591,7 @@
   {
     "id": "mount-chiliad-mystery-conversation",
     "title": "Mount Chiliad Mystery Conversation",
-    "description": "Linger outside the bar before meeting Brian Heder in Chapter 1 to overhear two locals gossiping about the \"Mount Chiliad situation in San Andreas.\"",
+    "description": "Linger outside the bar before meeting Brian Heder in Chapter 1 to overhear two locals.",
     "content": [
       "Thirteen years after the cryptic cable car mural atop Mount Chiliad sent Grand Theft Auto V players on one of gaming's longest-running treasure hunts, Rockstar Games slipped a direct callback to the phenomenon into an early Chapter 1 mission in Grand Theft Auto VI. The Easter Egg takes place when Donald \"Donnie\" Carter calls Jason Duval to meet up with him and Keys drug trafficker Brian Heder in the Leonida Keys.",
       "Upon arriving at the meeting spot, Donnie instructs Jason to head over to the bar next door where Brian is waiting. If you slow down and linger near the outdoor seating area as you approach the bar's entrance, you can overhear two local patrons seated at a table gossiping about the \"crazy Mount Chiliad situation in San Andreas.\" Specifically, the pair talk about rumors of a hidden government bunker buried deep beneath the Blaine County mountain packed with jetpacks and alien eggs.",
@@ -693,8 +759,8 @@
     "embed": "https://x.com/realradec/status/2124180149889359924",
     "addedBy": "AdamStark",
     "pos": [
-      -2354,
-      -5532
+      -2352,
+      -5526
     ]
   },
   {
@@ -744,7 +810,8 @@
     "pos": [
       535,
       1287
-    ]
+    ],
+    "linkedId": "maibatsu-penumbra-paul-walker-tribute"
   },
   {
     "id": "collateral-tom-cruise-encounter",
@@ -1061,8 +1128,8 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -2648,
-        -6035,
+        -2649,
+        -6029,
         "Step 0: Badger R&D Radio Tower (Key Lento) — Flip power lever ON & press TV button"
       ],
       [
@@ -1970,7 +2037,7 @@
       "Starting from Chapter 1, players riding along the rural farm road off County Road 62 between Howe Dairy and the citrus orchard in Emerald Springs, Kelly County (southeast of the Starlet Motel) can stumble upon an unmarked random event: \"Capture Tootsie the Cow.\"",
       "A distressed farmer explains that Tootsie—a $2 million show cow decked out in a red pageant blanket, blue ribbons, and a flower crown—has bolted into the nearby orchard. Approach slowly on foot without speeding toward her in a vehicle (or you risk fatally running her over) and soothe her; petting Tootsie grants a permanent +2% Focus boost as the prize cow eerily whispers, \"Save me.\"",
       "Once calmed, you face a moral choice: guide Tootsie back into the farmer's livestock trailer for zero cash reward, or cut her loose to wander free in the wild—which enrages the farmer, whom you can knock out and loot for roughly $500.",
-      "Better yet, if you set Tootsie free and later peacefully hug and spare Kyle McKittrick at the end of his Red Hulk 'Buddy?' mission, you can discover the two reunited in a quiet wooded clearing along the west bank of Emerald River northeast of Leonida State Prison—where Kyle feeds and pets Tootsie, triggering unique dialogue, a bonus Focus boost, and a photo opportunity."
+      "Better yet, if you set Tootsie free and later peacefully hug and spare Kyle McKittrick at the end of the <a href=\"#/easter-eggs/red-hulk-parody\">Kyle Red Hulk Parody</a> easter egg, you can discover the two reunited in a quiet wooded clearing along the west bank of Emerald River northeast of Leonida State Prison—where Kyle feeds and pets Tootsie, triggering unique dialogue, a bonus Focus boost, and a photo opportunity."
     ],
     "author": "xGarbett",
     "date": "2026-11-22",
@@ -2988,9 +3055,9 @@
     ]
   },
   {
-    "id": "crazy-hammer-lady-hamlet",
-    "title": "Crazy Hammer Lady (Hamlet)",
-    "description": "Park outside a two-story pink apartment building in Hamlet to trigger a viral-video-inspired confrontation with a hammer-wielding neighbor.",
+    "id": "crazy-hammer-lady",
+    "title": "Crazy Hammer Lady",
+    "description": "Park outside a two-story pink apartment building in Hamlet to trigger the viral confrontation with a hammer-wielding neighbor.",
     "content": [
       "Pull up along the street outside the pink two-story apartment building immediately south of the Hamlet BMX dirt track (just northwest of Cicada Avenue in South Vice-Dale County) to encounter a nod to an infamous viral 'Crazy Hammer Lady' Florida confrontation.",
       "An irate resident in a pink bathrobe leans over the upper balcony screaming at you not to park there before rushing down onto the street armed with a claw hammer if you linger or step out of your vehicle."
@@ -3006,8 +3073,8 @@
     "embed": "https://x.com/xGarbett/status/2128466435055771846",
     "addedBy": "AdamStark",
     "pos": [
-      -2665,
-      -3170
+      -2688,
+      -3177
     ]
   },
   {
@@ -3314,10 +3381,11 @@
   {
     "id": "rdr2-spider-web-mystery-capri",
     "title": "RDR2 Spider Web Mystery Villa",
-    "description": "Explore a cross-shaped villa in Capri packed with Red Dead Redemption 2 Spider Web mystery clues, a giant hedge question mark, and the Undead Nightmare Jade Mask.",
+    "description": "Explore a villa in Capri packed with Red Dead Redemption 2 Spider Web mystery clues and other references.",
     "content": [
       "Tucked along Clovis Way in Capri (Mariana County), just west of Tortoise Lake, sits a cross-shaped luxury villa brimming with layered nods to Red Dead Redemption 2's infamous Spider Web mystery—whose real-world/in-game puzzle hunters famously spent years chasing.",
-      "Overhead, the estate's backyard hedges are trimmed into a massive question mark beside three concentric pool rings. Heading inside reveals a hallway painting depicting the green Jade Mask from Red Dead Redemption: Undead Nightmare alongside a miniature statue, plus an acoustic guitar propped outside pointing toward a utility pole tied to a UFO party clue—connecting across the map to a related sign outside Brian's Lockup in Key Lento."
+      "Overhead, the estate's backyard hedges are trimmed into a massive question mark beside three concentric circles painted on the bottom of the pool—a geometric symbol that ties directly into the <a href=\"#/easter-eggs/four-horses-leonidan-supremacy-mystery\">Four Horses Mystery</a>. Heading inside reveals a painting depicting the green Jade Mask from Red Dead Redemption: Undead Nightmare alongside a Native American portrait, while an acoustic guitar propped outside points northeast past a utility pole toward a UFO-themed party north of Tortoise Lake in Capri—complementing another spider-mystery clue inside <a href=\"#/easter-eggs/brians-lockup-spider-mystery\">Brian's Lockup in Key Lento</a> (Chapter 1 missable).",
+      "While exploring inside the villa where the trail begins, Jason can also pick up a wearable watch along with some extra jewelry and cash."
     ],
     "author": "xGarbett",
     "date": "2026-12-06",
@@ -3331,8 +3399,41 @@
     "embed": "https://x.com/xGarbett/status/2129567380640833720",
     "addedBy": "AdamStark",
     "pos": [
-      -7085,
-      445
+      [
+        -7085,
+        445,
+        "1. Spider Web Villa (Clovis Way, Capri) — Giant question-mark hedge, concentric pool rings, Jade Mask painting & pointing guitar"
+      ],
+      [
+        -6760,
+        845,
+        "2. UFO-Themed Party (North of Tortoise Lake, Capri) — Follow the villa guitar's direction past a utility pole to the UFO symbol"
+      ]
+    ]
+  },
+  {
+    "id": "brians-lockup-spider-mystery",
+    "title": "Brian's Lockup RDR2 Spider Mystery",
+    "description": "Inspect the backroom of Brian's Lockup in Key Lento during Chapter 1 (keypad code 7700) to find an RDR2 Spider Web mystery notice and pointing guitar.",
+    "content": [
+      "In southwestern Key Lento—along the alley directly beside Isla Tropical Private Club—a plain blue metal side door next to a fish mural leads into Brian Heder's lockup. Access opens during Chapter 1's \"Lab Fees\" mission using keypad code 7700, making this secret permanently Missable once you trigger the Chapter 1 point-of-no-return mission \"Tourist Trap\" and advance to Chapter 2.",
+      "Inside the backroom where Jason drops off a car for Brian, a printed wall notice reads \"The spider infestation problem is mostly resolved\" with \"Bullshit!\" scrawled directly underneath—hanging right below an empty guitar holder. Nearby sit a dreamcatcher, a conga drum, a \"Takio\"-branded keyboard, and another guitar angled straight toward the spider sign, widely interpreted by hunters as Rockstar teasing or referencing Red Dead Redemption 2's unsolved Spider Web mystery.",
+      "This Key Lento clue directly pairs with the larger collection of Red Dead Redemption 2 spider-mystery and guitar references uncovered later at the <a href=\"#/easter-eggs/rdr2-spider-web-mystery-capri\">RDR2 Spider Web Mystery Villa</a> in Capri."
+    ],
+    "author": "Legitimate-Coffee867",
+    "date": "2026-11-19",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "Red Dead",
+      "RDR2",
+      "Missable"
+    ],
+    "source": "https://www.reddit.com/r/reddeadmysteries/comments/1xzwguj/spider_mystery_reference_in_gta_vi/",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3050,
+      -6600
     ]
   },
   {
@@ -3394,9 +3495,9 @@
     ]
   },
   {
-    "id": "key-lento-immortal-terminator-npc",
-    "title": "Key Lento 'Immortal Man' / Terminator NPC",
-    "description": "Climb Key Lento's Badger R&D radio tower, grab the sniper rifle, and zoom in on lone pedestrians below—one will stare back, slit his throat, and hunt you relentlessly.",
+    "id": "immortal-man",
+    "title": "Key Lento 'Immortal Man'",
+    "description": "Climb Key Lento's Badger R&D radio tower, grab the sniper rifle, and zoom in on lone pedestrians below.",
     "content": [
       "High above Key Lento in Mariana County, the Badger R&D Radio Tower—just southwest of Jason's starting house—is the most reliable spot to trigger Grand Theft Auto VI's terrifying 'Immortal Man' (or 'Terminator NPC') encounter, though similar spawns have also been reported near Vespucci Island and Buckskin Swamp.",
       "Climb the stairs and ladders to the upper platform to grab the SM-69 Sniper Rifle leaning against the railing (along with the nearby parachute), then scan lone pedestrians walking or standing empty-handed below—often a man in a plain light-blue t-shirt without a phone or cigarette—through your scope without firing.",
@@ -3419,16 +3520,16 @@
     ]
   },
   {
-    "id": "jasons-house-gta5-paint-colors",
-    "title": "Jason's Bedroom Paint Colors (GTA V Trio Tribute)",
-    "description": "During Chapter 1 house repairs in Key Lento, Jason's three bedroom wall colors—Tropical Green, Stormy Blue, and Pastel Peach—nod to Franklin, Michael, and Trevor from GTA V.",
+    "id": "gta5-paint-colors",
+    "title": "Bedroom Paint Colors",
+    "description": "During house repairs in Key Lento, Jason's three bedroom wall colors nod to Franklin, Michael, and Trevor.",
     "content": [
-      "Inside Jason Duval's starting stilt house in Key Lento (Mariana County), players get a missable Chapter 1 side objective to fix up the home—unlocking after 'Gone Fishing' and disappearing permanently once you start 'Coming Home' to pick Lucia up from prison.",
+      "Inside Jason Duval's starting stilt house in Key Lento, players get a missable Chapter 1 side objective to fix up the home—unlocking after 'Gone Fishing' and disappearing permanently once you start 'Coming Home' to pick Lucia up from prison.",
       "After screwing the drywall panels onto the damaged bedroom wall opposite the bed, interact with the RimmPaint latex cans beside the dresser to choose a permanent wall color. All three options mirror the signature character-wheel colors of Grand Theft Auto V's three protagonists: Tropical Green for Franklin Clinton (green), Stormy Blue for Michael De Santa (blue), and Pastel Peach for Trevor Philips (orange).",
       "Completing the optional house repairs (front steps, leaky roof, back porch railing, drywall, and painting) raises Jason and Lucia's early Relationship Level—while ignoring them lowers it—though the paint shade itself is purely cosmetic, cannot be repainted afterward, and does not affect Lucia's dialogue."
     ],
     "author": "Afroteka",
-    "date": "2026-11-27",
+    "date": "2026-11-19",
     "tags": [
       "Key Lento",
       "Mariana County",
@@ -3441,8 +3542,8 @@
     "embed": "https://www.youtube.com/shorts/_3WWr2WP4gU",
     "addedBy": "AdamStark",
     "pos": [
-      -2355,
-      -5535
+      -2352,
+      -5536
     ]
   },
   {
@@ -3490,9 +3591,9 @@
     ]
   },
   {
-    "id": "cast-away-wilson-volleyball-easter-eggs",
+    "id": "cast-away-wilson",
     "title": "Cast Away ('Wilson') Grave & Volleyballs",
-    "description": "Pay respects at Wilson's 1999 grave and interactive volleyball in Deep Roots Cemetery, then spot stray volleyballs on a Chapter 1 Shoeless Keys beach and the ocean-drifting Freedom Raft.",
+    "description": "Pay respects at Wilson's grave in Deep Roots Cemetery, then spot stray volleyballs and the Freedom Raft.",
     "content": [
       "Grand Theft Auto VI hides multiple nods to Robert Zemeckis's 2000 survival drama Cast Away and its famous volleyball companion, Wilson—starting inside Deep Roots Memorial Sanctuary in South Vice-Dale County (northeast of Hamlet and south of Vice City International Airport).",
       "1. Deep Roots Cemetery ('WILSON 1999' Grave): Follow the interior cemetery paths near the small round pond—just along the same manicured row as the Max Payne memorial headstone—to find a grass-level bronze plaque reading 'WILSON' and '1999' (referencing the year the movie was filmed and when Chuck Noland loses Wilson at sea). Resting beside the stone is a blue, white, and yellow volleyball that triggers a 'VOLLEYBALL' prompt, letting you pick it up, aim, and throw it.",
@@ -3513,8 +3614,8 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -2282,
-        -2232,
+        -2330,
+        -2276,
         "1. Deep Roots Cemetery — 'WILSON 1999' plaque & interactive volleyball (near the round pond)"
       ],
       [
@@ -3593,7 +3694,7 @@
   {
     "id": "festive-poodle",
     "title": "Festive Poodle",
-    "description": "Visit the backyard of Key Lento's waterfront Christmas House to meet and pet a poodle dressed in a red-and-white Santa outfit.",
+    "description": "Visit the backyard of Key Lento's waterfront Christmas House.",
     "content": [
       "Along the northwestern shoreline of Key Lento near the intersection of Sunset Drive and Laguna Drive—north of the Key Lento Police Station and roughly half a mile southwest of Jason's starting stilt house—stands a year-round Christmas House decked out with Santas, snowmen, candy canes, and glowing holiday lights (easiest to spot at night).",
       "Head behind the decorated house to find the Festive Poodle wandering the yard in a red-and-white holiday costume. You can study it to log one of Leonida's 23 'Other Animals,' pet and feed it treats for a Focus boost, and scan both the Christmas House and the 'Nagasaki Rudolph Tao' speedboat parked outside using WAiNK."
@@ -3659,23 +3760,23 @@
   {
     "id": "cartoon-labrador",
     "title": "Cartoon Labrador",
-    "description": "Check the trashed house-party property in southeastern Key Lento to meet a Labrador covered in marker-pen cartoon doodles.",
+    "description": "Check the trashed house-party property in southeastern Key Lento.",
     "content": [
       "In the southeastern corner of Key Lento, the aftermath of a wild house party leaves the property littered with trash, party debris, a Spiderweb Coquette, and a very patient white Labrador whose fur has been scribbled all over with black marker-pen cartoon features and doodles.",
       "Studying the pup logs 'Cartoon Labrador' under the 'Other Animals' section of the compendium, and you can also scan it with WAiNK or pet it around the yard."
     ],
-    "author": "TrophyLink",
-    "date": "2026-12-03",
+    "author": "latryckx",
+    "date": "2026-12-04",
     "tags": [
       "Key Lento",
       "Boost"
     ],
-    "source": "https://www.youtube.com/watch?v=c2an84YlIzM",
-    "embed": "https://www.youtube.com/watch?v=c2an84YlIzM",
+    "source": "https://x.com/latryckx/status/2128846633156702678",
+    "embed": "https://x.com/latryckx/status/2128846633156702678",
     "addedBy": "AdamStark",
     "pos": [
-      -1869,
-      -5342
+      -1862,
+      -5339
     ]
   },
   {
@@ -3702,7 +3803,7 @@
   {
     "id": "snowbird-raccoon",
     "title": "Snowbird Raccoon",
-    "description": "Meet an eccentric woman walking her leashed pet raccoon near Chihuahua Hotdogs in Key Lento.",
+    "description": "Meet an eccentric woman walking her leashed pet raccoon in Key Lento.",
     "content": [
       "Near the Chihuahua Hotdogs stand in Key Lento, players can stumble upon an unusual local encounter: a woman strolling down the street walking her pet raccoon on a leash.",
       "Talking to the owner opens up multiple dialogue pathways, and targeting the critter with Study registers 'Snowbird Raccoon' under the rare 'Other Animals' category in your compendium."
@@ -3716,8 +3817,8 @@
     "embed": "https://www.youtube.com/watch?v=10ZtwDK2zD0",
     "addedBy": "AdamStark",
     "pos": [
-      -2226,
-      -5773
+      -2897,
+      -6544
     ]
   },
   {
