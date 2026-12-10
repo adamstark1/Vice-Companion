@@ -344,7 +344,7 @@
     "content": [
       "In the rural town of Grayson in southwestern Lummox County, missing-pet flyers cover local walls while the abandoned Benson Rentals (Benson Real Estate) storefront along SR-45 sits locked behind occult graffiti. To begin the mystery, explore Grayson at night—listening for loud meowing around the Grayson Pay 'n' Spray, Marlin's Bait Shop, and the east Grayson shop strip near Ledford Motorcycles—and approach the black ghost cat at two of its three possible spawn spots until it vanishes (advance time or sleep between sightings if needed).",
       "After triggering two sightings, return to Grayson to find the black cat waiting outside the now-unlocked Benson Rentals office in the strip of shops north of the Pay 'n' Spray (once unlocked, you can enter day or night). Inside the candle-lit ritual room, examine the spiral notepad on the table and scan the Tattoo Magazine underneath the table with the WAiNK app to permanently unlock the 'Zombie Deer' tattoo style.",
-      "For the final step, leave Benson Rentals at night and follow the black cat south up the wooded hill off SR-73 (activating Focus helps track its trail in the dark) to a hidden clearing filled with small graves—a chilling homage to Stephen King's Pet Sematary. Approach the ring of candles surrounding the dead cat, light the only unlit candle to resurrect it, and scan the headstones with WAiNK to log 'Pet Cemetery' as one of Leonida's 35 WAiNK Curiosities."
+      "For the final step, leave Benson Rentals at night and follow the black cat south up the wooded hill off SR-73 (activating Focus helps track its trail in the dark) to a hidden clearing filled with small graves—a chilling homage to Stephen King's Pet Sematary. Approach the ring of candles surrounding the dead cat, light the only unlit candle to resurrect the cat (named Gomez), and scan the headstones with WAiNK to log 'Pet Cemetery' as one of Leonida's 35 WAiNK Curiosities."
     ],
     "author": "GatorKeys_",
     "date": "2026-11-20",
@@ -1909,8 +1909,8 @@
     "description": "Uncover the 1964 Leonida Lovebirds hideouts in Lummox County.",
     "content": [
       "Deep in the woods of northern Lummox County, Rockstar pays direct homage to outlaws Bonnie Parker and Clyde Barrow with the tragic 1964 tale of the \"Leonida Lovebirds,\" Martha Washington and Lyle McKenzie. Begin north of Moreau off Rockledge Road at the Outlaw's Cabin, where you can scan the site with the WAiNK app and read the bronze historical plaque commemorating Officers Daniel Corman (29) and Chris Deponte (34), who lost their lives there on September 4, 1964.",
-      "Because the cabin's front entrance is caved in, circle behind to the southeastern cellar stairs, climb the interior stairs back up into the main room, and search the fireplace chimney to drop Martha's unique 1922 Pistol alongside $500 in cash and the Brianna Blue (Pink) collectible card. Next, follow Rockledge Road westward toward Bonanza to locate a hidden abandoned shed harboring the couple's custom getaway muscle car, the Declasse Martha's Vamos.",
-      "Check the table behind the car to inspect their Old Scrapbook, and before climbing into the driver's seat, driving away, or registering the Vamos at a garage, be sure to pop open the trunk first—inside lies Lyle's H&L .38 Revolver, which becomes permanently missable if you take the car too early. Discovering Declasse Martha's Vamos also counts toward unlocking the \"Cataclysm\" cheat (accessible under Progress > Cheats after completing the main story)."
+      "Because the cabin's front entrance is caved in, circle behind to the southeastern cellar stairs, climb the interior stairs back up into the main room, and search the fireplace chimney to drop Martha's unique 1922 Pistol alongside $500 in cash and the Brianna Blue (Pink) collectible card. Next, follow Rockledge Road westward toward Bonanza to locate a hidden abandoned shed harboring the couple's custom getaway muscle car, the <a href=\"#/vehicles/declasse-marthas-vamos\">Declasse Martha's Vamos</a>.",
+      "Check the table behind the car to inspect their Old Scrapbook, and before climbing into the driver's seat, driving away, or registering the Vamos at a garage, be sure to pop open the trunk first—inside lies Lyle's H&L .38 Revolver, which becomes permanently missable if you take the car too early. Discovering <a href=\"#/vehicles/declasse-marthas-vamos\">Declasse Martha's Vamos</a> also counts toward unlocking the \"Cataclysm\" cheat (accessible under Progress > Cheats after completing the main story)—and marking all steps Found here automatically marks the vehicle Found too."
     ],
     "author": "rehwaldgf",
     "date": "2026-11-25",
@@ -1936,7 +1936,8 @@
         8299,
         "Step 2: Abandoned Shed (Bonanza, off Rockledge Rd) — Inspect Old Scrapbook on the table behind the car, and open the trunk for Lyle's H&L .38 Revolver before taking Declasse Martha's Vamos"
       ]
-    ]
+    ],
+    "linkedId": "declasse-marthas-vamos"
   },
   {
     "id": "righteous-slaughter-overkill-michael-jimmy",
@@ -3467,7 +3468,8 @@
       "Under Leonida's fictional 'No Paws Clause' legislation—touted in Anti-Furry Association TV PSAs and Vice City Horn articles—wearing fursuits is outlawed across the state. Starting in Chapter 3, players roaming Vice City solo at night (roughly 9:00 PM to 4:00 AM) as either Jason or Lucia can trigger a missable dynamic random encounter involving an underground furry resistance group called The Furverts.",
       "The encounter rotates dynamically across several Vice City patrol spots—including Bayside (around NE 15th St and Catalan Blvd), Miramar Drive in Crosstown (across from the Chapter 3 apartment near the Roesen Southside Mission church), and near Cipher Mall / Fleeca Field. Watch for a police helicopter spotlighting Chase, a man in an orange fox fursuit cornered by VCPD officers. Pull up immediately and select Offer Ride / Offer Help before police shoot him, or the mission is permanently lost for that playthrough.",
       "Rescuing Chase triggers an immediate 3-star wanted level. Drive to the marked parking garage (such as on Del Rio Blvd or MVP Parking) to clear the heat—or lose the cops directly—where fellow Furverts Apex and Spirit meet you. Switch into their white van while Spirit drives off in your car as a decoy (your vehicle is returned undamaged afterward), then drive carefully to their mansion compound in Peacock Estates (Gable Drive, third mansion from the end in southern Vice City—note that several online guides mistakenly list Starfish Island instead).",
-      "Inside the mansion's garage armory, Chase offers a permanent reward choice between the unique, unmodifiable Furry DW-9 combat SMG (granted by default if you don't pick) or $12,500–$20,000 in cash. Taking the SMG is recommended since cash locks the gun out permanently, and completing the mission also keeps the Peacock Estates armory open for free weapons, ammo, and body armor."
+      "Inside the mansion's garage armory, Chase offers a permanent reward choice between the unique, unmodifiable Furry DW-9 combat SMG (granted by default if you don't pick) or $12,500–$20,000 in cash. Taking the SMG is recommended since cash locks the gun out permanently, and completing the mission also keeps the Peacock Estates armory open for free weapons, ammo, and body armor.",
+      "Hidden police-radio detail: although fursuits aren't legitimately wearable in normal free roam, players who force-equip the black fursuit onto Jason via an outfit glitch or save editor and commit a robbery trigger built-in VCPD dispatch lines announcing that <a href=\"https://x.com/eurygrey/status/2131159173387722834\" target=\"_blank\" rel=\"noopener noreferrer\">\"the suspect has been identified as a furry\"</a> (spotted by @eurygrey)."
     ],
     "author": "Pirat_Nation",
     "date": "2026-11-18",
@@ -3697,7 +3699,7 @@
     "description": "Visit the backyard of Key Lento's waterfront Christmas House.",
     "content": [
       "Along the northwestern shoreline of Key Lento near the intersection of Sunset Drive and Laguna Drive—north of the Key Lento Police Station and roughly half a mile southwest of Jason's starting stilt house—stands a year-round Christmas House decked out with Santas, snowmen, candy canes, and glowing holiday lights (easiest to spot at night).",
-      "Head behind the decorated house to find the Festive Poodle wandering the yard in a red-and-white holiday costume. You can study it to log one of Leonida's 23 'Other Animals,' pet and feed it treats for a Focus boost, and scan both the Christmas House and the 'Nagasaki Rudolph Tao' speedboat parked outside using WAiNK."
+      "Head behind the decorated house to find the <a href=\"https://x.com/therachelweber/status/2127919231589339428\" target=\"_blank\" rel=\"noopener noreferrer\">Festive Poodle</a> (photo by @therachelweber) wandering the yard in a red-and-white holiday costume. You can study it to log one of Leonida's 23 'Other Animals,' pet and feed it treats for a Focus boost, and scan both the Christmas House and the 'Nagasaki Rudolph Tao' speedboat parked outside using WAiNK."
     ],
     "author": "Dragonsubmann",
     "date": "2026-12-06",
@@ -3785,7 +3787,7 @@
     "description": "Explore the Prairie Court trailer park behind McCarthy's Fresh Fruit & Veg in Port Gellhorn to encounter a pig wearing a frilly pink dress.",
     "content": [
       "In central Port Gellhorn (Kelly County) off US-9, cut past the right side of McCarthy's Fresh Fruit & Veg drive-in into the Prairie Court trailer park behind it—near the field where Wyman's abandoned '67 Transgressor car part spawns.",
-      "Tied to a free-roam random encounter, a large pig dressed up in a ruffled pink polka-dot dress wanders the yard behind the trailers. Lock on to Study it for the 'Pretty Pig' entry under Other Animals (if it isn't there at first, leave the block and loop back later)."
+      "Tied to a free-roam random encounter, a large pig dressed up in a <a href=\"https://x.com/l_raving/status/2130690443457536358\" target=\"_blank\" rel=\"noopener noreferrer\">ruffled pink polka-dot dress</a> (photos by @l_raving) wanders the yard behind the trailers. Lock on to Study it for the 'Pretty Pig' entry under Other Animals (if it isn't there at first, leave the block and loop back later)."
     ],
     "author": "TrophyLink",
     "date": "2026-12-03",
@@ -4409,6 +4411,291 @@
         -382,
         "113. Reward: Dinka Ahol Blista & $25,000 (Diablo Roofing Garage, Salton) — Unlocks automatically after scanning all 112 pieces"
       ]
+    ]
+  },
+  {
+    "id": "vcpd-vice-squad-reggie-and-don",
+    "title": "VCPD Vice Squad & 'Reggie & Don' Rooftop Stash",
+    "description": "Examine the 1986 Vice Squad display inside Tequesta Police Station, then scale the Shelby Hotel in Ocean Beach to uncover $1,000 and a Vice City Stories callback photo.",
+    "content": [
+      "Inside the lobby of the Tequesta Police Station in Vice City, a wall memorial honors the \"Legendary Vice Squad (1979–1988)\" with a Unit of the Year 1986 group photo of the six plainclothes undercover cops who pursued three-star players in GTA: Vice City. Nearby, an Honorable Achievements plaque outlines two linked cold cases: Operation Circuit Box (a rooftop bust at the Shelby Hotel) and Operation Blizzard (five years of missing evidence from the Gonzales ring).",
+      "Head to Ocean Beach at Atlantic Avenue and Indigo Street (across from Calder House) and climb the fenced, gutted Shelby Hotel facade—whose rooftop nods to Vice City's \"Treacherous Swine\" mission—up to the roof. Search the small circuit-box panel tucked behind the base of the large SHELBY sign to recover $1,000 in cash and an Old Photo labeled \"Reggie & Don, Vice Squad '82.\"",
+      "Flipping the photo reveals a secret note from Don congratulating Reggie on getting out of prison and leaving him his share of the missing Gonzales bust money—confirming Reggie was the VCPD mole and linking the duo to the two-man Vice Squad from GTA: Vice City Stories."
+    ],
+    "author": "ZacCoxTV",
+    "date": "2026-12-09",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Secret Quest",
+      "Reference",
+      "Money"
+    ],
+    "source": "https://x.com/ZacCoxTV/status/2130785395528884670",
+    "embed": "https://x.com/ZacCoxTV/status/2130785395528884670",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -1256,
+        -1432,
+        "1. Tequesta Police Station (Vice City) — Inspect the Vice Squad (1979–1988) & Operation Blizzard plaques"
+      ],
+      [
+        1755,
+        295,
+        "2. Shelby Hotel Rooftop (Atlantic Ave & Indigo St, Ocean Beach) — Open the panel behind the SHELBY sign for $1,000 & Reggie & Don photo"
+      ]
+    ]
+  },
+  {
+    "id": "delirious-farmer-cat-house",
+    "title": "Delirious Farmer & The Cat House",
+    "description": "Meet a tractor-driving widow in South Kelly County claiming her husband is inside feeding the cats—only to uncover his corpse inside her farmhouse.",
+    "content": [
+      "Along the dirt farmland of Burial Creek in South Kelly County—roughly 780 meters southwest of Leonida State Prison near US-183 and just north of the Vapid Smush! Ganado spawn—the Delirious Farmer random encounter features an elderly woman endlessly driving her tractor in circles. Approaching her during the day prompts uneasy laughter as she tells you her husband is indoors \"feeding the cats.\"",
+      "Step inside the adjacent Cat House farmhouse to uncover the grim truth: dozens of roaming felines, stacks of pet food, cat portraits on the walls, and the decomposing corpse of her husband slumped in a living-room armchair.",
+      "You can study the indoor cats for your wildlife log, loot roughly $630–$656 in cash hidden near the corner sofa/desk, raid the side greenhouse for five bags of weed ($2,250 total), and inspect the cell phone and wall photos referencing a stone-tower clue toward the Ulfsstaðr Viking Settlement."
+    ],
+    "author": "EnigmaGamingX",
+    "date": "2026-12-09",
+    "tags": [
+      "Kelly County",
+      "Horror",
+      "Money"
+    ],
+    "source": "https://x.com/EnigmaGamingX/status/2130565146527560095",
+    "embed": "https://x.com/EnigmaGamingX/status/2130565146527560095",
+    "addedBy": "AdamStark",
+    "pos": [
+      -5602,
+      1069
+    ]
+  },
+  {
+    "id": "vercetti-garden-gnome-starlet-motel",
+    "title": "Tommy Vercetti Garden Gnome (Starlet Motel)",
+    "description": "Climb onto the Starlet Motel roof east of Port Gellhorn to spot a mooning garden gnome wearing Tommy Vercetti's Hawaiian shirt pattern.",
+    "content": [
+      "Just east of Port Gellhorn along Historic Route 628 in Kelly County, use the wooden walkway bench at the Starlet Motel to hop onto the metal awning roof. Resting atop the white Legion air-conditioning unit—and mooning three yellow rubber ducks—sits a classic red-hatted garden gnome.",
+      "Zoom in on its pulled-down shorts to see the unmistakable teal palm-tree motif from Tommy Vercetti's signature Hawaiian shirt in GTA: Vice City (if you want the actual wearable outfit, check our <a href=\"#/easter-eggs/tommy-vercetti-outfit-portal\">Tommy Vercetti's Outfit Portal</a> guide). Note also—as <a href=\"https://x.com/Buckacherz/status/2130698106081788327\" target=\"_blank\" rel=\"noopener noreferrer\">@Buckacherz pointed out</a>—that the figurine itself reuses the exact bare-bottom mooning gnome model that appeared 14 times in GTA V, retextured with Vice City's iconic print."
+    ],
+    "author": "saukko505",
+    "date": "2026-12-09",
+    "tags": [
+      "Kelly County",
+      "Port Gellhorn",
+      "Reference",
+      "GTA V"
+    ],
+    "source": "https://x.com/saukko505/status/2130697447450038731",
+    "embed": "https://x.com/saukko505/status/2130697447450038731",
+    "addedBy": "AdamStark",
+    "pos": [
+      -5344,
+      3527
+    ]
+  },
+  {
+    "id": "halifax-shelmerdine-serial-killer-lockup",
+    "title": "Benedict Halifax (Bennet Durrell) & The Shelmerdine Cold Case",
+    "description": "Uncover Liberty Tree murder clippings and stolen-identity evidence inside Benedict Halifax's Ambrosia lockup proving he is wanted fugitive Bennet Durrell.",
+    "content": [
+      "After finishing the Chapter 3 storyline \"Dubious Provenance\"—where Lucia spots credit cards in Benedict Halifax's possessions under the aliases Andrew Donaldson, Buck Carver, and Lewis Cooper—you gain access to his Store 'n' Bolt storage unit in northern Ambrosia.",
+      "Pinned to the back wall inside are four Liberty Tree newspaper clippings about the unsolved murder of 19-year-old Harold Shelmerdine in Liberty State's Carraways, killed after driving off with his family's vintage purple-flamed Vapid '32 Hustler alongside a \"loud-mouthed\" lodger named Bennet Durrell. Follow-up clippings link Durrell to identity fraud under the exact three aliases found on Halifax's cards, while a separate Leonida Journal phone article ties the Buck Carver alias to the disappearance of Vinewood heiress Raquel Dinsdale.",
+      "Inside the lockup itself sit the murdered Shelmerdine heir's vintage '32 Hustler, cash and jewelry, counterfeit stamping gear, and a Kraff/Epsilon-robed stone bust bearing Francis Sinclair's facial birthmark."
+    ],
+    "author": "therealbuni",
+    "date": "2026-12-08",
+    "tags": [
+      "Ambrosia",
+      "Kelly County",
+      "Horror",
+      "Reference",
+      "Missable"
+    ],
+    "source": "https://x.com/therealbuni/status/2130354727158157532",
+    "embed": "https://x.com/therealbuni/status/2130354727158157532",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2919,
+      4215
+    ]
+  },
+  {
+    "id": "frontier-golf-hidden-mickey-pans",
+    "title": "Hidden Mickey Frying Pans (Frontier Adventure Golf)",
+    "description": "Look above the doorway of Ole Pa's shack at Frontier Adventure Golf in Waning Sands for three frying pans hung in a classic Hidden Mickey silhouette.",
+    "content": [
+      "While visiting Frontier Adventure Golf along Valentine Drive in southern Waning Sands (Leonard County)—the same Wild West miniature golf course that hosts <a href=\"#/easter-eggs/tiny-arthur-morgan-chihuahua\">Tiny Arthur Morgan Riding a Chihuahua</a>—check the rustic wooden facade of the Ole Pa's shack on the course.",
+      "Mounted side by side right above the front door are two smaller skillets flanking one larger cast-iron pan, unmistakably arranged into Disney's classic three-circle \"Hidden Mickey\" silhouette."
+    ],
+    "author": "A46678078",
+    "date": "2026-12-09",
+    "tags": [
+      "Waning Sands",
+      "Leonard County",
+      "Reference"
+    ],
+    "source": "https://x.com/A46678078/status/2130539670127956461",
+    "embed": "https://x.com/A46678078/status/2130539670127956461",
+    "addedBy": "AdamStark",
+    "pos": [
+      -272,
+      3738
+    ]
+  },
+  {
+    "id": "patriot-cat",
+    "title": "Patriot Cat",
+    "description": "Visit the blue patriotic house at Tidewater Dr and Tallaloko Lake Rd in eastern Lummox County to study a rare cat dyed in Stars and Stripes.",
+    "content": [
+      "In southern East Lummox County near Lake Tallaloko and the M7 Weed Grow operation, stop by the blue, flag-decked house at the corner of Tidewater Drive and Tallaloko Lake Road. Sitting outside between two American flags—amid dozens of neighborhood cats—is the Patriot Cat, a feline dyed head-to-toe in red, white, and blue stars and stripes.",
+      "Target it with Study to log one of the rare 'Other Animals' entries in your wildlife compendium, pet it for a Focus boost, and check the wooden cat-tree platform in the backyard for the Ratface (Purple) comic card. Watch out for the neighboring gray house next door, which is packed with aggressive dogs."
+    ],
+    "author": "pony_tsukino",
+    "date": "2026-12-10",
+    "tags": [
+      "Lummox County",
+      "Boost"
+    ],
+    "source": "https://x.com/pony_tsukino/status/2130979188870119703",
+    "embed": "https://x.com/pony_tsukino/status/2130979188870119703",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1145,
+      7148
+    ]
+  },
+  {
+    "id": "bobcat-beach-tank-combat-knife",
+    "title": "Beached Tank & Soldier's Combat Knife",
+    "description": "Visit the west shoreline between Bobcat Bight and Bobcat Key at low tide to pry open a rusted tank hatch and claim the unique Soldier's Combat Knife.",
+    "content": [
+      "Along the sandy western coastline between Bobcat Bight and Bobcat Key in Mariana County, the rusted hull of an abandoned military tank lies half-buried in the surf. If high tide covers the turret, pass time or return at low tide so the top hatch sits exposed above the waterline.",
+      "Climb onto the corroded turret, open the hatch prompt, and pull out the unique gold-icon Soldier's Combat Knife—a weathered, unmodifiable melee blade that permanently unlocks in your arsenal for both Jason and Lucia."
+    ],
+    "author": "DiegoPalmaX",
+    "date": "2026-12-07",
+    "tags": [
+      "Mariana County",
+      "Weapon",
+      "Secret Quest"
+    ],
+    "source": "https://x.com/DiegoPalmaX/status/2130058211260858495",
+    "embed": "https://x.com/DiegoPalmaX/status/2130058211260858495",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6642,
+      -1697
+    ]
+  },
+  {
+    "id": "hamlet-backyard-wrestler-gentrifier",
+    "title": "The Backyard Wrestler ('The Gentrifier')",
+    "description": "Provoke Deadly Duval inside his Hamlet backyard trailer to fight him in a makeshift B.A.M. ring and loot his secret Luchador Wrestling Mask.",
+    "content": [
+      "Behind a white-and-green house on Grisette Avenue in western Hamlet (Vice-Dale County)—next to a Backyard American Mania (B.A.M.) ring and an LCC Midnight Sun Avarus—stands the parked trailer of independent wrestler Deadly Duval, also known as \"The Gentrifier.\" Eat protein or top up stamina before starting, and keep a backup save handy.",
+      "Knock on the trailer door, then pelt the trailer with empty bottles or trash lying around the yard and knock again to lure him out into a QTE ring match. Dodge his top-rope Swanton dive and climb the turnbuckle to finish him, then step inside his trailer to claim his wearable Luchador Wrestling Mask, cash, sunglasses, a Tattoo Magazine, and a Chico Bonez card on the bleachers."
+    ],
+    "author": "mistereben1",
+    "date": "2026-12-07",
+    "tags": [
+      "Hamlet",
+      "Vice-Dale County",
+      "Secret Quest",
+      "Clothing",
+      "Missable"
+    ],
+    "source": "https://x.com/mistereben1/status/2129928250961117514",
+    "embed": "https://x.com/mistereben1/status/2129928250961117514",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2831,
+      -3347
+    ]
+  },
+  {
+    "id": "drunk-jimmy-speargun-key-lento",
+    "title": "Drunk Jimmy & The Arras Bullhead Speargun",
+    "description": "Haggle Drunk Jimmy down to $5 outside Key Lento bars between 2:00 AM and 4:00 AM to permanently claim the Arras Bullhead Speargun and his Captain's Hat.",
+    "content": [
+      "Roam outside Key Lento's local waterfront bars—most reliably outside The Cheeky Mutineer southwest of Jason's stilt house, or alternatively at The Rusty Anchor and La Medusa—between 2:00 AM and 4:00 AM to trigger a secret encounter with an intoxicated old sailor named Drunk Jimmy.",
+      "When Jimmy aims a speargun at you and demands all your cash, hit Decline so he drops his demand to just $5. Pay the $5 (or decline again) and shadow him as he stumbles away to relieve himself and sets the weapon down—grab it immediately to permanently unlock the silent underwater-and-land Arras Bullhead Speargun, then follow him down to the dock where he passes out to steal his wearable Captain's Hat."
+    ],
+    "author": "mistereben1",
+    "date": "2026-12-07",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "Secret Quest",
+      "Weapon",
+      "Clothing"
+    ],
+    "source": "https://x.com/mistereben1/status/2129928250961117514",
+    "embed": "https://x.com/mistereben1/status/2129928250961117514",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2530,
+        -5718,
+        "Primary Spawn: Outside The Cheeky Mutineer (Key Lento) — 2:00–4:00 AM"
+      ],
+      [
+        -2245,
+        -5265,
+        "Alternate Spawn: Outside The Rusty Anchor (Key Lento) — 2:00–4:00 AM"
+      ],
+      [
+        -3312,
+        -6597,
+        "Alternate Spawn: Outside La Medusa (Key Lento) — 2:00–4:00 AM"
+      ]
+    ]
+  },
+  {
+    "id": "secret-tourist-camera-inventory",
+    "title": "Secret Permanent Tourist Camera",
+    "description": "Knock a camera out of a tourist or wildlife photographer's hands.",
+    "content": [
+      "Unlike the phone camera and Photo Studio, a physical system camera never goes on sale in stores—but you can take one off an NPC. Head to the water's edge outside the Grassrivers Visitor Center in Mariana County, where a male photographer NPC regularly spawns snapping photos of the bay (other tourist spots work too).",
+      "Shoulder-check him into the water or carefully shoot the camera straight out of his hands rather than killing him outright, then walk over the dropped item. It permanently equips into your gadget slot alongside the flashlight, fishing rod, and binoculars—surviving sleeps, RydeMe fast travel, and reloads—giving you a wider-FOV zoom viewfinder that still triggers WAiNK wildlife scans."
+    ],
+    "author": "GTAVI_Rodion",
+    "date": "2026-12-10",
+    "tags": [
+      "Grassrivers",
+      "Mariana County"
+    ],
+    "source": "https://x.com/GTAVI_Rodion/status/2131153653386166636",
+    "embed": "https://x.com/GTAVI_Rodion/status/2131153653386166636",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2630,
+      -4743
+    ]
+  },
+  {
+    "id": "back-to-the-future-flx-pwrd-blista",
+    "linkedId": "dinka-flx-pwrd-blista",
+    "title": "Back to the Future 'FLX PWRD' Dinka Blista",
+    "description": "Follow the Flamingo Park driveway past the fountain in Ocean Beach to find a silver '85 Dinka Blista with a Back to the Future 'FLX PWRD' plate.",
+    "content": [
+      "Inside Ocean Beach's Flamingo Park in Vice Beach, follow the driveway leading past the central fountain up to a residential garage to spot a silver '85 Dinka Blista bearing a custom \"FLX PWRD\" license plate—a clean nod to Doc Brown's Flux Capacitor and the DeLorean time machine in Back to the Future.",
+      "This is a special Reference vehicle rather than an official Standout Set car, and registering or respraying it at a mod shop swaps out the custom plate for a standard one. Keep it unregistered in a personal garage if you want to preserve the tag. Linked to the <a href=\"#/vehicles/dinka-flx-pwrd-blista\">'85 Dinka Blista (FLX PWRD)</a> vehicle entry—marking Found on either page updates both."
+    ],
+    "author": "yt_haydz",
+    "date": "2026-12-10",
+    "tags": [
+      "Vice Beach",
+      "Movie",
+      "Reference",
+      "Vehicle"
+    ],
+    "source": "https://www.instagram.com/reel/DgxJ375yTJb/",
+    "addedBy": "AdamStark",
+    "pos": [
+      1522,
+      886
     ]
   }
 ]
