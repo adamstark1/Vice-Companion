@@ -347,11 +347,6 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -5984,
-        -170,
-        "Wyman's Scrapyard (Restored Car Reward)"
-      ],
-      [
         -6510,
         3761,
         "Part 1/3 — Tanglewood Ln trailer park (WAiNK scan)"
@@ -365,6 +360,11 @@
         -6430,
         2706,
         "Part 3/3 — Southern Port Gellhorn wooden hut (WAiNK scan)"
+      ],
+      [
+        -5984,
+        -170,
+        "Wyman's Scrapyard (Restored Car Reward)"
       ]
     ],
     "image": "images/vehicles/sirius-axanthic-transgressor.jpg"
@@ -1411,12 +1411,13 @@
   },
   {
     "id": "declasse-marthas-vamos",
+    "linkedId": "bonnie-and-clyde-martha-lyle",
     "title": "Declasse Martha's Vamos",
     "description": "Rusted '74 Declasse Vamos once driven by outlaws Martha and Lyle, hidden in an abandoned shed in Bonanza.",
     "content": [
-      "Tucked inside a weathered shed in northern Bonanza, Martha's Vamos is a battle-scarred '74 Declasse Vamos tied to the backstory of outlaws Martha and Lyle.",
+      "Tucked inside a weathered shed in northern Bonanza, Martha's Vamos is a battle-scarred '74 Declasse Vamos tied to the <a href=\"#/easter-eggs/bonnie-and-clyde-martha-lyle\">Bonnie &amp; Clyde (Martha Washington &amp; Lyle McKenzie)</a> Easter Egg. Before driving it away or registering it, pop open the trunk first to grab Lyle's missable H&amp;L .38 Revolver and check the Old Scrapbook on the table behind it.",
       "Despite its rusted patina, it packs solid muscle pace and has no tracker, registering for $1,800 at Whisler Motorsport or selling for $1,510.",
-      "It respawns cleanly every 1–2 in-game days."
+      "It respawns cleanly every 1–2 in-game days. Linked to the <a href=\"#/easter-eggs/bonnie-and-clyde-martha-lyle\">Bonnie &amp; Clyde (Martha Washington &amp; Lyle McKenzie)</a> Easter Egg entry—marking Found on the vehicle automatically syncs both."
     ],
     "class": "Muscle",
     "standoutSet": "Ripped and Shredded",
@@ -7978,7 +7979,7 @@
   {
     "id": "lapwing-pussycat-mammatus",
     "title": "Lapwing Pussycat Mammatus",
-    "description": "Parked inside an unguarded hangar at the Grassrivers airstrip south of Hamlet. Taxi the custom Lapwing Pussycat Mammatus out onto the strip.",
+    "description": "Parked inside an unguarded hangar at the Grassrivers airstrip south of Hamlet.",
     "content": [
       "Parked inside an unguarded hangar at the Grassrivers airstrip south of Hamlet. Taxi the custom Lapwing Pussycat Mammatus out onto the strip, giving the Lapwing Mammatus a distinctive Girlypop makeover.",
       "There is no security on-site; if the plane is missing, make a quick manual save and reload to trigger the spawn. Counts toward the Girlypop Standout set as a bespoke Lapwing Mammatus variant.",
@@ -10206,5 +10207,42 @@
     ],
     "image": "images/vehicles/grotti-preziosa-cheetah.jpg",
     "tracker": "Advanced"
+  },
+  {
+    "id": "dinka-flx-pwrd-blista",
+    "linkedId": "back-to-the-future-flx-pwrd-blista",
+    "title": "’85 Dinka Blista (FLX PWRD)",
+    "description": "Silver '85 Dinka Blista sporting a custom 'FLX PWRD' Back to the Future license plate inside a Flamingo Park garage in Ocean Beach.",
+    "content": [
+      "Follow the driveway past the fountain at Flamingo Park in Ocean Beach to find this silver '85 Dinka Blista parked inside a residential garage with a custom 'FLX PWRD' vanity plate—a clear nod to Doc Brown's Flux Capacitor and the DeLorean time machine from Back to the Future.",
+      "It spawns without a tracker and posts 4.5 Speed and 4.7 Acceleration, bringing roughly $825 at a chop shop or $2,750 to register starting in Chapter 2. Important: registering or respraying it swaps out the 'FLX PWRD' tag for a standard plate, so park it unregistered in a personal garage if you want to preserve the Easter Egg.",
+      "Linked to the <a href=\"#/easter-eggs/back-to-the-future-flx-pwrd-blista\">Back to the Future 'FLX PWRD' Blista</a> Easter Egg entry—marking Found on either page automatically updates both."
+    ],
+    "class": "Coupes",
+    "sellPrice": 825,
+    "registerCost": 2750,
+    "tracker": "None",
+    "respawns": "Yes (until registered)",
+    "seats": 2,
+    "stats": {
+      "speed": 4.5,
+      "acceleration": 4.7,
+      "asphalt": 3.8,
+      "offroad": 4.2,
+      "strength": 3
+    },
+    "date": "2026-12-11",
+    "tags": [
+      "Ocean Beach",
+      "Vice Beach",
+      "Coupes",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      1522,
+      886
+    ],
+    "image": "images/vehicles/dinka-flx-pwrd-blista.jpg"
   }
 ]
