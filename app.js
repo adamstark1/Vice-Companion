@@ -57,7 +57,11 @@ const PROF_INIT_SIZE = 3;
 const data = {}, markers = {}, overviewMarkers = {};
 const state = { letter: '', q: '', limit: PAGE_SIZE, vehLimit: VEH_PAGE_SIZE, profLimit: PROF_INIT_SIZE, vehProfLimit: VEH_PAGE_SIZE, subSteps: false, mapCats: new Set(Object.keys(CATS)), showFound: loadShowFound(), returnId: '', vehQ: '', vehClass: '', vehSort: 'date', vehReturnId: '' };
 const vehTileCache = new Map();
-let map, pinsLayer, focusLayer, activeClusters = [], revealObserver;
+let map, pinsLayer, focusLayer, activeClusters = [], builtPinLayers = [], mountedPinSet = new Set(), revealObserver;
+let dayTileLayer = null, nightTileLayer = null, activeTileLayer = null;
+let mapThemeTimer = 0, mapThemeRevealTimer = 0, mapThemeLoadTarget = null, mapThemeLoadHandler = null, mapThemeListening = false;
+const mapThemeMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+const mapReducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
 let activeThreadId = '';
 let activeThreadCat = '';
@@ -436,13 +440,13 @@ function updateNavProfile() {
   }
 }
 
-function refreshFoundUI() {
+function refreshFoundUI(changedIds = null) {
   saveLocalFound();
   if (data['easter-eggs']) {
     renderPosts();
     renderVehicles();
     renderHome();
-    updateMapPins();
+    updateMapPins(changedIds);
     renderProfile();
     if (activeThreadId) syncThreadFoundUI(activeThreadId, activeThreadCat);
   }
@@ -450,7 +454,8 @@ function refreshFoundUI() {
 
 function toggleFound(id, isChecked) {
   if (!VALID_ID_RE.test(id)) return;
-  for (const targetId of getLinkedIds(id)) {
+  const linked = getLinkedIds(id);
+  for (const targetId of linked) {
     if (!VALID_ID_RE.test(targetId)) continue;
     if (isChecked) {
       foundSet.add(targetId);
@@ -460,7 +465,7 @@ function toggleFound(id, isChecked) {
       delete subFoundMap[targetId];
     }
   }
-  refreshFoundUI();
+  refreshFoundUI(linked);
   syncCloudFound();
 }
 
@@ -507,7 +512,7 @@ function toggleSubFound(id, idx, isChecked) {
       if (subFoundMap[id].size === 0) delete subFoundMap[id];
     }
   }
-  refreshFoundUI();
+  refreshFoundUI(getLinkedIds(id));
   syncCloudFound();
 }
 
@@ -760,7 +765,7 @@ function initScrollAnimations() {
           revealObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+    }, { threshold: 0.22, rootMargin: '0px 0px -12% 0px' });
   }
   document.querySelectorAll('#p-home .reveal:not(.in)').forEach(el => revealObserver.observe(el));
 }
@@ -803,7 +808,7 @@ function vehicleCard(v, extraClass = '', delay = 0) {
   return `<a class="${cls}" href="#/vehicles/${v.id}" data-id="${v.id}"${style}>
     <div class="veh-media">
       <div class="veh-ph">${VEH_PH_SVG}<span class="veh-ph-cls">${v.class || 'Vehicle'}</span></div>
-      ${imgSrc ? `<img src="${imgSrc}"${fbAttr} alt="${v.title}" referrerpolicy="no-referrer" ${onErr}>` : ''}
+      ${imgSrc ? `<img src="${imgSrc}"${fbAttr} alt="${v.title}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="if(this.previousElementSibling)this.previousElementSibling.remove()" ${onErr}>` : ''}
     </div>
     <div class="veh-top">${buildVehTopBadges(v)}</div>
     <div class="veh-overlay">
@@ -974,8 +979,12 @@ function getFilteredVehicles() {
 
 function syncVehTileNode(el, v) {
   el.classList.toggle('is-found', Boolean(v.id && foundSet.has(v.id)));
-  const top = el.querySelector('.veh-top');
-  if (top) top.innerHTML = buildVehTopBadges(v);
+  const badgesHtml = buildVehTopBadges(v);
+  if (el._badgesHtml !== badgesHtml) {
+    el._badgesHtml = badgesHtml;
+    const top = el.querySelector('.veh-top');
+    if (top) top.innerHTML = badgesHtml;
+  }
 }
 
 function getOrCreateVehTile(gridId, v) {
@@ -988,7 +997,10 @@ function getOrCreateVehTile(gridId, v) {
   const tpl = document.createElement('template');
   tpl.innerHTML = vehicleCard(v);
   el = tpl.content ? tpl.content.firstElementChild : tpl.firstElementChild;
-  if (el && v.id) vehTileCache.set(cacheKey, el);
+  if (el && v.id) {
+    el._badgesHtml = buildVehTopBadges(v);
+    vehTileCache.set(cacheKey, el);
+  }
   return el;
 }
 
@@ -1183,19 +1195,19 @@ function renderHome() {
       <h2>Recently Added Easter Eggs</h2>
       <a href="#/easter-eggs">All Easter Eggs →</a>
     </div>
-    <div class="posts recent-posts">${recentEE.map((i, idx) => post(i, 'reveal', idx * 0.08)).join('')}</div>
+    <div class="posts recent-posts">${recentEE.map((i, idx) => post(i, 'reveal', idx * 0.16)).join('')}</div>
 
     <div class="recent-head reveal" style="--c:${CATS.vehicles.color}">
       <h2>Recently Added Vehicles</h2>
       <a href="#/vehicles">All Vehicles →</a>
     </div>
-    <div class="${recentVehicles.length ? 'veh-grid' : 'grid'}">${recentVehicles.length ? recentVehicles.map((i, idx) => vehicleCard(i, 'reveal', idx * 0.08)).join('') : soonCard('vehicles')}</div>
+    <div class="${recentVehicles.length ? 'veh-grid' : 'grid'}">${recentVehicles.length ? recentVehicles.map((i, idx) => vehicleCard(i, 'reveal', idx * 0.16)).join('') : soonCard('vehicles')}</div>
 
     <div class="recent-head reveal" style="--c:${CATS.outfits.color}">
       <h2>Recently Added Outfits</h2>
       <a href="#/outfits">All Outfits →</a>
     </div>
-    <div class="grid">${recentOutfits.length ? recentOutfits.map((i, idx) => card('outfits', i, 'reveal', idx * 0.08)).join('') : soonCard('outfits')}</div>
+    <div class="grid">${recentOutfits.length ? recentOutfits.map((i, idx) => card('outfits', i, 'reveal', idx * 0.16)).join('') : soonCard('outfits')}</div>
   `;
   initScrollAnimations();
 }
@@ -1750,10 +1762,10 @@ function buildPinIcon(k, id, stepNum = 0, idx = -1, totalPts = 1) {
   const isPartial = canTrack && idx < 0 && !fullFound && totalPts > 1 && getSubFoundCount(id) > 0;
   const color = ptFound ? FOUND_COLOR : CATS[k].color;
   const cls = ptFound ? 'pin pin-found' : isPartial ? 'pin pin-partial' : 'pin';
-  const numBadge = stepNum > 0 ? `<b class="pin-num" style="--c:${color}">${stepNum}</b>` : '';
+  const numAttr = stepNum > 0 ? ` data-n="${stepNum}" style="background:${color};--c:${color}"` : ` style="background:${color}"`;
   return L.divIcon({
     className: cls,
-    html: `<i style="background:${color}"></i>${numBadge}`,
+    html: `<i${numAttr}></i>`,
     iconSize: [18, 18],
     iconAnchor: [9, 9],
     popupAnchor: [0, -11]
@@ -1835,7 +1847,7 @@ function buildPopupItemHtml(entry, compact = false) {
     const onErr = fbAttr
       ? 'onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.parentElement.remove()}"'
       : 'onerror="this.parentElement.remove()"';
-    vehMediaHtml = `<div class="pop-veh-media"><img src="${imgSrc}"${fbAttr} alt="${i.title}" referrerpolicy="no-referrer" ${onErr}></div>`;
+    vehMediaHtml = `<div class="pop-veh-media is-loading"><span class="pop-veh-spin" aria-hidden="true"></span><img src="${imgSrc}"${fbAttr} alt="${i.title}" decoding="async" referrerpolicy="no-referrer" onload="if(this.parentElement)this.parentElement.classList.remove('is-loading')" ${onErr}></div>`;
   }
   const wrapCls = compact ? 'pop-multi-item' : 'pop-card';
   return `<div class="${wrapCls}" style="--c:${accent}">
@@ -1863,21 +1875,26 @@ function buildClusterPopup(entries) {
   </div>`;
 }
 
-function updateMarkerVisual(m, icon, popupHtml) {
+function updateMarkerVisual(m, icon, popupFactory) {
   const mapEl = $('#p-map');
   const mapVisible = Boolean(map && !(mapEl && mapEl.hidden));
   const wasOpen = mapVisible && m.isPopupOpen();
   m.setIcon(icon);
-  m.setPopupContent(popupHtml);
-  if (!mapVisible && m.isPopupOpen() && typeof m.closePopup === 'function') m.closePopup();
-  if (wasOpen && !m.isPopupOpen()) m.openPopup();
+  if (wasOpen) {
+    m.setPopupContent(typeof popupFactory === 'function' ? popupFactory() : popupFactory);
+    if (!m.isPopupOpen()) m.openPopup();
+  } else if (!mapVisible && m.isPopupOpen() && typeof m.closePopup === 'function') {
+    m.closePopup();
+  }
 }
 
-function updateMapPins() {
+function updateMapPins(changedIds = null) {
   if (!map) return;
+  const filterSet = Array.isArray(changedIds) && changedIds.length ? new Set(changedIds) : null;
   TRACKABLE_CATS.forEach(k => {
     if (!data[k]) return;
     data[k].filter(hasPos).forEach(i => {
+      if (filterSet && !filterSet.has(i.id)) return;
       const key = `${k}:${i.id}`;
       const pts = getPoints(i.pos);
       const ov = overviewMarkers[key];
@@ -1885,7 +1902,7 @@ function updateMapPins() {
         updateMarkerVisual(
           ov,
           buildPinIcon(k, i.id, 0, -1, pts.length),
-          buildPinPopup(k, i, pts[0], 0, pts.length, true)
+          () => buildPinPopup(k, i, pts[0], 0, pts.length, true)
         );
       }
       const itemMarkers = markers[key];
@@ -1895,17 +1912,96 @@ function updateMapPins() {
         updateMarkerVisual(
           m,
           buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
-          buildPinPopup(k, i, pts[idx], idx, pts.length, false)
+          () => buildPinPopup(k, i, pts[idx], idx, pts.length, false)
         );
       });
     });
   });
   activeClusters.forEach(cm => {
-    updateMarkerVisual(cm.marker, buildSplitPinIcon(cm.entries), buildClusterPopup(cm.entries));
+    if (filterSet && !cm.entries.some(e => e.item && filterSet.has(e.item.id))) return;
+    updateMarkerVisual(cm.marker, buildSplitPinIcon(cm.entries), () => buildClusterPopup(cm.entries));
   });
 }
 
-function createLeonidaTileLayer() {
+function remapNightTileCanvas(img, canvas) {
+  const w = img.naturalWidth || 128;
+  const h = img.naturalHeight || 128;
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0, w, h);
+  let imgData;
+  try {
+    imgData = ctx.getImageData(0, 0, w, h);
+  } catch {
+    return;
+  }
+  const d = imgData.data;
+  for (let i = 0, len = d.length; i < len; i += 4) {
+    const r0 = d[i] / 255;
+    const g0 = d[i + 1] / 255;
+    const b0 = d[i + 2] / 255;
+    const mx = r0 > g0 ? (r0 > b0 ? r0 : b0) : (g0 > b0 ? g0 : b0);
+    const mn = r0 < g0 ? (r0 < b0 ? r0 : b0) : (g0 < b0 ? g0 : b0);
+    const diff = mx - mn;
+    const sat = mx > 1e-5 ? diff / mx : 0;
+    const lum = 0.2126 * r0 + 0.7152 * g0 + 0.0722 * b0;
+
+    let hue = 0;
+    if (diff > 1e-5) {
+      if (mx === r0) hue = ((g0 - b0) / diff) % 6;
+      else if (mx === g0) hue = (b0 - r0) / diff + 2;
+      else hue = (r0 - g0) / diff + 4;
+      hue *= 60;
+      if (hue < 0) hue += 360;
+    }
+
+    const waterW = (hue >= 165 && hue <= 235 && sat > 0.20)
+      ? Math.min(1, (sat - 0.20) / 0.18) : 0;
+
+    let landShade = (lum - 0.30) / 0.50;
+    if (landShade < 0) landShade = 0;
+    else if (landShade > 1) landShade = 1;
+    let br = 0.082 + landShade * 0.078;
+    let bg = 0.112 + landShade * 0.098;
+    let bb = 0.172 + landShade * 0.128;
+
+    if (waterW > 0) {
+      let depth = (lum - 0.39) / 0.19;
+      if (depth < 0) depth = 0;
+      else if (depth > 1) depth = 1;
+      const wr = 0.014 + depth * 0.068;
+      const wg = 0.042 + depth * 0.135;
+      const wb = 0.098 + depth * 0.235;
+      br = br * (1 - waterW) + wr * waterW;
+      bg = bg * (1 - waterW) + wg * waterW;
+      bb = bb * (1 - waterW) + wb * waterW;
+    }
+
+    if (lum > 0.72 && waterW < 0.5) {
+      const isSand = hue >= 25 && hue <= 68 && sat > 0.23 && lum < 0.78;
+      if (!isSand) {
+        let roadRaw = (lum - 0.72) / 0.14;
+        if (roadRaw > 1) roadRaw = 1;
+        const satMask = 1 - Math.max(0, (sat - 0.22) * 2.5);
+        let rw = roadRaw * (satMask > 0 ? satMask : 0);
+        if (rw > 1) rw = 1;
+        rw *= (1 - waterW);
+        br = br * (1 - rw) + 0.44 * rw;
+        bg = bg * (1 - rw) + 0.53 * rw;
+        bb = bb * (1 - rw) + 0.66 * rw;
+      }
+    }
+
+    d[i] = Math.round(br * 255);
+    d[i + 1] = Math.round(bg * 255);
+    d[i + 2] = Math.round(bb * 255);
+  }
+  ctx.putImageData(imgData, 0, 0);
+}
+
+function createLeonidaTileLayer(mode = 'day') {
+  const isNight = mode === 'night';
   const LeonidaTiles = L.TileLayer.extend({
     getTileUrl(coords) {
       const tz = coords.z + 1;
@@ -1920,7 +2016,42 @@ function createLeonidaTileLayer() {
         setTimeout(() => done(null, empty), 0);
         return empty;
       }
-      return L.TileLayer.prototype.createTile.call(this, coords, done);
+      if (!isNight) return L.TileLayer.prototype.createTile.call(this, coords, done);
+
+      const canvas = document.createElement('canvas');
+      canvas.width = 128;
+      canvas.height = 128;
+      canvas._vcAborted = false;
+      const baseSrc = this.getTileUrl(coords);
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.decoding = 'async';
+      let tries = 0;
+
+      img.onload = () => {
+        if (canvas._vcAborted) return;
+        remapNightTileCanvas(img, canvas);
+        done(null, canvas);
+      };
+      img.onerror = () => {
+        if (canvas._vcAborted) return;
+        if (tries >= 3) {
+          done(new Error('Tile load failed'), canvas);
+          return;
+        }
+        const curTry = tries++;
+        const delay = curTry === 0 ? 350 : curTry === 1 ? 1000 : 2200;
+        setTimeout(() => {
+          if (canvas._vcAborted) return;
+          if (curTry === 2) {
+            img.src = baseSrc.replace('https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/', 'https://raw.githubusercontent.com/rolux/gtadb.org/main/');
+          } else {
+            img.src = `${baseSrc}${baseSrc.includes('?') ? '&' : '?'}r=${curTry + 1}`;
+          }
+        }, delay);
+      };
+      img.src = baseSrc;
+      return canvas;
     }
   });
 
@@ -1931,37 +2062,188 @@ function createLeonidaTileLayer() {
     maxNativeZoom: 5,
     noWrap: true,
     keepBuffer: 2,
-    updateWhenZooming: false
+    updateWhenZooming: false,
+    crossOrigin: 'anonymous'
   });
 
-  layer.on('tileerror', e => {
-    const tile = e.tile;
-    if (!tile || !tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
-    const tries = Number(tile.dataset.retry || 0);
-    if (tries >= 3) return;
-    tile.dataset.retry = String(tries + 1);
-    const baseSrc = tile.dataset.origSrc || tile.src;
-    tile.dataset.origSrc = baseSrc;
-    const delay = tries === 0 ? 350 : tries === 1 ? 1000 : 2200;
-    setTimeout(() => {
-      if (!tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
-      tile.src = tries === 2
-        ? baseSrc.replace('https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/', 'https://raw.githubusercontent.com/rolux/gtadb.org/main/')
-        : `${baseSrc}${baseSrc.includes('?') ? '&' : '?'}r=${tries + 1}`;
-    }, delay);
-  });
+  if (isNight) {
+    layer.on('tileunload', e => {
+      if (e.tile) e.tile._vcAborted = true;
+    });
+  } else {
+    layer.on('tileerror', e => {
+      const tile = e.tile;
+      if (!tile || !tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
+      const tries = Number(tile.dataset.retry || 0);
+      if (tries >= 3) return;
+      tile.dataset.retry = String(tries + 1);
+      const baseSrc = tile.dataset.origSrc || tile.src;
+      tile.dataset.origSrc = baseSrc;
+      const delay = tries === 0 ? 350 : tries === 1 ? 1000 : 2200;
+      setTimeout(() => {
+        if (!tile.isConnected || !tile.src || tile.src.startsWith('data:')) return;
+        if (tries === 2) {
+          tile.src = baseSrc.replace('https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/', 'https://raw.githubusercontent.com/rolux/gtadb.org/main/');
+        } else {
+          tile.src = `${baseSrc}${baseSrc.includes('?') ? '&' : '?'}r=${tries + 1}`;
+        }
+      }, delay);
+    });
+  }
 
   return layer;
 }
 
-const SAME_SPOT_UNITS_SQ = 20 * 20;
+const isDarkMap = () => Boolean(mapThemeMq && mapThemeMq.matches);
+
+function clearMapThemeTransition() {
+  if (mapThemeTimer) { clearTimeout(mapThemeTimer); mapThemeTimer = 0; }
+  if (mapThemeRevealTimer) { clearTimeout(mapThemeRevealTimer); mapThemeRevealTimer = 0; }
+  if (mapThemeLoadTarget && mapThemeLoadHandler) {
+    mapThemeLoadTarget.off('load', mapThemeLoadHandler);
+  }
+  mapThemeLoadTarget = null;
+  mapThemeLoadHandler = null;
+}
+
+function getTileLayerForTheme(dark) {
+  if (dark) {
+    if (!nightTileLayer) nightTileLayer = createLeonidaTileLayer('night');
+    return nightTileLayer;
+  }
+  if (!dayTileLayer) dayTileLayer = createLeonidaTileLayer('day');
+  return dayTileLayer;
+}
+
+function applyMapTheme(dark = isDarkMap(), animate = true) {
+  if (!map) return;
+  const mapPage = $('#p-map');
+  map.getContainer().classList.toggle('map-dark', dark);
+
+  const nextLayer = getTileLayerForTheme(dark);
+  const prevLayer = dark ? dayTileLayer : nightTileLayer;
+  if (activeTileLayer === nextLayer && map.hasLayer(nextLayer) && (!prevLayer || !map.hasLayer(prevLayer))) return;
+
+  clearMapThemeTransition();
+  const reducedMotion = Boolean(mapReducedMotionMq && mapReducedMotionMq.matches);
+  const shouldAnimate = animate && !reducedMotion && !(mapPage && mapPage.hidden) && Boolean(prevLayer && map.hasLayer(prevLayer));
+
+  if (!shouldAnimate) {
+    if (prevLayer && map.hasLayer(prevLayer)) map.removeLayer(prevLayer);
+    nextLayer.options.opacity = 1;
+    if (!map.hasLayer(nextLayer)) nextLayer.addTo(map);
+    else nextLayer.setOpacity(1);
+    nextLayer.setZIndex(1);
+    activeTileLayer = nextLayer;
+    return;
+  }
+
+  if (map.hasLayer(nextLayer) && prevLayer && map.hasLayer(prevLayer)) {
+    activeTileLayer = nextLayer;
+    const nextIsBase = Number(nextLayer.options.opacity) >= 1 && Number(prevLayer.options.zIndex || 1) >= Number(nextLayer.options.zIndex || 1);
+    if (nextIsBase) {
+      nextLayer.setZIndex(1);
+      nextLayer.setOpacity(1);
+      prevLayer.setZIndex(2);
+      prevLayer.setOpacity(0);
+    } else {
+      prevLayer.setZIndex(1);
+      prevLayer.setOpacity(1);
+      nextLayer.setZIndex(2);
+      nextLayer.setOpacity(1);
+    }
+    mapThemeTimer = setTimeout(() => {
+      mapThemeTimer = 0;
+      if (!map || activeTileLayer !== nextLayer) return;
+      if (map.hasLayer(prevLayer)) map.removeLayer(prevLayer);
+      nextLayer.setZIndex(1);
+    }, 680);
+    return;
+  }
+
+  activeTileLayer = nextLayer;
+  prevLayer.setZIndex(1);
+  nextLayer.options.opacity = 0;
+  nextLayer.setZIndex(2);
+  nextLayer.addTo(map);
+  nextLayer.setOpacity(0);
+
+  let revealed = false;
+  const reveal = () => {
+    if (revealed || activeTileLayer !== nextLayer) return;
+    revealed = true;
+    clearMapThemeTransition();
+    const c = nextLayer.getContainer();
+    if (c) void c.offsetHeight;
+    nextLayer.setOpacity(1);
+    mapThemeTimer = setTimeout(() => {
+      mapThemeTimer = 0;
+      if (!map || activeTileLayer !== nextLayer) return;
+      if (prevLayer && map.hasLayer(prevLayer)) map.removeLayer(prevLayer);
+      nextLayer.setZIndex(1);
+    }, 680);
+  };
+
+  if (typeof nextLayer.isLoading === 'function' && !nextLayer.isLoading()) {
+    requestAnimationFrame(reveal);
+  } else {
+    mapThemeLoadTarget = nextLayer;
+    mapThemeLoadHandler = reveal;
+    nextLayer.once('load', reveal);
+    mapThemeRevealTimer = setTimeout(reveal, 450);
+  }
+}
+
+function bindMapThemeListener() {
+  if (!mapThemeMq || mapThemeListening) return;
+  mapThemeListening = true;
+  const onChange = () => applyMapTheme(isDarkMap(), true);
+  if (typeof mapThemeMq.addEventListener === 'function') mapThemeMq.addEventListener('change', onChange);
+  else if (typeof mapThemeMq.addListener === 'function') mapThemeMq.addListener(onChange);
+}
+
+const SAME_SPOT_UNITS = 20;
+const SAME_SPOT_UNITS_SQ = SAME_SPOT_UNITS * SAME_SPOT_UNITS;
 const MAP_CAT_ORDER = Object.keys(CATS);
+
+function syncPinsToViewport() {
+  if (!map || !pinsLayer) return;
+  if (focusLayer && focusLayer.getLayers().length) {
+    if (mountedPinSet.size) {
+      pinsLayer.clearLayers();
+      mountedPinSet.clear();
+    }
+    return;
+  }
+  const useCull = map.getZoom() >= 2 && builtPinLayers.length > 220;
+  let desired = builtPinLayers;
+  if (useCull) {
+    const bounds = map.getBounds().pad(0.5);
+    desired = builtPinLayers.filter(m => bounds.contains(m._baseLatLng || m.getLatLng()) || m.isPopupOpen());
+  }
+  const desiredSet = new Set(desired);
+  mountedPinSet.forEach(m => {
+    if (!desiredSet.has(m)) {
+      pinsLayer.removeLayer(m);
+      mountedPinSet.delete(m);
+    }
+  });
+  desired.forEach(m => {
+    if (!mountedPinSet.has(m)) {
+      pinsLayer.addLayer(m);
+      mountedPinSet.add(m);
+    }
+  });
+}
 
 function syncMapCategoryLayers() {
   if (!map || !pinsLayer) return;
-  pinsLayer.clearLayers();
   activeClusters = [];
-  if (focusLayer && focusLayer.getLayers().length) return;
+  builtPinLayers = [];
+  if (focusLayer && focusLayer.getLayers().length) {
+    syncPinsToViewport();
+    return;
+  }
 
   const activeItems = [];
   MAP_CAT_ORDER.forEach(k => {
@@ -1980,6 +2262,17 @@ function syncMapCategoryLayers() {
     });
   });
 
+  const grid = new Map();
+  for (let i = 0; i < activeItems.length; i++) {
+    const ll = activeItems[i].ll;
+    const cx = Math.floor(ll.lng / SAME_SPOT_UNITS);
+    const cy = Math.floor(ll.lat / SAME_SPOT_UNITS);
+    const gk = `${cx},${cy}`;
+    let bucket = grid.get(gk);
+    if (!bucket) { bucket = []; grid.set(gk, bucket); }
+    bucket.push(i);
+  }
+
   const visited = new Uint8Array(activeItems.length);
   const popupOpts = { autoPanPaddingTopLeft: [24, 24], autoPanPaddingBottomRight: [24, 24] };
   for (let i = 0; i < activeItems.length; i++) {
@@ -1988,18 +2281,27 @@ function syncMapCategoryLayers() {
     const cluster = [activeItems[i]];
     for (let q = 0; q < cluster.length; q++) {
       const cur = cluster[q];
-      for (let j = 0; j < activeItems.length; j++) {
-        if (visited[j]) continue;
-        const dLat = activeItems[j].ll.lat - cur.ll.lat;
-        const dLng = activeItems[j].ll.lng - cur.ll.lng;
-        if (dLat * dLat + dLng * dLng <= SAME_SPOT_UNITS_SQ) {
-          visited[j] = 1;
-          cluster.push(activeItems[j]);
+      const cx = Math.floor(cur.ll.lng / SAME_SPOT_UNITS);
+      const cy = Math.floor(cur.ll.lat / SAME_SPOT_UNITS);
+      for (let dx = -1; dx <= 1; dx++) {
+        for (let dy = -1; dy <= 1; dy++) {
+          const bucket = grid.get(`${cx + dx},${cy + dy}`);
+          if (!bucket) continue;
+          for (let b = 0; b < bucket.length; b++) {
+            const j = bucket[b];
+            if (visited[j]) continue;
+            const dLat = activeItems[j].ll.lat - cur.ll.lat;
+            const dLng = activeItems[j].ll.lng - cur.ll.lng;
+            if (dLat * dLat + dLng * dLng <= SAME_SPOT_UNITS_SQ) {
+              visited[j] = 1;
+              cluster.push(activeItems[j]);
+            }
+          }
         }
       }
     }
     if (cluster.length === 1) {
-      pinsLayer.addLayer(cluster[0].m);
+      builtPinLayers.push(cluster[0].m);
       continue;
     }
     cluster.sort((a, b) => {
@@ -2015,10 +2317,12 @@ function syncMapCategoryLayers() {
     const splitMarker = L.marker([avgLat, avgLng], {
       icon: buildSplitPinIcon(entries),
       riseOnHover: true
-    }).bindPopup(buildClusterPopup(entries), popupOpts);
-    pinsLayer.addLayer(splitMarker);
+    }).bindPopup(() => buildClusterPopup(entries), popupOpts);
+    splitMarker._baseLatLng = L.latLng(avgLat, avgLng);
+    builtPinLayers.push(splitMarker);
     activeClusters.push({ marker: splitMarker, entries });
   }
+  syncPinsToViewport();
 }
 
 function patchPopupAutoPan() {
@@ -2037,7 +2341,7 @@ function patchPopupAutoPan() {
       const barBottom = bar ? Math.max(0, Math.ceil(bar.getBoundingClientRect().bottom)) : 0;
       const marginBottom = parseInt(getComputedStyle(this._container).marginBottom, 10) || 0;
       const popupH = (this._container.offsetHeight || 0) + marginBottom;
-      const basePad = 24;
+      const basePad = rect.width <= 640 ? 14 : 24;
       let topCovered = Math.max(0, barBottom - rect.top);
       let bottomCovered = Math.max(0, rect.bottom - window.innerHeight);
       let visibleTop = Math.max(rect.top, barBottom);
@@ -2101,10 +2405,29 @@ function initMap(focus) {
       preferCanvas: true,
       attributionControl: false
     });
-    createLeonidaTileLayer().addTo(map);
+    applyMapTheme(isDarkMap(), false);
+    bindMapThemeListener();
     map.setMaxBounds([[-22000, -22000], [24000, 18000]]);
     pinsLayer = L.layerGroup().addTo(map);
     focusLayer = L.layerGroup().addTo(map);
+    map.on('moveend', () => syncPinsToViewport());
+    map.on('popupopen', e => {
+      const mapEl = $('#map');
+      if (mapEl) mapEl.classList.add('has-popup');
+      const el = e.popup && e.popup.getElement ? e.popup.getElement() : null;
+      if (!el) return;
+      el.querySelectorAll('.pop-veh-media img').forEach(img => {
+        if (img.complete && img.naturalWidth > 0 && img.parentElement) {
+          img.parentElement.classList.remove('is-loading');
+        }
+      });
+    });
+    map.on('popupclose', () => {
+      requestAnimationFrame(() => {
+        const mapEl = $('#map');
+        if (mapEl && (!map._popup || !map._popup.isOpen())) mapEl.classList.remove('has-popup');
+      });
+    });
     $('#map').addEventListener('click', e => {
       const btn = e.target.closest('.pop-found-btn');
       if (!btn) return;
@@ -2140,7 +2463,7 @@ function initMap(focus) {
         const ovMarker = L.marker([startPt.coord[1], startPt.coord[0]], {
           icon: buildPinIcon(k, i.id, 0, -1, pts.length),
           riseOnHover: true
-        }).bindPopup(buildPinPopup(k, i, startPt, 0, pts.length, true), popupOpts);
+        }).bindPopup(() => buildPinPopup(k, i, startPt, 0, pts.length, true), popupOpts);
         ovMarker._baseLatLng = L.latLng(startPt.coord[1], startPt.coord[0]);
         ovMarker._vcOrder = `${k}:${i.id}:ov`;
         ovMarker._vcMeta = { k, item: i, pt: startPt, idx: 0, totalPts: pts.length, isOverview: true };
@@ -2150,7 +2473,7 @@ function initMap(focus) {
           const m = L.marker([pt.coord[1], pt.coord[0]], {
             icon: buildPinIcon(k, i.id, pts.length > 1 ? idx + 1 : 0, idx, pts.length),
             riseOnHover: true
-          }).bindPopup(buildPinPopup(k, i, pt, idx, pts.length, false), popupOpts);
+          }).bindPopup(() => buildPinPopup(k, i, pt, idx, pts.length, false), popupOpts);
           m._baseLatLng = L.latLng(pt.coord[1], pt.coord[0]);
           m._vcOrder = `${k}:${i.id}:${idx}`;
           m._vcMeta = { k, item: i, pt, idx, totalPts: pts.length, isOverview: false };
@@ -2200,6 +2523,7 @@ function initMap(focus) {
     };
     setDefaultMapView();
   }
+  applyMapTheme(isDarkMap(), false);
   map.closePopup();
   map.invalidateSize({ animate: false });
   const showAllBtn = $('#show-all-pins');
@@ -2217,6 +2541,7 @@ function initMap(focus) {
 
   if (markerKey && markers[markerKey] && markers[markerKey].length) {
     pinsLayer.clearLayers();
+    mountedPinSet.clear();
     activeClusters = [];
     Object.keys(CATS).forEach(k => {
       state.mapCats.delete(k);

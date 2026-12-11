@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="108%" r="105%">
+      <stop offset="0%" stop-color="#ff9a3d"/>
+      <stop offset="34%" stop-color="#ff4fa3"/>
+      <stop offset="64%" stop-color="#6a2cff"/>
+      <stop offset="92%" stop-color="#09050f"/>
+    </radialGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4c8"/>
+      <stop offset="60%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffd1e8"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#09050f" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g filter="url(#sh)" fill="url(#fg)">
+    <!-- Bold condensed geometric V -->
+    <polygon points="10,16 17.5,16 22,38.5 26.5,16 34,16 26.2,48 17.8,48"/>
+    <!-- Bold condensed geometric C -->
+    <path d="M53.5,24.5 C53.5,18.6 49.6,15.5 44.2,15.5 C38.5,15.5 34.8,19.1 34.8,25.2 L34.8,38.8 C34.8,44.9 38.5,48.5 44.2,48.5 C49.6,48.5 53.5,45.4 53.5,39.5 L53.5,36 L46.5,36 L46.5,39.2 C46.5,41.2 45.6,42.2 44.2,42.2 C42.7,42.2 41.8,41.2 41.8,39.2 L41.8,24.8 C41.8,22.8 42.7,21.8 44.2,21.8 C45.6,21.8 46.5,22.8 46.5,24.8 L46.5,27.5 L53.5,27.5 Z"/>
+  </g>
+</svg>
