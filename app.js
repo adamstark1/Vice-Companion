@@ -1847,7 +1847,8 @@ function buildPopupItemHtml(entry, compact = false) {
     const onErr = fbAttr
       ? 'onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.parentElement.remove()}"'
       : 'onerror="this.parentElement.remove()"';
-    vehMediaHtml = `<div class="pop-veh-media is-loading"><span class="pop-veh-spin" aria-hidden="true"></span><img src="${imgSrc}"${fbAttr} alt="${i.title}" decoding="async" referrerpolicy="no-referrer" onload="if(this.parentElement)this.parentElement.classList.remove('is-loading')" ${onErr}></div>`;
+    const isCached = loadedVehMediaSet.has(imgSrc) || (imgFb && loadedVehMediaSet.has(imgFb));
+    vehMediaHtml = `<div class="pop-veh-media${isCached ? '' : ' is-loading'}"><span class="pop-veh-spin" aria-hidden="true"></span><img src="${imgSrc}"${fbAttr} alt="${i.title}" decoding="async" referrerpolicy="no-referrer" onload="vcMarkVehMediaLoaded(this)" ${onErr}></div>`;
   }
   const wrapCls = compact ? 'pop-multi-item' : 'pop-card';
   return `<div class="${wrapCls}" style="--c:${accent}">
@@ -1875,13 +1876,73 @@ function buildClusterPopup(entries) {
   </div>`;
 }
 
+const loadedVehMediaSet = new Set();
+
+function vcMarkVehMediaLoaded(img) {
+  if (!img) return;
+  const src = img.getAttribute('src');
+  if (src) loadedVehMediaSet.add(src);
+  if (img.currentSrc) loadedVehMediaSet.add(img.currentSrc);
+  if (img.parentElement) img.parentElement.classList.remove('is-loading');
+}
+
+function patchOpenPopupDom(m, nextHtml) {
+  const popup = m && m.getPopup ? m.getPopup() : null;
+  const el = popup && popup.getElement ? popup.getElement() : null;
+  const contentNode = el ? el.querySelector('.leaflet-popup-content') : null;
+  if (!contentNode || typeof nextHtml !== 'string') return false;
+
+  const tpl = document.createElement('template');
+  tpl.innerHTML = nextHtml;
+  const getItems = root => {
+    const multi = root.querySelectorAll('.pop-multi-item');
+    if (multi.length) return [...multi];
+    const single = root.querySelector('.pop-card');
+    return single ? [single] : [];
+  };
+  const curItems = getItems(contentNode);
+  const newItems = getItems(tpl.content);
+  if (!curItems.length || curItems.length !== newItems.length) return false;
+
+  for (let idx = 0; idx < curItems.length; idx++) {
+    const cur = curItems[idx];
+    const nxt = newItems[idx];
+    const nextColor = nxt.style.getPropertyValue('--c');
+    if (nextColor) cur.style.setProperty('--c', nextColor);
+
+    const curTags = cur.querySelector('.pop-tags');
+    const nxtTags = nxt.querySelector('.pop-tags');
+    if (curTags && nxtTags) curTags.innerHTML = nxtTags.innerHTML;
+
+    const curActs = cur.querySelector('.pop-acts');
+    const nxtActs = nxt.querySelector('.pop-acts');
+    if (curActs && nxtActs) curActs.innerHTML = nxtActs.innerHTML;
+
+    const curSub = cur.querySelector('.pop-sub-acts');
+    const nxtSub = nxt.querySelector('.pop-sub-acts');
+    if (curSub && nxtSub) curSub.innerHTML = nxtSub.innerHTML;
+    else if (curSub && !nxtSub) curSub.remove();
+    else if (!curSub && nxtSub && curActs) curActs.before(nxtSub.cloneNode(true));
+  }
+  return true;
+}
+
 function updateMarkerVisual(m, icon, popupFactory) {
   const mapEl = $('#p-map');
   const mapVisible = Boolean(map && !(mapEl && mapEl.hidden));
   const wasOpen = mapVisible && m.isPopupOpen();
   m.setIcon(icon);
   if (wasOpen) {
-    m.setPopupContent(typeof popupFactory === 'function' ? popupFactory() : popupFactory);
+    const nextHtml = typeof popupFactory === 'function' ? popupFactory() : popupFactory;
+    if (!patchOpenPopupDom(m, nextHtml)) {
+      m.setPopupContent(nextHtml);
+      const el = m.getPopup && m.getPopup() && m.getPopup().getElement ? m.getPopup().getElement() : null;
+      if (el) {
+        el.querySelectorAll('.pop-veh-media img').forEach(img => {
+          if (img.complete && img.naturalWidth > 0) vcMarkVehMediaLoaded(img);
+        });
+      }
+    }
     if (!m.isPopupOpen()) m.openPopup();
   } else if (!mapVisible && m.isPopupOpen() && typeof m.closePopup === 'function') {
     m.closePopup();
@@ -1923,11 +1984,182 @@ function updateMapPins(changedIds = null) {
   });
 }
 
+const nightTileCache = new Map();
+const NIGHT_TILE_CACHE_MAX = 1200;
+let nightScratchCanvas = null;
+let nightGlState = null;
+
+function initNightWebGL() {
+  if (nightGlState !== null) return nightGlState;
+  try {
+    const canvas = document.createElement('canvas');
+    canvas.width = 128;
+    canvas.height = 128;
+    const gl = canvas.getContext('webgl', {
+      alpha: false,
+      antialias: false,
+      depth: false,
+      stencil: false,
+      preserveDrawingBuffer: true
+    });
+    if (!gl) { nightGlState = false; return false; }
+
+    const vsSrc = `
+      attribute vec2 a_pos;
+      varying vec2 v_uv;
+      void main() {
+        v_uv = vec2(a_pos.x * 0.5 + 0.5, 0.5 - a_pos.y * 0.5);
+        gl_Position = vec4(a_pos, 0.0, 1.0);
+      }
+    `;
+    const fsSrc = `
+      precision mediump float;
+      uniform sampler2D u_tex;
+      varying vec2 v_uv;
+      void main() {
+        vec3 c = texture2D(u_tex, v_uv).rgb;
+        float mx = max(c.r, max(c.g, c.b));
+        float mn = min(c.r, min(c.g, c.b));
+        float diff = mx - mn;
+        float sat = mx > 1e-5 ? diff / mx : 0.0;
+        float lum = 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+
+        float hue = 0.0;
+        if (diff > 1e-5) {
+          if (mx == c.r) hue = mod((c.g - c.b) / diff, 6.0);
+          else if (mx == c.g) hue = (c.b - c.r) / diff + 2.0;
+          else hue = (c.r - c.g) / diff + 4.0;
+          hue *= 60.0;
+          if (hue < 0.0) hue += 360.0;
+        }
+
+        float waterW = (hue >= 165.0 && hue <= 235.0 && sat > 0.20)
+          ? min(1.0, (sat - 0.20) / 0.18) : 0.0;
+
+        float landShade = clamp((lum - 0.30) / 0.50, 0.0, 1.0);
+        vec3 col = vec3(0.082, 0.112, 0.172) + landShade * vec3(0.078, 0.098, 0.128);
+
+        if (waterW > 0.0) {
+          float depth = clamp((lum - 0.39) / 0.19, 0.0, 1.0);
+          vec3 wcol = vec3(0.014, 0.042, 0.098) + depth * vec3(0.068, 0.135, 0.235);
+          col = mix(col, wcol, waterW);
+        }
+
+        if (lum > 0.72 && waterW < 0.5) {
+          bool isSand = hue >= 25.0 && hue <= 68.0 && sat > 0.23 && lum < 0.78;
+          if (!isSand) {
+            float roadRaw = clamp((lum - 0.72) / 0.14, 0.0, 1.0);
+            float satMask = max(0.0, 1.0 - max(0.0, (sat - 0.22) * 2.5));
+            float rw = clamp(roadRaw * satMask, 0.0, 1.0) * (1.0 - waterW);
+            col = mix(col, vec3(0.44, 0.53, 0.66), rw);
+          }
+        }
+
+        gl_FragColor = vec4(col, 1.0);
+      }
+    `;
+
+    const compile = (type, src) => {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) return null;
+      return sh;
+    };
+    const vs = compile(gl.VERTEX_SHADER, vsSrc);
+    const fs = compile(gl.FRAGMENT_SHADER, fsSrc);
+    if (!vs || !fs) { nightGlState = false; return false; }
+
+    const prog = gl.createProgram();
+    gl.attachShader(prog, vs);
+    gl.attachShader(prog, fs);
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { nightGlState = false; return false; }
+
+    gl.useProgram(prog);
+    const buf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'a_pos');
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+    const tex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+
+    canvas.addEventListener('webglcontextlost', e => {
+      e.preventDefault();
+      nightGlState = null;
+    });
+
+    nightGlState = { canvas, gl, tex };
+    return nightGlState;
+  } catch {
+    nightGlState = false;
+    return false;
+  }
+}
+
+function renderNightTile(img, onReady) {
+  const w = img.naturalWidth || 128;
+  const h = img.naturalHeight || 128;
+  let targetCanvas = null;
+  const glState = initNightWebGL();
+  if (glState) {
+    try {
+      const { canvas, gl, tex } = glState;
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+      }
+      gl.viewport(0, 0, w, h);
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      targetCanvas = canvas;
+    } catch {
+      targetCanvas = null;
+    }
+  }
+  if (!targetCanvas) {
+    if (!nightScratchCanvas) nightScratchCanvas = document.createElement('canvas');
+    remapNightTileCanvas(img, nightScratchCanvas);
+    targetCanvas = nightScratchCanvas;
+  }
+
+  if (typeof targetCanvas.toBlob === 'function') {
+    try {
+      targetCanvas.toBlob(blob => {
+        if (blob) {
+          onReady(URL.createObjectURL(blob), true);
+          return;
+        }
+        try {
+          onReady(targetCanvas.toDataURL('image/jpeg', 0.92), false);
+        } catch {
+          onReady(null, false);
+        }
+      }, 'image/jpeg', 0.92);
+      return;
+    } catch {}
+  }
+
+  try {
+    onReady(targetCanvas.toDataURL('image/jpeg', 0.92), false);
+  } catch {
+    onReady(null, false);
+  }
+}
+
 function remapNightTileCanvas(img, canvas) {
   const w = img.naturalWidth || 128;
   const h = img.naturalHeight || 128;
-  canvas.width = w;
-  canvas.height = h;
+  if (canvas.width !== w) canvas.width = w;
+  if (canvas.height !== h) canvas.height = h;
   const ctx = canvas.getContext('2d', { willReadFrequently: true });
   ctx.drawImage(img, 0, 0, w, h);
   let imgData;
@@ -2018,31 +2250,67 @@ function createLeonidaTileLayer(mode = 'day') {
       }
       if (!isNight) return L.TileLayer.prototype.createTile.call(this, coords, done);
 
-      const canvas = document.createElement('canvas');
-      canvas.width = 128;
-      canvas.height = 128;
-      canvas._vcAborted = false;
+      const tile = document.createElement('img');
+      tile.alt = '';
+      tile.setAttribute('role', 'presentation');
+      tile._vcAborted = false;
       const baseSrc = this.getTileUrl(coords);
+      const cached = nightTileCache.get(baseSrc);
+      if (cached) {
+        nightTileCache.delete(baseSrc);
+        nightTileCache.set(baseSrc, cached);
+        tile.onload = () => {
+          if (!tile._vcAborted) done(null, tile);
+        };
+        tile.onerror = () => {
+          if (!tile._vcAborted) done(new Error('Tile load failed'), tile);
+        };
+        tile.src = cached;
+        return tile;
+      }
+
       const img = new Image();
       img.crossOrigin = 'anonymous';
-      img.decoding = 'async';
       let tries = 0;
 
       img.onload = () => {
-        if (canvas._vcAborted) return;
-        remapNightTileCanvas(img, canvas);
-        done(null, canvas);
+        if (tile._vcAborted) return;
+        renderNightTile(img, (tileUrl, isBlob) => {
+          if (tileUrl) {
+            if (nightTileCache.has(baseSrc)) {
+              const prev = nightTileCache.get(baseSrc);
+              if (prev && prev !== tileUrl && prev.startsWith('blob:')) URL.revokeObjectURL(prev);
+              nightTileCache.delete(baseSrc);
+            } else if (nightTileCache.size >= NIGHT_TILE_CACHE_MAX) {
+              const oldestKey = nightTileCache.keys().next().value;
+              if (oldestKey !== undefined) {
+                const oldVal = nightTileCache.get(oldestKey);
+                if (oldVal && oldVal.startsWith('blob:')) URL.revokeObjectURL(oldVal);
+                nightTileCache.delete(oldestKey);
+              }
+            }
+            nightTileCache.set(baseSrc, tileUrl);
+          }
+          if (tile._vcAborted) return;
+          tile.onload = () => {
+            if (!tile._vcAborted) done(null, tile);
+          };
+          tile.onerror = () => {
+            if (!tile._vcAborted) done(new Error('Tile load failed'), tile);
+          };
+          tile.src = tileUrl || img.src;
+        });
       };
       img.onerror = () => {
-        if (canvas._vcAborted) return;
+        if (tile._vcAborted) return;
         if (tries >= 3) {
-          done(new Error('Tile load failed'), canvas);
+          done(new Error('Tile load failed'), tile);
           return;
         }
         const curTry = tries++;
         const delay = curTry === 0 ? 350 : curTry === 1 ? 1000 : 2200;
         setTimeout(() => {
-          if (canvas._vcAborted) return;
+          if (tile._vcAborted) return;
           if (curTry === 2) {
             img.src = baseSrc.replace('https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/', 'https://raw.githubusercontent.com/rolux/gtadb.org/main/');
           } else {
@@ -2051,7 +2319,7 @@ function createLeonidaTileLayer(mode = 'day') {
         }, delay);
       };
       img.src = baseSrc;
-      return canvas;
+      return tile;
     }
   });
 
@@ -2417,9 +2685,7 @@ function initMap(focus) {
       const el = e.popup && e.popup.getElement ? e.popup.getElement() : null;
       if (!el) return;
       el.querySelectorAll('.pop-veh-media img').forEach(img => {
-        if (img.complete && img.naturalWidth > 0 && img.parentElement) {
-          img.parentElement.classList.remove('is-loading');
-        }
+        if (img.complete && img.naturalWidth > 0) vcMarkVehMediaLoaded(img);
       });
     });
     map.on('popupclose', () => {
