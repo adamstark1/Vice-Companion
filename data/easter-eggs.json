@@ -4697,5 +4697,28 @@
       1522,
       886
     ]
+  },
+  {
+    "id": "jason-starter-ganado-mcclane-garage",
+    "title": "Jason's '70 Ganado, McClane Garage & Brian's 1922",
+    "description": "Recover Jason's original Chapter 1 Vapid '70 Ganado—along with a free garage property and Brian's 1922 pistol—from McClane Garage in East Hamlet.",
+    "content": [
+      "After Chapter 1's \"Tourist Trap,\" Cal texts Jason claiming his yellow Vapid '70 Ganado was totaled in the fire and scrapped—but you can actually recover the original truck intact once you finish Chapter 5 and enter post-story free roam (note: turning down Captain Aldo Mendez's deal in \"Protective Custody\" may be required, though some players report it opens after any ending).",
+      "Head to East Hamlet in southern Vice-Dale County on Palmetto Avenue, right next to the Big Shots (Ammu-Nation) gun store and McClane Ventilation Specialists—the same shop from Chapter 1's \"Unwanted Attention.\" Walk down the narrow alley to the left of the Big Shots entrance to reach the white roller shutter under the red \"Loading Area\" sign at the rear and lift it open (use Focus if needed to highlight it).",
+      "Inside waits Jason's original Vapid '70 Ganado with all Chapter 1 upgrades, paint, and Ultimate Edition customizations preserved—switch to Jason before getting in so it registers to his garage for free with no Pay 'n' Spray fee. Lifting the shutter also permanently unlocks McClane Garage (1 vehicle slot) as a free owned property, and passing through the blue double doors at the back leads to a small office desk holding the unique Brian's 1922 .45 Cal pistol."
+    ],
+    "date": "2026-12-12",
+    "tags": [
+      "Hamlet",
+      "Vice-Dale County",
+      "Vehicle",
+      "Weapon",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -2376,
+      -3398
+    ]
   }
 ]
