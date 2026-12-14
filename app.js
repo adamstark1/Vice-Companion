@@ -244,8 +244,91 @@ function getLinkedIds(id) {
   return [...seen];
 }
 
+function getStepLinks(item) {
+  if (!item || !item.stepLinks || typeof item.stepLinks !== 'object' || Array.isArray(item.stepLinks)) return [];
+  const out = [];
+  for (const [k, targetId] of Object.entries(item.stepLinks)) {
+    const idx = Number(k);
+    if (Number.isInteger(idx) && idx >= 0 && typeof targetId === 'string' && VALID_ID_RE.test(targetId)) {
+      out.push([idx, targetId]);
+    }
+  }
+  return out;
+}
+
+function getStepLinkedParents(targetId) {
+  if (!targetId || !VALID_ID_RE.test(targetId)) return [];
+  const out = [];
+  for (const item of getKnownTrackableItems()) {
+    for (const [idx, tId] of getStepLinks(item)) {
+      if (tId === targetId) out.push([item, idx]);
+    }
+  }
+  return out;
+}
+
+function setStepFoundDirect(item, idx, isChecked, touchedIds = null) {
+  if (!item || !VALID_ID_RE.test(item.id)) return false;
+  const id = item.id;
+  const n = getPointCount(item);
+  if (n <= 1 || idx < 0 || idx >= n) return false;
+  let changed = false;
+  if (isChecked) {
+    if (!foundSet.has(id)) {
+      if (!subFoundMap[id]) subFoundMap[id] = new Set();
+      if (!subFoundMap[id].has(idx)) {
+        subFoundMap[id].add(idx);
+        changed = true;
+      }
+      if (subFoundMap[id].size >= n) {
+        foundSet.add(id);
+        delete subFoundMap[id];
+        changed = true;
+        for (const targetId of getLinkedIds(id)) {
+          if (targetId !== id && getPointCount(getItemById(targetId)) <= 1 && !foundSet.has(targetId)) {
+            foundSet.add(targetId);
+            delete subFoundMap[targetId];
+            if (touchedIds) touchedIds.add(targetId);
+          }
+        }
+      }
+    }
+  } else {
+    if (foundSet.has(id)) {
+      foundSet.delete(id);
+      changed = true;
+      for (const targetId of getLinkedIds(id)) {
+        if (targetId !== id && getPointCount(getItemById(targetId)) <= 1 && foundSet.has(targetId)) {
+          foundSet.delete(targetId);
+          delete subFoundMap[targetId];
+          if (touchedIds) touchedIds.add(targetId);
+        }
+      }
+      const next = new Set();
+      for (let k = 0; k < n; k++) {
+        if (k !== idx) next.add(k);
+      }
+      if (next.size) subFoundMap[id] = next;
+    } else if (subFoundMap[id] && subFoundMap[id].has(idx)) {
+      subFoundMap[id].delete(idx);
+      if (subFoundMap[id].size === 0) delete subFoundMap[id];
+      changed = true;
+    }
+  }
+  if (changed && touchedIds) touchedIds.add(id);
+  return changed;
+}
+
+function getCustomSteps(item) {
+  if (!item || !Array.isArray(item.steps) || item.steps.length <= 1) return [];
+  return item.steps.map(s => String(s || '').trim()).filter(Boolean);
+}
+
 function getPointCount(item) {
-  return item ? getPoints(item.pos).length : 0;
+  if (!item) return 0;
+  const custom = getCustomSteps(item);
+  if (custom.length > 1) return custom.length;
+  return getPoints(item.pos).length;
 }
 
 function sanitizeSubFoundRaw(raw) {
@@ -325,6 +408,19 @@ function normalizeAllFound() {
     }
   }
   if (hasData) {
+    for (const item of getKnownTrackableItems()) {
+      for (const [idx, targetId] of getStepLinks(item)) {
+        const stepIsFound = foundSet.has(item.id) || Boolean(subFoundMap[item.id] && subFoundMap[item.id].has(idx));
+        const targetIsFound = foundSet.has(targetId);
+        if (stepIsFound && !targetIsFound) {
+          foundSet.add(targetId);
+          delete subFoundMap[targetId];
+          changed = true;
+        } else if (targetIsFound && !stepIsFound) {
+          if (setStepFoundDirect(item, idx, true)) changed = true;
+        }
+      }
+    }
     const seed = [...foundSet];
     for (const id of seed) {
       for (const targetId of getLinkedIds(id)) {
@@ -452,9 +548,27 @@ function refreshFoundUI(changedIds = null) {
   }
 }
 
+function setStepLinkTargetsFound(item, idx, isChecked, touchedIds = null) {
+  for (const [stepIdx, childId] of getStepLinks(item)) {
+    if (stepIdx !== idx) continue;
+    for (const cId of getLinkedIds(childId)) {
+      if (!VALID_ID_RE.test(cId)) continue;
+      if (isChecked) {
+        foundSet.add(cId);
+        delete subFoundMap[cId];
+      } else {
+        foundSet.delete(cId);
+        delete subFoundMap[cId];
+      }
+      if (touchedIds) touchedIds.add(cId);
+    }
+  }
+}
+
 function toggleFound(id, isChecked) {
   if (!VALID_ID_RE.test(id)) return;
   const linked = getLinkedIds(id);
+  const touchedIds = new Set(linked);
   for (const targetId of linked) {
     if (!VALID_ID_RE.test(targetId)) continue;
     if (isChecked) {
@@ -464,8 +578,15 @@ function toggleFound(id, isChecked) {
       foundSet.delete(targetId);
       delete subFoundMap[targetId];
     }
+    const targetItem = getItemById(targetId);
+    for (const [stepIdx] of getStepLinks(targetItem)) {
+      setStepLinkTargetsFound(targetItem, stepIdx, isChecked, touchedIds);
+    }
+    for (const [parentItem, stepIdx] of getStepLinkedParents(targetId)) {
+      setStepFoundDirect(parentItem, stepIdx, isChecked, touchedIds);
+    }
   }
-  refreshFoundUI(linked);
+  refreshFoundUI([...touchedIds]);
   syncCloudFound();
 }
 
@@ -478,41 +599,10 @@ function toggleSubFound(id, idx, isChecked) {
     return;
   }
   if (idx >= n) return;
-  if (isChecked) {
-    if (!foundSet.has(id)) {
-      if (!subFoundMap[id]) subFoundMap[id] = new Set();
-      subFoundMap[id].add(idx);
-      if (subFoundMap[id].size >= n) {
-        foundSet.add(id);
-        delete subFoundMap[id];
-        for (const targetId of getLinkedIds(id)) {
-          if (targetId !== id && getPointCount(getItemById(targetId)) <= 1) {
-            foundSet.add(targetId);
-            delete subFoundMap[targetId];
-          }
-        }
-      }
-    }
-  } else {
-    if (foundSet.has(id)) {
-      foundSet.delete(id);
-      for (const targetId of getLinkedIds(id)) {
-        if (targetId !== id && getPointCount(getItemById(targetId)) <= 1) {
-          foundSet.delete(targetId);
-          delete subFoundMap[targetId];
-        }
-      }
-      const next = new Set();
-      for (let k = 0; k < n; k++) {
-        if (k !== idx) next.add(k);
-      }
-      if (next.size) subFoundMap[id] = next;
-    } else if (subFoundMap[id]) {
-      subFoundMap[id].delete(idx);
-      if (subFoundMap[id].size === 0) delete subFoundMap[id];
-    }
-  }
-  refreshFoundUI(getLinkedIds(id));
+  const touchedIds = new Set(getLinkedIds(id));
+  setStepFoundDirect(item, idx, isChecked, touchedIds);
+  setStepLinkTargetsFound(item, idx, isChecked, touchedIds);
+  refreshFoundUI([...touchedIds]);
   syncCloudFound();
 }
 
@@ -1434,16 +1524,16 @@ function syncThreadFoundUI(id, cat = activeThreadCat || 'easter-eggs') {
     const delta = anchor.getBoundingClientRect().top - beforeTop;
     if (Math.abs(delta) > 0.5) window.scrollBy({ top: delta, left: 0, behavior: 'instant' });
   }
-  const pts = getPoints(i.pos);
-  if (pts.length > 1) {
+  const totalSteps = getPointCount(i);
+  if (totalSteps > 1) {
     const foundPts = getFoundPointCount(i);
-    const pct = Math.round((foundPts / pts.length) * 100);
+    const pct = Math.round((foundPts / totalSteps) * 100);
     const box = $('#sub-steps-box');
-    if (box) box.classList.toggle('is-done', foundPts >= pts.length);
+    if (box) box.classList.toggle('is-done', foundPts >= totalSteps);
     const pill = $('#sub-prog-pill');
     if (pill) {
-      pill.textContent = `${foundPts} / ${pts.length} Found`;
-      pill.className = 'sub-prog' + (foundPts >= pts.length ? ' done' : foundPts > 0 ? ' partial' : '');
+      pill.textContent = `${foundPts} / ${totalSteps} Found`;
+      pill.className = 'sub-prog' + (foundPts >= totalSteps ? ' done' : foundPts > 0 ? ' partial' : '');
     }
     const fill = $('#sub-prog-fill');
     if (fill) fill.style.width = `${pct}%`;
@@ -1465,32 +1555,39 @@ function formatStepLabel(pt, idx) {
 }
 
 function buildSubStepsChecklist(i, pts, cat = 'easter-eggs') {
-  if (pts.length <= 1) return '';
+  const customSteps = getCustomSteps(i);
+  const isCustom = customSteps.length > 1;
+  const rows = isCustom
+    ? customSteps.map(lbl => ({ label: lbl, hasPin: false }))
+    : pts.map((pt, idx) => ({ label: formatStepLabel(pt, idx), hasPin: true }));
+  if (rows.length <= 1) return '';
   const foundPts = getFoundPointCount(i);
-  const pct = Math.round((foundPts / pts.length) * 100);
-  const isDone = foundPts >= pts.length;
+  const pct = Math.round((foundPts / rows.length) * 100);
+  const isDone = foundPts >= rows.length;
   const progCls = isDone ? ' done' : foundPts > 0 ? ' partial' : '';
-  const itemsHtml = pts.map((pt, idx) => {
+  const itemsHtml = rows.map((row, idx) => {
     const ptFound = isPointFound(i.id, idx);
-    const lblText = formatStepLabel(pt, idx);
+    const lblText = row.label;
     const searchVal = `${idx + 1} ${lblText}`.toLowerCase().replace(/"/g, '&quot;');
+    const mapLink = row.hasPin ? `<a class="sub-pin-go" href="#/map/${cat}:${i.id}:${idx}">Map →</a>` : '';
     return `<div class="sub-step-item${ptFound ? ' is-found' : ''}" data-idx="${idx}" data-search="${searchVal}">
       <label class="sub-check">
         <input type="checkbox" id="sub-cb-${idx}" data-sub-idx="${idx}"${ptFound ? ' checked' : ''}>
         <span class="found-box"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></span>
       </label>
       <label class="sub-step-lbl" for="sub-cb-${idx}">${lblText}</label>
-      <a class="sub-pin-go" href="#/map/${cat}:${i.id}:${idx}">Map →</a>
+      ${mapLink}
     </div>`;
   }).join('');
-  const filterHtml = pts.length > 15
+  const filterHtml = rows.length > 15
     ? '<input class="sub-filter" id="sub-filter" type="search" placeholder="Filter locations (# or name)..." autocomplete="off">'
     : '';
-  return `<details class="sub-steps-box${isDone ? ' is-done' : ''}" id="sub-steps-box"${pts.length <= 15 ? ' open' : ''}>
+  const boxTitle = isCustom ? (i.stepsTitle || 'Checklist') : 'Locations';
+  return `<details class="sub-steps-box${isDone ? ' is-done' : ''}" id="sub-steps-box"${rows.length <= 15 ? ' open' : ''}>
     <summary class="sub-steps-head">
-      <span class="sub-steps-title">Locations</span>
+      <span class="sub-steps-title">${boxTitle}</span>
       <span class="sub-steps-meta">
-        <span class="sub-prog${progCls}" id="sub-prog-pill">${foundPts} / ${pts.length} Found</span>
+        <span class="sub-prog${progCls}" id="sub-prog-pill">${foundPts} / ${rows.length} Found</span>
         <span class="sub-caret" aria-hidden="true"></span>
       </span>
     </summary>
@@ -1571,7 +1668,7 @@ function buildVehSpecs(v) {
   const respCls = /^no\b/i.test(respRaw) ? 'no' : /^yes\b/i.test(respRaw) ? 'yes' : '';
   const rows = [
     v.sellPrice ? { lbl: 'Sell Price', val: v.sellNote || formatMoney(v.sellPrice), cls: 'price' } : (v.sellNote ? { lbl: 'Sell Price', val: v.sellNote, cls: 'price' } : null),
-    v.registerCost ? { lbl: 'Register Cost', val: formatMoney(v.registerCost), cls: 'orange' } : null,
+    v.registerCost ? { lbl: 'Register Cost', val: v.registerNote || formatMoney(v.registerCost), cls: 'orange' } : (v.registerNote ? { lbl: 'Register Cost', val: v.registerNote, cls: 'orange' } : null),
     v.class ? { lbl: 'Class', val: v.class, cls: '' } : null,
     v.tracker ? { lbl: 'Tracker', val: v.tracker, cls: '' } : null,
     respRaw ? { lbl: 'Respawns', val: respRaw, cls: respCls } : null
@@ -1757,9 +1854,12 @@ function setDefaultMapView() {
 
 function buildPinIcon(k, id, stepNum = 0, idx = -1, totalPts = 1) {
   const canTrack = isTrackableCat(k);
+  const item = canTrack ? getItemById(id, k) : null;
+  const totalSteps = item ? getPointCount(item) : totalPts;
   const fullFound = canTrack && foundSet.has(id);
-  const ptFound = canTrack && (idx >= 0 ? isPointFound(id, idx) : fullFound);
-  const isPartial = canTrack && idx < 0 && !fullFound && totalPts > 1 && getSubFoundCount(id) > 0;
+  const isCombinedMulti = idx < 0 || (totalPts <= 1 && totalSteps > 1);
+  const ptFound = canTrack && (isCombinedMulti ? fullFound : isPointFound(id, idx));
+  const isPartial = canTrack && isCombinedMulti && !fullFound && totalSteps > 1 && getSubFoundCount(id) > 0;
   const color = ptFound ? FOUND_COLOR : CATS[k].color;
   const cls = ptFound ? 'pin pin-found' : isPartial ? 'pin pin-partial' : 'pin';
   const numAttr = stepNum > 0 ? ` data-n="${stepNum}" style="background:${color};--c:${color}"` : ` style="background:${color}"`;
@@ -1776,12 +1876,16 @@ function getPinEntryState(entry) {
   const { k, item, idx, totalPts, isOverview } = entry;
   const canTrack = isTrackableCat(k);
   const fullFound = canTrack && foundSet.has(item.id);
+  const customSteps = getCustomSteps(item);
+  const isCustomMulti = customSteps.length > 1 && totalPts <= 1;
+  const totalSteps = isCustomMulti ? customSteps.length : totalPts;
   const isOvMulti = isOverview && totalPts > 1;
-  const ptFound = canTrack && (isOvMulti ? fullFound : isPointFound(item.id, idx));
-  const partialCount = canTrack && !fullFound && totalPts > 1 ? getFoundPointCount(item) : 0;
-  const isPartial = canTrack && isOvMulti && !fullFound && partialCount > 0;
+  const isCombinedMulti = isOvMulti || isCustomMulti;
+  const ptFound = canTrack && (isCombinedMulti ? fullFound : isPointFound(item.id, idx));
+  const partialCount = canTrack && !fullFound && totalSteps > 1 ? getFoundPointCount(item) : 0;
+  const isPartial = canTrack && isCombinedMulti && !fullFound && partialCount > 0;
   const color = ptFound ? FOUND_COLOR : CATS[k].color;
-  return { canTrack, fullFound, isOvMulti, ptFound, partialCount, isPartial, color };
+  return { canTrack, fullFound, isOvMulti, isCustomMulti, isCombinedMulti, totalSteps, customSteps, ptFound, partialCount, isPartial, color };
 }
 
 function buildSplitPinIcon(entries) {
@@ -1823,31 +1927,39 @@ function buildPopupItemHtml(entry, compact = false) {
   const accent = st.ptFound ? FOUND_COLOR : c.color;
   let statusTag = '';
   if (st.ptFound) statusTag = '<span class="pop-tag pop-tag-found"><i>Found</i></span>';
-  else if (st.partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${st.partialCount} / ${totalPts} Found</i></span>`;
+  else if (st.partialCount > 0) statusTag = `<span class="pop-tag pop-tag-partial"><i>${st.partialCount} / ${st.totalSteps} Found</i></span>`;
   const locLabel = totalPts > 1
     ? (isOverview ? `${totalPts} Locations · Start (#1)` : `Location ${idx + 1} / ${totalPts}`)
     : c.label;
   const catTag = compact && totalPts > 1
     ? `<span class="pop-tag"><i>${c.label}</i></span><span class="pop-tag"><i>${locLabel}</i></span>`
     : `<span class="pop-tag"><i>${locLabel}</i></span>`;
-  const stepNote = pt.label ? `<div class="pop-step">${pt.label}</div>` : '';
+  const stepText = pt.label ? (totalPts > 1 ? formatStepLabel(pt, idx) : pt.label) : '';
+  const stepNote = stepText ? `<div class="pop-step">${stepText}</div>` : '';
+  let subActsHtml = '';
+  if (st.canTrack && st.isCustomMulti) {
+    subActsHtml = `<div class="pop-sub-acts">${st.customSteps.map((lbl, sIdx) => {
+      const done = isPointFound(i.id, sIdx);
+      return `<button class="pop-found-btn pop-sub-btn${done ? ' on' : ''}" type="button" data-found-id="${i.id}" data-found-idx="${sIdx}">${done ? '✓ ' : ''}${lbl}</button>`;
+    }).join('')}</div>`;
+  }
   let foundBtnHtml = '';
   if (st.canTrack) {
-    const btnLabel = st.isOvMulti
+    const btnLabel = st.isCombinedMulti
       ? (st.fullFound ? '✓ Found All' : 'Mark All Found')
       : (st.ptFound ? '✓ Found' : 'Mark Found');
-    const subAttr = !st.isOvMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
+    const subAttr = !st.isCombinedMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
     foundBtnHtml = `<button class="pop-found-btn${st.ptFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}>${btnLabel}</button>`;
   }
   let vehMediaHtml = '';
   if (k === 'vehicles' && i.image) {
     const imgSrc = resolveAssetUrl(i.image);
     const imgFb = String(i.image).replace(/^\/+/, '');
+    const isCached = loadedVehMediaSet.has(imgSrc) || (imgFb && loadedVehMediaSet.has(imgFb));
     const fbAttr = imgFb && imgSrc !== imgFb ? ` data-fb="${imgFb}"` : '';
     const onErr = fbAttr
       ? 'onerror="if(this.dataset.fb){this.src=this.dataset.fb;delete this.dataset.fb}else{this.parentElement.remove()}"'
       : 'onerror="this.parentElement.remove()"';
-    const isCached = loadedVehMediaSet.has(imgSrc) || (imgFb && loadedVehMediaSet.has(imgFb));
     vehMediaHtml = `<div class="pop-veh-media${isCached ? '' : ' is-loading'}"><span class="pop-veh-spin" aria-hidden="true"></span><img src="${imgSrc}"${fbAttr} alt="${i.title}" decoding="async" referrerpolicy="no-referrer" onload="vcMarkVehMediaLoaded(this)" ${onErr}></div>`;
   }
   const wrapCls = compact ? 'pop-multi-item' : 'pop-card';
@@ -1857,6 +1969,7 @@ function buildPopupItemHtml(entry, compact = false) {
     ${vehMediaHtml}
     ${stepNote}
     ${i.description ? `<p class="pop-desc">${i.description}</p>` : ''}
+    ${subActsHtml}
     <div class="pop-acts">
       <a class="pop-btn" href="${link}">Open ${c.label} →</a>
       ${foundBtnHtml}

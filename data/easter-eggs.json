@@ -649,26 +649,44 @@
   {
     "id": "painted-eggs-in-a-birds-nest",
     "title": "Painted Eggs in a Bird's Nest",
-    "description": "Climb for seven minutes to the top of the tallest radio tower in South Vice-Dale County to find a bird's nest full of literal painted Easter eggs.",
+    "description": "Climb for seven minutes to the top of the tallest radio tower in South Vice-Dale County.",
     "content": [
       "Head to the massive red-and-white communications tower located in the Bluegrass area of South Vice-Dale County, just north of Hamlet. Hop the perimeter fence at the base and begin climbing the tower's exterior ladder all the way to the highest platform, which roughly takes around six to seven minutes of real time to complete.",
       "When you reach the summit platform, look to the right to find a bird's nest filled with brightly painted pastel Easter eggs, accompanied by a free parachute for the trip back down. Approaching the nest displays an interaction prompt literally labeled \"EASTER EGG,\" allowing Jason or Lucia to pick up one of the colorful eggs like a throwable weapon.",
-      "Tossing the painted egg over the ledge triggers a secret cinematic cutscene that tracks the egg as it spirals hundreds of feet down like a football. It ultimately splats straight onto the windshield of an obnoxious driver dressed in classic 1980s Vice City attire while he shouts into his mobile phone below, serving as a hilarious callback to the literal chocolate Easter egg hidden in 2002's Grand Theft Auto: Vice City."
+      "Tossing the painted egg over the ledge triggers a secret cinematic cutscene that tracks the egg as it spirals hundreds of feet down like a football. It ultimately splats straight onto the windshield of an obnoxious driver dressed in classic 1980s Vice City attire while he shouts into his mobile phone below, serving as a hilarious callback to the literal chocolate Easter egg hidden in 2002's Grand Theft Auto: Vice City.",
+      "Secret Vehicle Follow-Up (<a href=\"#/vehicles/pfister-gentrifier-comet\">Pfister Gentrifier Comet</a>): As <a href=\"https://x.com/xGarbett/status/2132572206098231572\" target=\"_blank\" rel=\"noopener noreferrer\">@xGarbett later confirmed</a>, throwing (not dropping) the egg off the tower is actually Step 1 of unlocking that same real estate agent's yellow Standout Porsche. Once Kitty Litter labs unlock in Chapter 3, clear and destroy the upstairs lab at the two-story motel on SW 7th Avenue in south Salton (next to Slator Towing), leave the area, and return 1–4 in-game days later to find the burnt-out apartment, the realtor, and the parked Pfister Gentrifier Comet. It does not need to be done in a single play session (just on the same save—players also report either order works, though egg-first is recommended). Make a manual save before stealing it with the Key Cloner so the realtor doesn't drive off with it."
     ],
     "author": "xGarbett",
     "date": "2026-11-19",
     "tags": [
       "Vice-Dale County",
       "Vice City",
-      "Weapon"
+      "Weapon",
+      "Vehicle"
     ],
     "source": "https://x.com/xGarbett/status/2123088685210202519",
     "embed": "https://x.com/xGarbett/status/2123088685210202519",
     "addedBy": "AdamStark",
     "pos": [
-      -2550,
-      -2335
-    ]
+      [
+        -2550,
+        -2335,
+        "Step 1: Bluegrass Communications Tower — Climb to the nest and throw the Easter egg off the edge"
+      ],
+      [
+        -1448,
+        -1304,
+        "Step 2: South Salton Motel Kitty Litter Lab — Enter rear upstairs window and destroy the lab (Ch. 3+)"
+      ],
+      [
+        -1458,
+        -1301,
+        "Step 3: Pfister Gentrifier Comet — Return 1–4 in-game days later, manual save, and steal it before the realtor drives off"
+      ]
+    ],
+    "stepLinks": {
+      "2": "pfister-gentrifier-comet"
+    }
   },
   {
     "id": "creepy-candle-lit-room",
@@ -1112,7 +1130,7 @@
       "Step 0 — Badger R&D Radio Tower (Key Lento): Climb the hill and ascend the stairs and ladders to the top, flip the power lever ON, and press the red button on the adjacent Koch board so the monitor flashes the 2002 Malibu Club palm logo alongside \"LPL SUBSTATION?\" and directional symbols. Before heading down, grab Thelma (Delights) collectible card from the desk right beside the button.",
       "Once activated, visit all 12 Leonida Power & Light (LPL) substations in exact order within 24 in-game hours—without fast traveling, switching characters, dying, or getting arrested—so their blue wall graffiti spells the classic 2002 GTA: Vice City cheat \"LIFEISPASSINGMEBY\" (inputs: D, D, ., A, ., A, A, A, ., W, D, W). Each target switch is marked with purple tape.",
       "Finale — Reactor 2 (19:00–06:00): Completing all 12 triggers a text reading \"U-235 REACTOR2 19-06.\" Pick up body armor and a parachute at Big Shots Ammunition beside the heavily guarded LPL Turtle Head Power Station, then approach Reactor 2 solo between 19:00 and 06:00 (you can drive past the first gate to hijack the helipad chopper and parachute onto Reactor 2 following the purple lightning bolts). Pull the left-side lever and step into the glowing purple portal.",
-      "1986 Malibu Club & Rewards: Inside the low-poly PS2 recreation of the Malibu Club, you can grab a beer, dance, spot Lance Vance in his Cop Land police uniform doing the iconic \"Lance Vance Dance\" (alongside a blocky PS2-style Ricardo Diaz cameo in the crowd), and climb the stairs left of the bar to meet Kent Paul (newly voiced by Danny Dyer). You then wake up outside wearing Tommy's shirt on the Western Malibu Zombie Bobber—followed by a call revealing Kent Paul traveled back to 2026 with you.",
+      "1986 Malibu Club & Rewards: Inside the low-poly PS2 recreation of the Malibu Club, you can grab a beer, dance, spot Lance Vance in his Cop Land police uniform doing the iconic \"Lance Vance Dance\" (alongside a blocky PS2-style Ricardo Diaz cameo in the crowd), and climb the stairs left of the bar to meet Kent Paul (newly voiced by Danny Dyer). You then wake up outside wearing Tommy's shirt on the <a href=\"#/vehicles/western-malibu-zombie-bobber\">Western Malibu Zombie Bobber</a>—followed by a call revealing Kent Paul traveled back to 2026 with you.",
       "Kent Paul Aftermath & Secret Calls: After returning to 2026, Kent Paul calls Jason four times in total from an unknown number (never saving to your phone contacts)—marveling at the modern \"20/20 3D\" graphics, singing West Ham's \"I'm forever blowing bubbles\" from a club, commenting on modern drugs, and finally getting into a bar brawl over people speaking Spanish. An in-game Star Stalk article (\"Kent Paul snorting from fountain of youth\") also reports him partying at The Vault nightclub looking unaged since the '80s, and visiting Rita the Psychic in Grayson triggers bonus dialogue acknowledging that you brought someone back."
     ],
     "author": "MemeioYT",
@@ -1121,7 +1139,8 @@
       "Vice City",
       "Key Lento",
       "Clothing",
-      "Reference"
+      "Reference",
+      "Vehicle"
     ],
     "source": "https://x.com/MemeioYT/status/2124773456231444900",
     "embed": "https://x.com/MemeioYT/status/2124773456231444900",
@@ -1195,9 +1214,12 @@
       [
         -1586,
         -3593,
-        "Finale: LPL Turtle Head Power Station (Reactor 2, 19:00–06:00) — Enter 2002 Malibu Club Portal"
+        "Finale: LPL Turtle Head Power Station (Reactor 2, 19:00–06:00) — Enter 2002 Malibu Club Portal & claim Western Malibu Zombie Bobber"
       ]
-    ]
+    ],
+    "stepLinks": {
+      "13": "western-malibu-zombie-bobber"
+    }
   },
   {
     "id": "spongebob-pineapple-bus-stop",
@@ -1624,7 +1646,7 @@
     "content": [
       "Along Shore Drive in East Ocean Beach—right next to the Cortez Hotel and across from the Sandy Muscles beach gym—stands the Sunlite Motel, a direct architectural recreation of the Miami Beach motel from Brian De Palma’s 1983 crime classic Scarface. To trigger the first half of the Easter egg, visit the motel between 12:00 PM and 1:00 PM in-game time, walk up the front staircase beneath the red awning to the second floor, and try to open the locked Apartment 3C door on the right while listening to the muffled struggle inside.",
       "Do not walk back down the front stairs; instead, continue along the upper balcony walkway, descend the rear staircase into the back alley, and loop around to the front street. A scripted street scene immediately plays out as a getaway convertible speeds off, leaving a man in a yellow shirt (referencing Hector \"The Toad\") gunned down on the asphalt. Follow the blood trail back upstairs into the now-unlocked Apartment 3C to discover a grisly chainsaw bathroom crime scene, cash, contraband, and the unique suppressed Little Friend W-10 Micro SMG lying on the floor.",
-      "The Scarface tribute continues over on the southeastern waterfront of Waxman Island (between mainland Vice City and Starfish Island). Parked between the boat trailers at the waterside boat yard is Tony Montana’s classic maroon convertible—an Albany Cereza Manana with bloodstains across the front seats. Walking behind the convertible and opening the trunk prompts you to loot the folded shirt inside, permanently unlocking Tony Montana’s iconic red tiger-print Hawaiian shirt in Jason’s wardrobe."
+      "The Scarface tribute continues over on the southeastern waterfront of Waxman Island (between mainland Vice City and Starfish Island). Parked between the boat trailers at the waterside boat yard during the daytime is Tony Montana’s classic maroon convertible—an <a href=\"#/vehicles/albany-cereza-manana\">Albany Cereza Manana</a> with bloodstains across the front seats. Walking behind the convertible and breaking into the trunk prompts you to loot the folded shirt inside, permanently unlocking Tony Montana’s iconic red tiger-print Hawaiian shirt for both Jason and Lucia (note: the car itself sits locked with no tracker, so looting the trunk does not log the Standout vehicle as Found—you still need to scan it with WAiNK or break in and sit inside)."
     ],
     "author": "xGarbett",
     "date": "2026-11-24",
@@ -2595,11 +2617,11 @@
   {
     "id": "psychic-rita-grayson-palm-reading",
     "title": "Psychic Rita's Palm Reading",
-    "description": "Pay $50 to visit Psychic Rita in Grayson for a dynamic palm reading.",
+    "description": "Visit Psychic Rita solo after 9:00 PM in Grayson for a $50 dynamic palm reading—and an explosive secret finale on repeat visits.",
     "content": [
-      "Inside a storefront in the rural town of Grayson in Lummox County (distinct from the Ocean Beach Psychic Readings shop), players can sit down with Psychic Rita for a $50 palm reading that appears to react dynamically to how you have been playing GTA 6.",
-      "While viral clips shared by moreno1_angel claim Rita predicts the game's endings, she never directly spoils ending cutscenes or references Family Savings; instead, her readings read your save progress, completed mysteries, and two of the game's core ending-shaping metrics—Relationship Status (such as calling out a strained bond between Jason and Lucia) and Criminal Profile.",
-      "Keep an eye on the table after paying: Rita occasionally nods off mid-session, giving sneaky players a prompt window to grab their $50 back, while nagging her with repeated readings escalates into a comedic electrical power surge and explosion gag."
+      "Inside the purple-lit \"3rd Eye Psychic\" storefront in the rural town of Grayson in Lummox County (distinct from the Ocean Beach Psychic Readings shop), players can sit down with Psychic Rita for a $50 palm reading that dynamically reacts to how you have been playing GTA 6. Visit solo after 9:00 PM (21:00) in-game, and drive or walk over rather than fast-traveling directly to the house—fast-traveling straight there can leave the front door locked.",
+      "While viral clips shared by moreno1_angel claim Rita predicts the game’s endings, she never directly spoils ending cutscenes or references Family Savings; instead, her readings read your save progress, completed mysteries (including supernatural Easter Eggs), and two of the game’s core ending-shaping metrics—Relationship Status (such as calling out a strained bond between Jason and Lucia) and Criminal Profile.",
+      "Keep an eye on the table after paying: Rita occasionally nods off mid-session, giving sneaky players a prompt window to grab their $50 back. Returning for repeated sessions eventually triggers a secret finale (typically around your 5th visit), where she refuses payment for a free reading that ends in a supernatural power surge and explosion—permanently killing Rita and locking out future readings, so keep a manual save beforehand if you want to check her commentary later."
     ],
     "author": "moreno1_angel",
     "date": "2026-11-28",
