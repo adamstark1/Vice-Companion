@@ -795,11 +795,12 @@
   {
     "id": "truffade-andrew-nodes-thrax",
     "title": "Truffade Andrew Node's Thrax",
-    "description": "Fastest road-car reward in the Ultra Luxe set (9.2 Speed)—unlocked at Andrew Node's Starfish Island mansion (sells for $21,250).",
+    "description": "Unlocked at Andrew Node's Starfish Island mansion.",
     "content": [
-      "Found inside Andrew Node's mansion garage on Starfish Island once unlocked via the Chapter 3 'No Flusher' quest (find 10 tags and enter Ocean Beach hideout keypad 8554013). Once inside, the car itself spawns unlocked with a traditional key and no tracker (no Key Cloner required).",
-      "With no tracker installed, you can register it at Moses (Watkins Auto Parts) or Pay 'n' Spray for $70,000, or sell it for $21,250 ($23,375 with GTA+).",
-      "Respawns in the garage until registered or sold."
+      "Found inside Andrew Node's mansion garage on Starfish Island once unlocked via the Chapter 3 'No Flusher' quest (<a href=\"#/easter-eggs/no-flushers-conspiracy\">No Flushers Conspiracy</a> &amp; <a href=\"#/easter-eggs/no-flushers-conspiracy-pt2\">Pt. 2</a>—find 10 tags and enter Ocean Beach hideout keypad 8554013). Once inside, the car itself spawns unlocked with a traditional key and no tracker.",
+      "You can register it for $70,000, or sell it for $21,250 ($23,375 with GTA+).",
+      "Respawns in the garage until registered or sold.",
+      "Caution: Register without changing paint or body kit—respraying permanently overwrites its unique two-tone blue/black Standout finish (there is no factory reset), and players also report it can remove its +0.5 Speed / +0.3 Acceleration edge over a base Thrax."
     ],
     "class": "Supercars",
     "standoutSet": "Ultra Luxe",
@@ -823,8 +824,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      826,
-      428
+      820,
+      424
     ],
     "image": "images/vehicles/truffade-andrew-nodes-thrax.jpg"
   },
@@ -2441,10 +2442,10 @@
   {
     "id": "albany-verdant-buccaneer",
     "title": "Albany Verdant Buccaneer",
-    "description": "Find the Verdant Buccaneer parked at the M7 weed grow compound near Millport in eastern Lummox County.",
+    "description": "Parked at the M7 weed grow compound near Millport in eastern Lummox County.",
     "content": [
-      "Find the Verdant Buccaneer parked at the M7 weed grow compound near Millport in eastern Lummox County. Stylish lowrider kept at an M7 weed operation near Millport. Built from a '65 Albany Buccaneer.",
-      "M7 guards defend the grow site on sight; approach from cover or clear the perimeter first. It fetches around $6,440 at a buyer, or $2,800 to register in your own garage.",
+      "Find the stylist Verdant Buccaneer lowrider parked at the M7 weed grow compound near Millport in eastern Lummox County.",
+      "M7 guards defend the grow site; approach from cover or clear the perimeter first. It fetches around $6,440 at a buyer, or $2,800 to register in your own garage.",
       "Respawns at Millport on a 1–2 day cycle unless already registered to your garage."
     ],
     "class": "Muscle",
@@ -2468,8 +2469,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -1377,
-      7122
+      -1376,
+      7113
     ],
     "image": "images/vehicles/albany-verdant-buccaneer.jpg",
     "tracker": "None"
@@ -2477,15 +2478,15 @@
   {
     "id": "declasse-truther-burrito",
     "title": "Declasse Truther Burrito",
-    "description": "Find the Truther Burrito parked outside a green house covered in 'SERA Is Real' conspiracy signs off Chestnut Drive in southern Millport.",
+    "description": "Parked outside a green house in southern Millport.",
     "content": [
-      "Find the Truther Burrito parked outside a green house covered in 'SERA Is Real' conspiracy signs off Chestnut Drive in southern Millport (a custom Leonida Man build based on the 1996-2002 Chevrolet Express).",
-      "The van spawns openly in the yard with no lock puzzle, so you can drive it straight to a Mod Shop. Part of the Leonida Man collection—registers for $2,400 and sells for about $2,150.",
+      "Find the Truther Burrito covered in 'SERA Is Real' conspiracy stickers parked outside a green house off Chestnut Drive in southern Millport.",
+      "The van spawns openly in the yard with no lock puzzle, so you can drive it straight to a Mod Shop. Part of the Leonida Man collection—registers for $2,400 and sells for around $1,300 at Pay 'n' Spray (up to $2,150–$2,365 via WAiNK / Fence).",
       "If you lose or wreck it before registering, check back in 1–2 in-game days for a fresh spawn."
     ],
     "class": "Vans",
     "standoutSet": "Leonida Man",
-    "sellPrice": 2150,
+    "sellPrice": 1300,
     "registerCost": 2400,
     "respawns": "Yes (1–2 days)",
     "seats": 2,
@@ -2504,11 +2505,12 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -947,
-      6231
+      -953,
+      6228
     ],
     "image": "images/vehicles/declasse-truther-burrito.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$1,300 ($2,150–$2,365 Fence)"
   },
   {
     "id": "calder-ocean-pearl-cb69",
@@ -3380,10 +3382,10 @@
   {
     "id": "bravado-bullion-gauntlet",
     "title": "Bravado Bullion Gauntlet",
-    "description": "Clear any blocking crates with a forklift and cut open the orange SCOOP container at the Millport container port for the Bullion Gauntlet.",
+    "description": "Clear any blocking crates with a forklift and cut open the orange SCOOP container.",
     "content": [
       "Clear any blocking crates with a forklift and cut open the orange SCOOP container at the Millport container port in Lummox County (requires Chapter 3 Cut-Off Tool).",
-      "Spawns with no tracker ('None'), registering at Moses or Pay 'n' Spray for $7,100 or selling for $16,460–$16,650 ($18,315 with GTA+).",
+      "It spawns with no tracker, and registering at Moses or Pay 'n' Spray costs $7,100. Sells for around $16,460–$16,650 ($18,315 with GTA+).",
       "Note: SCOOP container vehicles may not respawn once sold—register or store it if you want to keep it."
     ],
     "class": "Muscle",
@@ -3408,8 +3410,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -841,
-      7116
+      -836,
+      7103
     ],
     "image": "images/vehicles/bravado-bullion-gauntlet.jpg",
     "tracker": "None"
@@ -4278,12 +4280,12 @@
     "description": "Spawns at a Port Gellhorn residence after revisiting the spot several times, a couple of in-game days apart.",
     "content": [
       "Vandalized '84 Karin Rebel belonging to a Port Gellhorn newlywed who failed to respect his vows. Spawns at a Port Gellhorn residence after revisiting the spot several times, a couple of in-game days apart.",
-      "Unlock requirement: Revisit across multiple in-game days. Built for loose terrain (6.5/10 Off-Road rating) and pairs nicely with upgrades from Wasteland Off-Road. Keep it permanently for $6,750 registration, or flip it for $1,850.",
+      "Unlock requirement: Revisit across multiple in-game days. Built for loose terrain (6.5/10 Off-Road rating) and pairs nicely with upgrades from Wasteland Off-Road. Keep it permanently for $6,750 registration, or flip it for $1,100 initially (up to ~$1,850–$2,035 via Moses / Wish List).",
       "Respawns at this location whenever lost or abandoned, right up until you register it."
     ],
     "class": "Pickups",
     "standoutSet": "Leonida Man",
-    "sellPrice": 1850,
+    "sellPrice": 1100,
     "registerCost": 6750,
     "respawns": "Yes (until registered)",
     "seats": 2,
@@ -4306,7 +4308,8 @@
       3696
     ],
     "image": "images/vehicles/karin-busted-cheater-rebel.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$1,100 ($1,850 Wish List)"
   },
   {
     "id": "karin-brets-rebel",
@@ -4356,14 +4359,14 @@
   {
     "id": "vapid-finns-reclaimer",
     "title": "Vapid Finns Reclaimer",
-    "description": "Parked along Tallaloko Lake Rd outside Finns Diner and Bait in Millport (East Lummox County).",
+    "description": "Parked next to the Finn's Diner sign in Millport.",
     "content": [
-      "Parked along Tallaloko Lake Rd outside Finns Diner and Bait in Millport (East Lummox County)—a custom Leonida Man build based on the 1970 Vapid '70 Reclaimer (6th-gen Ford F-Series).",
-      "Claiming it as a personal ride runs $7,500 at Pay 'n' Spray (Standard Tracker), or you can fence it for roughly $2,165. Check back at Millport after 1–2 in-game days for a fresh spawn until registered."
+      "Parked along Tallaloko Lake Rd outside Finns Diner and Bait in Millport (East Lummox County)—a custom Leonida Man build based on the 1970 Vapid '70 Reclaimer.",
+      "Claiming it as a personal ride costs $7,500 at Pay 'n' Spray, or you can sell it for roughly $1,200 at Pay 'n' Spray (up to ~$2,165 via Fence / Wish List). Check back at Millport after 1–2 in-game days for a fresh spawn until registered."
     ],
     "class": "Pickups",
     "standoutSet": "Leonida Man",
-    "sellPrice": 2165,
+    "sellPrice": 1200,
     "registerCost": 7500,
     "respawns": "Yes (1–2 days)",
     "seats": 3,
@@ -4382,11 +4385,12 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -1211,
-      7013
+      -1215,
+      7006
     ],
     "image": "images/vehicles/vapid-finns-reclaimer.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$1,200 ($2,165 Wish List)"
   },
   {
     "id": "maibatsu-berserker-sanchez",
@@ -5076,11 +5080,11 @@
     "description": "Hidden behind a house in Grayson with a ghoulish Demolition Derby build.",
     "content": [
       "Demolition Derby '81 Declasse Walton—cannot be registered as a personal vehicle at Moses or Pay 'n' Spray.",
-      "Fences for around $670 ($575 in Poor condition) and respawns every 1–2 in-game days."
+      "Fences for around $575 in its found Poor condition (up to ~$670 repaired) and respawns every 1–2 in-game days."
     ],
     "class": "Pickups",
     "standoutSet": "Demolition Derby",
-    "sellPrice": 670,
+    "sellPrice": 575,
     "respawns": "Yes (1–2 days)",
     "seats": 2,
     "stats": {
@@ -5102,7 +5106,8 @@
       6757
     ],
     "image": "images/vehicles/declasse-gravekeeper-walton.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$575 (Poor) / $670 (Good)"
   },
   {
     "id": "declasse-fruit-outlet-walton",
@@ -5467,9 +5472,9 @@
   {
     "id": "lcc-hellraiser-avarus",
     "title": "LCC Hellraiser Avarus",
-    "description": "The Hellraiser Avarus is parked right out front of the neighborhood bar in Millport.",
+    "description": "Parked right out front of the neighborhood bar in Millport.",
     "content": [
-      "Striking, one-of-a-kind LCC Avarus with a custom finish. Discovered outside a bar in Millport. The Hellraiser Avarus is parked right out front of the neighborhood bar in Millport.",
+      "Striking, one-of-a-kind LCC Avarus with a custom finish. Discovered outside Jacob's Tavern in Millport.",
       "Registration costs $7,000, while selling it brings in around $1,900 depending on condition. Missed your shot or wrecked it on the getaway? Wait 1–2 in-game days and it resets right here."
     ],
     "class": "Motorcycles",
@@ -5894,11 +5899,11 @@
     "description": "The Flamingo Bobcat is parked in the gravel lot at the Belpoint ranger station, packed with lawn flamingos.",
     "content": [
       "The Flamingo Bobcat is parked in the gravel lot at the Belpoint ranger station, packed with lawn flamingos.",
-      "Pay 'n' Spray registration is $7,250; an undamaged sale pays roughly $1,950. Respawns at Belpoint on a 1–2 day cycle unless already registered to your garage."
+      "Pay 'n' Spray registration is $7,250; a direct sale pays roughly $900 (up to ~$1,700–$1,950 via Fence / Wish List). Respawns at Belpoint on a 1–2 day cycle unless already registered to your garage."
     ],
     "class": "Pickups",
     "standoutSet": "Leonida Man",
-    "sellPrice": 1950,
+    "sellPrice": 900,
     "registerCost": 7250,
     "respawns": "Yes (1–2 days)",
     "seats": 4,
@@ -5921,7 +5926,8 @@
       -554
     ],
     "image": "images/vehicles/declasse-flamingo-bobcat.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$900 ($1,950 Wish List)"
   },
   {
     "id": "maibatsu-punk-putter-caddy",
@@ -6700,12 +6706,12 @@
     "description": "The Burning Cypher is sealed inside a yellow SCOOP shipping container in Port Gellhorn.",
     "content": [
       "The Burning Cypher is sealed inside a yellow SCOOP shipping container in Port Gellhorn (a custom Stock Car build based on the BMW M2 (F87) with some design cues from the BMW M6 (F13) · BMW M8 (F92)).",
-      "Sealed inside a locked SCOOP shipping container—bring the Chapter 3 Cut-Off Tool to slice the lock open. On the road it posts 8 Speed and 8.3 Acceleration and pairs nicely with upgrades from Vice Auto Customs. You can register this Stock Car ride for $23,000 or cash it out for $6,250.",
+      "Sealed inside a locked SCOOP shipping container—bring the Chapter 3 Cut-Off Tool to slice the lock open. On the road it posts 8 Speed and 8.3 Acceleration and pairs nicely with upgrades from Vice Auto Customs. You can register this Stock Car ride for $23,000 or cash it out for $2,950 at Pay 'n' Spray (up to ~$6,250 via Randy / Wish List).",
       "Until you register it as a personal vehicle, it continues respawning here."
     ],
     "class": "Coupes",
     "standoutSet": "Stock Car",
-    "sellPrice": 6250,
+    "sellPrice": 2950,
     "registerCost": 23000,
     "respawns": "Yes (until registered)",
     "seats": 2,
@@ -6728,7 +6734,8 @@
       3035
     ],
     "image": "images/vehicles/ubermacht-burning-cypher.jpg",
-    "tracker": "Standard"
+    "tracker": "Standard",
+    "sellNote": "$2,950 ($6,250 Wish List)"
   },
   {
     "id": "ubermacht-bareback-cypher",
@@ -7055,11 +7062,11 @@
     "description": "The Fatstaks Dubsta is parked at a luxury mansion on Starfish Island.",
     "content": [
       "The Fatstaks Dubsta is parked at a luxury mansion on Starfish Island.",
-      "It fetches around $5,650 at a buyer, or $20,750 to register in your own garage. Missed your shot or wrecked it on the getaway? Wait 1–2 in-game days and it resets right here."
+      "It fetches around $2,650 at Pay 'n' Spray (up to ~$5,650 via Fence / Wish List), or $20,750 to register in your own garage. Missed your shot or wrecked it on the getaway? Wait 1–2 in-game days and it resets right here."
     ],
     "class": "SUVs",
     "standoutSet": "Ultra Luxe",
-    "sellPrice": 5650,
+    "sellPrice": 2650,
     "registerCost": 20750,
     "respawns": "Yes (1–2 days)",
     "seats": 4,
@@ -7082,7 +7089,8 @@
       337
     ],
     "image": "images/vehicles/benefactor-fatstaks-dubsta.jpg",
-    "tracker": "Standard"
+    "tracker": "Standard",
+    "sellNote": "$2,650 ($5,650 Wish List)"
   },
   {
     "id": "bottcher-meteor-duster",
@@ -8255,11 +8263,11 @@
     "description": "Stored inside an industrial warehouse in southern Balsero (near the Salton border). Step into the bay to claim the green-finished Western Cultist Nightblade.",
     "content": [
       "Stored inside an industrial warehouse in southern Balsero (just across the Salton border). Step into the bay to claim the green-finished Western Cultist Nightblade, giving the Western Nightblade a distinctive Chopper makeover.",
-      "Keep it permanently for $9,250 registration at Moses or Pay 'n' Spray, or flip it for $2,500. Wait 1–2 in-game days and it resets in Balsero unless already registered to your garage."
+      "Keep it permanently for $9,250 registration at Moses or Pay 'n' Spray, or flip it for $1,200 at Pay 'n' Spray (up to ~$2,500 via Fence / Wish List). Wait 1–2 in-game days and it resets in Balsero unless already registered to your garage."
     ],
     "class": "Motorcycles",
     "standoutSet": "Chopper",
-    "sellPrice": 2500,
+    "sellPrice": 1200,
     "registerCost": 9250,
     "respawns": "Yes (1–2 days)",
     "seats": 2,
@@ -8282,7 +8290,8 @@
       317
     ],
     "image": "images/vehicles/western-cultist-nightblade.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$1,200 ($2,500 Wish List)"
   },
   {
     "id": "lapwing-booty-bang-nimbus",
@@ -9489,12 +9498,12 @@
     "description": "Inside a garage at a large estate in Waning Sands.",
     "content": [
       "Inside a garage at a large estate in Waning Sands. Use the Key Cloner to unlock and claim the gold-accented Buckingham Gold Scarab Windsor.",
-      "Locked behind keyless security with an Advanced Tracker. Valued at around $15,100 on a clean sale, with permanent registration set at $31,650.",
+      "Locked behind keyless security with an Advanced Tracker. Valued at around $7,100 at Pay 'n' Spray (up to ~$15,100 via Randy / Wish List), with permanent registration set at $31,650.",
       "Check back at Waning Sands after 1–2 in-game days for a fresh spawn until it's registered."
     ],
     "class": "Coupes",
     "standoutSet": "Blinged Up",
-    "sellPrice": 15100,
+    "sellPrice": 7100,
     "registerCost": 31650,
     "tracker": "Advanced",
     "respawns": "Yes (1–2 days)",
@@ -9517,7 +9526,8 @@
       712,
       3692
     ],
-    "image": "images/vehicles/buckingham-gold-scarab-windsor.jpg"
+    "image": "images/vehicles/buckingham-gold-scarab-windsor.jpg",
+    "sellNote": "$7,100 ($15,100 Wish List)"
   },
   {
     "id": "schyster-flower-child-woodland",
@@ -9698,10 +9708,10 @@
   {
     "id": "bravado-driveshaft-youga",
     "title": "Bravado DriveShaft Youga",
-    "description": "Parked on the grass outside Jillian Jones's residence in Millport. Check the yard to claim the weathered '79 Bravado DriveShaft Youga.",
+    "description": "Parked on the grass outside Jillian Jones's residence in Millport.",
     "content": [
-      "Custom DriveShaft Famous '79 Youga XL spawning in Poor body condition.",
-      "WAiNK scans show a $2,775 sell value ($2,900 repaired/top), and Moses / Pay 'n' Spray registration costs $3,400 (no tracker).",
+      "Custom DriveShaft '79 Youga XL spawning in Poor body condition.",
+      "WAiNK scans show a $2,775 sell value ($2,900 repaired), and Moses / Pay 'n' Spray registration costs $3,400.",
       "Respawns every 1–2 in-game days until registered or sold."
     ],
     "class": "Vans",
@@ -9840,14 +9850,14 @@
   {
     "id": "western-oxygen-zombie-bobber",
     "title": "Western Oxygen Zombie Bobber",
-    "description": "Parked in a commercial parking lot in Washington Beach. Sweep the lot to claim the retro twin-exhaust Western Oxygen Zombie Bobber.",
+    "description": "Parked in a commercial parking lot under a bridge in Washington Beach.",
     "content": [
-      "Parked in a commercial parking lot in Washington Beach. Sweep the lot to claim the retro twin-exhaust Western Oxygen Zombie Bobber, giving the Western Zombie Bobber a distinctive Hot Rods makeover.",
-      "Pay 'n' Spray registration is $12,500; an undamaged sale pays roughly $3,400. Wait 1–2 in-game days and it resets in Washington Beach unless already registered to your garage."
+      "Parked in a commercial parking lot under a bridge in Washington Beach. Sweep the lot to claim the retro twin-exhaust Western Oxygen Zombie Bobber, giving the Western Zombie Bobber a distinctive Hot Rods makeover.",
+      "Pay 'n' Spray registration is $12,500; a direct sale pays roughly $1,600 (up to ~$3,400 via Moses / Wish List). Wait 1–2 in-game days and it resets unless already registered to your garage."
     ],
     "class": "Motorcycles",
     "standoutSet": "Hot Rods",
-    "sellPrice": 3400,
+    "sellPrice": 1600,
     "registerCost": 12500,
     "respawns": "Yes (1–2 days)",
     "seats": 2,
@@ -9870,7 +9880,8 @@
       1879
     ],
     "image": "images/vehicles/western-oxygen-zombie-bobber.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "sellNote": "$1,600 ($3,400 Wish List)"
   },
   {
     "id": "maibatsu-tropical-manchez",
@@ -10233,8 +10244,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      1755,
-      315
+      1507,
+      1577
     ],
     "image": "images/vehicles/benefactor-drequans-dubsta.jpg"
   },
