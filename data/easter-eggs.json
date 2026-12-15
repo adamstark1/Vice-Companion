@@ -2189,13 +2189,13 @@
     ]
   },
   {
-    "id": "four-horses-leonidan-supremacy-mystery",
-    "title": "Four Horses Mystery (Monument of Leonidan Supremacy)",
-    "description": "Follow the BURG Facility #1 cipher email across four horse landmarks in Leonida to unlock code 7304 at Evergreen Cabin, revealing a cult slideshow and unique Tallaloko Knife.",
+    "id": "four-horses-mystery",
+    "title": "Four Horses Mystery",
+    "description": "Follow the BURG Facility #1 cipher email across four horse landmarks in Leonida",
     "content": [
-      "Triggered from Chapter 2 onward, the \"Four Horses\" mystery begins inside BURG Underwater Facility #1 west of Mile Zero, where photographing Zanda Burg's laptop email points to Marcus Fielding's back-office computer inside Poppers Convenience Store at Watson Bay. Photographing Fielding's cipher email sends you across four equestrian and bell landmarks across Leonida—each hiding one digit of a four-number code.",
-      "Counting the horse statues and clues at Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater black bell (0)—whose ruined tower also hides a Meteorite Fragment—and the Monument of Leonidan Supremacy in Manifest Canyon (4) yields the keypad combination 7304. The Manifest Canyon horse also packs its own secrets: it wears a traffic cone on its head as a cheeky nod to Glasgow's Duke of Wellington statue, and visiting around midnight can trigger a violent lightning strike leaving scorched ground, fire, and bodies.",
-      "Take the code 7304 up to the locked Evergreen Cabin at Tallaloko Lakeside Resort in Lummox County (detailed in xGarbett's follow-up post https://x.com/xGarbett/status/2125946799730864246) and enter it on the upstairs door keypad. Inside sits a hidden cult room running a cycling projector slideshow of eerie in-world and developer imagery, alongside the unique Tallaloko Knife and a lockbox holding $67,200 in jewelry."
+      "Triggered from Chapter 2 onward, the \"Four Horses\" mystery begins inside BURG Underwater Facility #1 west of Mile Zero, where you must actually photograph Zanda Burg’s laptop email (merely opening and reading it is not enough) to point toward Marcus Fielding’s back-office computer inside Poppers Convenience Store at Watson Bay. Photographing Fielding’s cipher email as well sends you across four equestrian and bell landmarks across Leonida—each hiding one digit of a four-number code.",
+      "Counting the horse statues and clues at Blanco Memorial on Salton Memorial Island (7), Big Entrance on Dalton Island (3), the Tallaloko Amphitheater black bell (0)—whose ruined tower also hides a Meteorite Fragment—and the Monument of Leonidan Supremacy in Manifest Canyon (4) yields the keypad combination 7304. The Manifest Canyon horse also packs its own secrets: it wears a traffic cone on its head as a cheeky nod to Glasgow’s Duke of Wellington statue, and visiting around midnight can trigger a violent lightning strike leaving scorched ground, fire, and bodies.",
+      "Take the code 7304 up to the locked Evergreen Cabin at Tallaloko Lakeside Resort in Lummox County (detailed in <a href=\"https://x.com/xGarbett/status/2125946799730864246\" target=\"_blank\" rel=\"noopener noreferrer\">xGarbett’s follow-up post</a>) and enter it on the upstairs door keypad. Inside sits a hidden cult room running a cycling projector slideshow of eerie in-world and developer imagery, alongside the unique Tallaloko Knife and a lockbox holding $67,200 in jewelry."
     ],
     "author": "xGarbett",
     "date": "2026-11-26",
@@ -3409,7 +3409,7 @@
     "description": "Explore a villa in Capri packed with Red Dead Redemption 2 Spider Web mystery clues and other references.",
     "content": [
       "Tucked along Clovis Way in Capri (Mariana County), just west of Tortoise Lake, sits a cross-shaped luxury villa brimming with layered nods to Red Dead Redemption 2's infamous Spider Web mystery—whose real-world/in-game puzzle hunters famously spent years chasing.",
-      "Overhead, the estate's backyard hedges are trimmed into a massive question mark beside three concentric circles painted on the bottom of the pool—a geometric symbol that ties directly into the <a href=\"#/easter-eggs/four-horses-leonidan-supremacy-mystery\">Four Horses Mystery</a>. Heading inside reveals a painting depicting the green Jade Mask from Red Dead Redemption: Undead Nightmare alongside a Native American portrait, while an acoustic guitar propped outside points northeast past a utility pole toward a UFO-themed party north of Tortoise Lake in Capri—complementing another spider-mystery clue inside <a href=\"#/easter-eggs/brians-lockup-spider-mystery\">Brian's Lockup in Key Lento</a> (Chapter 1 missable).",
+      "Overhead, the estate's backyard hedges are trimmed into a massive question mark beside three concentric circles painted on the bottom of the pool—a geometric symbol that ties directly into the <a href=\"#/easter-eggs/four-horses-mystery\">Four Horses Mystery</a>. Heading inside reveals a painting depicting the green Jade Mask from Red Dead Redemption: Undead Nightmare alongside a Native American portrait, while an acoustic guitar propped outside points northeast past a utility pole toward a UFO-themed party north of Tortoise Lake in Capri—complementing another spider-mystery clue inside <a href=\"#/easter-eggs/brians-lockup-spider-mystery\">Brian's Lockup in Key Lento</a> (Chapter 1 missable).",
       "While exploring inside the villa where the trail begins, Jason can also pick up a wearable watch along with some extra jewelry and cash."
     ],
     "author": "xGarbett",
@@ -4862,6 +4862,176 @@
     "pos": [
       -5150,
       -5560
+    ]
+  },
+  {
+    "id": "budapest-goulash-challenge-radio",
+    "title": "Budapest Goulash Challenge (Kaleidoscope FM)",
+    "description": "Tune into Kaleidoscope FM to hear DJ Dicky (Jeremy Irons) recount attempting the Budapest Goulash Challenge—eating a gallon of goulash stew and swimming across the Danube.",
+    "content": [
+      "While driving around Leonida tuned to Kaleidoscope FM (GTA 6’s international pop and foreign-language cover station), listen closely to the between-track rambling of host DJ Dicky, voiced by Academy Award–winning actor Jeremy Irons.",
+      "In one memorable monologue, DJ Dicky claims \"you never really impressed a woman until you attempted the Budapest Goulash Challenge\"—described as downing an entire gallon of Hungarian goulash stew before trying to swim across the Danube. He jokes that he nearly drowned and woke up in a river ambulance with his Hungarian rescuers calling him a \"stupid boy,\" using the line to segue directly into Trevor M. Simpson & Hi Lo Singers’ cover of Garbage’s \"Stupid Girl.\" (Separately, classical station Symphony FM also plays Hungarian composer Franz Liszt’s Les préludes.)"
+    ],
+    "author": "Kaleidoscope FM",
+    "date": "2026-12-14",
+    "tags": [
+      "Vice City",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      11,
+      230
+    ]
+  },
+  {
+    "id": "car-enthusiast-movie-parody-posters",
+    "title": "Burnt Asphalt 13 & Car Enthusiast Posters",
+    "description": "Spot the \"Burnt Asphalt 13\" Fast & Furious movie parody poster on the VR Gamer’s bedroom wall alongside JDM and tuner posters inside Vice Auto Customs.",
+    "content": [
+      "Spotlit in a 9-photo showcase by FrancisOcean76, Leonida’s tuner culture hides one standout film parody right next to the <a href=\"#/easter-eggs/need-for-speed-the-run-parody-poster\">Peddle and Crank: Outlast (Need for Speed: The Run) poster</a> inside the VR Gamer’s Capri bedroom: a framed poster for \"Burnt Asphalt 13\" (billed as \"THIS YEAR’S BEST BURNT ASPHALT MOVIE — Jesse Reynolds\"), a direct spoof of the Fast & Furious franchise.",
+      "Elsewhere across Vice Auto Customs and local tuner mod shops, the walls are decorated with detailed JDM and car-enthusiast posters—most notably retro specs art for the Annis Elegy RH8 (象徴的なデザイン / \"Iconic Design\"), Karin Futo (N/A Inline 20v RWD), Karin Sultan (Sakiyama Racing), and a Street Imports Issue 297 \"Meds Special\" magazine poster."
+    ],
+    "author": "FrancisOcean76",
+    "date": "2026-12-13",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Movie",
+      "Reference"
+    ],
+    "source": "https://x.com/FrancisOcean76/status/2132163382719771120",
+    "embed": "https://x.com/FrancisOcean76/status/2132163382719771120",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6631,
+      67
+    ]
+  },
+  {
+    "id": "waning-sands-scam-call-center",
+    "title": "Scam Call Center (Waning Sands / Leaf Links)",
+    "description": "Break into a locked standalone garage on Flamingo Parkway (Waning Sands / Leaf Links border) to uncover a full phone-scam click farm and the Purple Drank hidden package.",
+    "content": [
+      "Completely unrelated to the main story, a locked standalone garage on Flamingo Parkway along the southeastern Waning Sands / Leaf Links border opens up into an elaborate hidden scam call center. Inside sits a massive rack of dozens of wired smartphones forming a click farm, tables stacked with burner phones, prepaid cards, and bundles of cash.",
+      "Check the walls for dark-comedy details: a whiteboard reading \"STICK TO THE SCRIPT!\", \"$53,060 + HOWARD\", and \"NOT CUSTOMERS! FRIENDS / NOT ‘SELLING’! HELPING / NOT ‘VICTIMS’\", beside a corkboard titled \"TOP TARGETS\" covered in photos of elderly victims—including a flyer warning \"BEWARE! MF HACKED MY WEBCAM!\". Don’t miss the Purple Drank hidden package sitting on the table to the right just inside the doorway."
+    ],
+    "author": "gachahori",
+    "date": "2026-12-13",
+    "tags": [
+      "Waning Sands",
+      "Reference"
+    ],
+    "source": "https://x.com/gachahori/status/2131978494175531234",
+    "embed": "https://x.com/gachahori/status/2131978494175531234",
+    "addedBy": "AdamStark",
+    "pos": [
+      815,
+      3502
+    ]
+  },
+  {
+    "id": "mount-chiliad-livestream-foiled-magazine",
+    "title": "Mt. Chiliad Livestream (FOILED Magazine) & Conspiracy Box",
+    "description": "Flip to page 59 of the FOILED conspiracy magazine to read a GTA V Mount Chiliad Mystery callback, plus find the red-stringed \"CONSPIRACY\" box.",
+    "content": [
+      "Inspect an issue of the examinable conspiracy magazine FOILED (Issue 329)—found on the dock outside the Gullet Marsh fishing shed, inside the <a href=\"#/easter-eggs/san-andreas-house-reference\">Belville Conspiracy Garage</a>, and on convenience-store magazine racks (such as Alpha Gas in Port Gellhorn or the Starlet Motel 24/7)—and flip to page 59 for a Bulletin Board segment titled \"TUNE IN TO OUR RECORD-BREAKING MT. CHILIAD LIVESTREAM.\"",
+      "In a direct jab at GTA V fans and streamers who spent over a decade chasing Mount Chiliad’s mural mystery, the blurb reports that reporter Stefan Haggard has camped atop Mount Chiliad for three calendar months (2,190 hours) livestreaming on Slouch and swearing he \"won’t stop livestreaming until something happens.\" Nearby columns joke about \"Skunk Ape Got My Wife Pregnant!\", cattle mutilations, and \"25G\" brainwashing—complementing the \"CONSPIRACY / BELIEVE YOUR TRUTH!\" box covered in red strings and Mount Chiliad pyramid-eye doodles."
+    ],
+    "author": "joshuagamer101",
+    "date": "2026-12-14",
+    "tags": [
+      "Grassrivers",
+      "Mariana County",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://x.com/joshuagamer101/status/2132311430334689298",
+    "embed": "https://x.com/joshuagamer101/status/2132311430334689298",
+    "addedBy": "AdamStark",
+    "pos": [
+      -4239,
+      -3696
+    ]
+  },
+  {
+    "id": "harper-crematorium-high-pensioners",
+    "title": "Getting High with Pensioners (Harper Crematorium)",
+    "description": "Stand in the vent smoke behind Harper Crematorium & Funeral Homes in Waning Sands to overhear elderly pensioners smoking weed and get Jason high.",
+    "content": [
+      "Behind Harper Crematorium & Funeral Homes in central Vinewood Beach (Waning Sands, Leonard County)—right next door to Sands of Time Assisted Living & Memory Care—walk around to the back garage wall where an exhaust vent/chimney pumps out thick smoke.",
+      "Linger in the smoke cloud to overhear an unseen gang of elderly retirement-home pensioners getting stoned inside and arguing over \"rocks\" (meteorites), while inhaling the secondhand fumes gives Jason a high screen effect—adding an extra punchline to Harper Crematorium’s upbeat 24/7 TV commercial."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-14",
+    "tags": [
+      "Waning Sands",
+      "Leonard County",
+      "Secret Quest"
+    ],
+    "source": "https://x.com/xGarbett/status/2132541203300139178",
+    "embed": "https://x.com/xGarbett/status/2132541203300139178",
+    "addedBy": "AdamStark",
+    "pos": [
+      325,
+      4582
+    ]
+  },
+  {
+    "id": "electric-fang-blacklight-arcade",
+    "title": "Electric Fang Blacklight Arcade Secret",
+    "description": "Play the back arcade cabinet inside Electric Fang Tattoo in Stockyard (Ultimate Edition) to bathe the shop in blacklight neon and unlock the \"Butterfly Lady\" tattoo and free FAILE shirts.",
+    "content": [
+      "Exclusive to GTA 6’s Ultimate Edition (and accessible from Chapter 1), Electric Fang Tattoo sits inside The Hub Gallery on Coral Avenue in Stockyard, Vice City—styled in crisp monochrome black-and-white artwork by real-world collective FAILE.",
+      "Walk to the arcade cabinet in the back and play a session to transform the entire room into glowing ultraviolet blacklight neon, play the \"White Lobster Dropper\" FAILE animated cartoon, reveal the \"Radiant Vices\" poster to unlock the unique \"Butterfly Lady\" tattoo, and unlock free FAILE T-shirts for both Jason and Lucia at nearby Stock 305."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-14",
+    "tags": [
+      "Vice City",
+      "Secret Quest",
+      "Clothing",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2132608492137758794",
+    "embed": "https://x.com/xGarbett/status/2132608492137758794",
+    "addedBy": "AdamStark",
+    "pos": [
+      -379,
+      1840
+    ]
+  },
+  {
+    "id": "hollow-earth-sinkhole-camp",
+    "title": "Hollow Earth Camp & Sinkhole Collapse",
+    "description": "Visit Andrew’s Hollow Earth camp west of Emerald Springs in Chapter 1 before it collapses into a flooded sinkhole in Chapter 2+, then visit Hotel Sapphire for the Hollow Earth Cap.",
+    "content": [
+      "Follow \"The Earth Is Hollow!\" roadside signs through Buckskin (west of Emerald Springs and south of the Starlet Motel in Kelly County) to find a grassy campsite staffed by conspiracy theorist Andrew beside his globe and blue \"Research Hollow Earth\" trailer. In Chapter 1, talk to Andrew to buy his missable \"I Dig The Truth\" T-shirt ($40), check inside his trailer for a stash of crystal, or optionally bring him a stolen excavator from a nearby worksite.",
+      "Be careful: advancing to Chapter 2+ (or returning after delivering the excavator) causes the ground beneath Andrew’s camp to cave in into a massive flooded sinkhole—swallowing his billboard stall, giant globe, trailer, and Andrew himself. Regardless of the collapse, you can also visit the second Hollow Earth exhibition inside Hotel Sapphire’s lobby on Oldby Island (Nautilus, Vice Beach) to pick up the unique Hollow Earth Cap off the display globe."
+    ],
+    "author": "Johnnys_wave",
+    "date": "2026-12-14",
+    "tags": [
+      "Kelly County",
+      "Vice Beach",
+      "Secret Quest",
+      "Clothing",
+      "Missable"
+    ],
+    "source": "https://x.com/Johnnys_wave/status/2132266985157546335",
+    "embed": "https://x.com/Johnnys_wave/status/2132266985157546335",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -4765,
+        2486,
+        "Step 1: Andrew’s Hollow Earth Camp (Buckskin, W of Emerald Springs) — Buy the \"I Dig The Truth\" shirt ($40) & loot crystal in Ch. 1 before the Ch. 2+ sinkhole collapse"
+      ],
+      [
+        1688,
+        1837,
+        "Step 2: Hotel Sapphire Lobby (Oldby Island / Nautilus, Vice Beach) — Grab the unique Hollow Earth Cap off the exhibition globe"
+      ]
     ]
   }
 ]
