@@ -114,7 +114,7 @@
     "title": "Bravado Love Fist Youga",
     "description": "Tour van decked out in Love Fist band graphics inside a VCIA hangar.",
     "content": [
-      "Parked inside a hangar at Vice City International Airport (VCIA) right beside the matching Love Fist jet, the Bravado Love Fist Youga wraps a '74 Bravado Youga in artwork for Vice City's infamous Scottish glam-metal band.",
+      "Parked inside a hangar at Vice City International Airport (VCIA) right beside the matching <a href=\"#/vehicles/buckingham-love-fist-shamal\">Love Fist jet</a>, the Bravado Love Fist Youga wraps a '74 Bravado Youga in artwork for Vice City's infamous Scottish glam-metal band.",
       "Part of the Throwback Standout set, it carries no tracker and can be claimed from Chapter 2 onward—registering for $5,400 at Moses or Pay 'n' Spray or selling for $1,450.",
       "It respawns inside the VCIA hangar every 1–2 in-game days unless permanently registered."
     ],
@@ -150,7 +150,7 @@
     "title": "Buckingham Love Fist Shamal",
     "description": "Flame-livery private jet branded for Love Fist, parked inside a hangar at VCIA.",
     "content": [
-      "Sitting in the same Vice City International Airport (VCIA) hangar complex as the Love Fist Youga, this Throwback Standout Buckingham Shamal covers the twin-engine private jet in blazing Love Fist flames and logos.",
+      "Sitting in the same Vice City International Airport (VCIA) hangar complex as the <a href=\"#/vehicles/bravado-love-fist-youga\">Love Fist Youga</a>, this Throwback Standout Buckingham Shamal covers the twin-engine private jet in blazing Love Fist flames and logos.",
       "Entering VCIA airspace or hangars draws Wanted attention if you aren't careful, and like other aircraft it carries no street stat bars or Pay 'n' Spray registration.",
       "If destroyed or abandoned, the Love Fist Shamal reliably respawns at the VCIA hangar every 1–2 in-game days."
     ],
@@ -320,7 +320,7 @@
     "title": "Sirius Axanthic Transgressor",
     "description": "Unlocked at Wyman's Scrapyard after scanning all 3 wreck parts in Port Gellhorn.",
     "content": [
-      "GTA 6 Ultimate Edition reward: after completing Wyman's '67 Dominator Buggy errand in Chapter 2, scan the wrecked Sirius Transgressor at Port Gellhorn, pay Wyman's $1,500 BuckMe restoration fee, and wait 1–2 in-game days to collect it at Wyman's Scrapyard near Capri.",
+      "GTA 6 Ultimate Edition reward: after completing <a href=\"#/vehicles/vapid-wymans-dominator-buggy\">Wyman's '67 Dominator Buggy</a> errand in Chapter 2, scan the wrecked Sirius Transgressor at Port Gellhorn, pay Wyman's $1,500 BuckMe restoration fee, and wait 1–2 in-game days to collect it at Wyman's Scrapyard near Capri.",
       "Registering the restored reward at Pay 'n' Spray costs just $100 (base database registration value is $21,500; stolen value is $6,060 while restored reward scans $15,000–$15,050).",
       "Once unlocked, store or register it so it isn't lost."
     ],
@@ -1096,7 +1096,7 @@
     "description": "Race-spec Granforma Zorrusso with bullet-resistant tires parked at a luxury mansion in Peacock Estates.",
     "content": [
       "Found in the southern mansion garage of Gil Reynolds' residence in Peacock Estates, the Granforma Tsunami Zorrusso is a track-prepped Street Racer supercar (8.3 Speed, 8.6 Acceleration, 4.0 Strength) outfitted with bullet-resistant tires that withstand spike strips and gunfire.",
-      "Unlike the Devil's Rope Gauntlet or Bourbon Windsor, its windows still shatter under direct gunfire—so rely on its speed and bulletproof tires rather than sitting in crossfire, and avoid swapping wheels at Euroform Automotive in case it removes the tire protection.",
+      "Unlike the <a href=\"#/vehicles/bravado-devils-rope-gauntlet\">Devil's Rope Gauntlet</a> or <a href=\"#/vehicles/buckingham-bourbon-windsor\">Bourbon Windsor</a>, its windows still shatter under direct gunfire—so rely on its speed and bulletproof tires rather than sitting in crossfire, and avoid swapping wheels at Euroform Automotive in case it removes the tire protection.",
       "Because it is alarmed and fitted with an Advanced Tracker, bring the Chapter 3 Key Cloner and keep moving at high speed (or complete Randy's Chapter 4 'Dale Mamba' request to clear Advanced Trackers) before registering it for $87,400 or selling it for $21,250. World Standout spawns like this Zorrusso respawn every 1–2 in-game days if destroyed or not yet claimed."
     ],
     "class": "Supercars",
@@ -1271,7 +1271,7 @@
   {
     "id": "buckingham-bourbon-windsor",
     "title": "Buckingham Bourbon Windsor",
-    "description": "Bullet-resistant pearlescent Buckingham Windsor Drop donk parked inside the Sound4Sound recording studio in Stockyard (sells for $24,000).",
+    "description": "Parked inside the Sound4Sound recording studio in Stockyard.",
     "content": [
       "Parked inside the northwestern photo studio of Sound4Sound Studio in Stockyard (enter via the west double doors to the left of the awning, then turn right), the Buckingham Bourbon Windsor turns a luxury Windsor Drop convertible into a lifted donk featuring bullet-resistant windows and bodywork.",
       "Keep the convertible roof closed and the windows rolled up for maximum gunfire protection during getaways, though heavy sustained fire and shots from the rear can still get through. Avoid installing major body or window kit changes at Euroform Automotive (Luxury specialist), as modifying them can strip the bullet resistance.",
@@ -2092,7 +2092,7 @@
     "description": "Parked outside Fort Acid, the party house just north of Capri near Gellhorn Raceway.",
     "content": [
       "Parked outside Fort Acid, the party house just north of Capri near Gellhorn Raceway, the Bravado Acid Youga wraps a '79 Youga XL in bright hand-painted festival artwork right alongside the <a href=\"#/vehicles/bravado-elven-queen-youga\">Bravado Elven Queen Youga</a> and the <a href=\"#/easter-eggs/rdr2-spider-web-mystery-capri\">Spider Web Mystery Villa</a> UFO party site.",
-      "You can grab both the Acid Youga and Elven Queen Youga at Fort Acid in the same trip. You can register this Fine Art ride for $10,650 or cash it out for $2,900.",
+      "You can grab both the Acid Youga and <a href=\"#/vehicles/bravado-elven-queen-youga\">Elven Queen Youga</a> at Fort Acid in the same trip. You can register this Fine Art ride for $10,650 or cash it out for $2,900.",
       "Respawns at Gellhorn Raceway on a 1–2 day cycle unless already registered to your garage."
     ],
     "class": "Vans",
@@ -2128,7 +2128,7 @@
     "description": "Parked outside Fort Acid near Gellhorn Raceway.",
     "content": [
       "Sitting outside Fort Acid just north of Capri near Gellhorn Raceway, the Bravado Elven Queen Youga dresses a '79 Youga XL in custom fantasy airbrush art right next to the <a href=\"#/vehicles/bravado-acid-youga\">Bravado Acid Youga</a> and the <a href=\"#/easter-eggs/rdr2-spider-web-mystery-capri\">Capri UFO party spot</a>.",
-      "Parked right next to the Acid Youga at Fort Acid—collect both vans in one visit. Pay 'n' Spray registration is $3,200; an undamaged sale pays roughly $2,900.",
+      "Parked right next to the <a href=\"#/vehicles/bravado-acid-youga\">Acid Youga</a> at Fort Acid—collect both vans in one visit. Pay 'n' Spray registration is $3,200; an undamaged sale pays roughly $2,900.",
       "If you lose or wreck it before registering, check back in 1–2 in-game days for a fresh spawn."
     ],
     "class": "Vans",
@@ -3598,7 +3598,7 @@
     "description": "Reinforced off-road Gunrunner Kamacho with a front recovery winch stored in the southeast bay of the Leonida Carrier Warehouse in Balsero.",
     "content": [
       "Enter via the west garage to reach the Canis Gunrunner Kamacho stored in the southeast bay of the Leonida Carrier Warehouse in Balsero.",
-      "Built for loose terrain (7.2/10 Off-Road rating, 5.4 Strength) with an armored/reinforced chassis and pre-installed front recovery winch—not fully bulletproof like the Gauntlet or Windsor, but rugged enough to smash through police roadblocks and soak extra damage. It pairs well with upgrades from Wasteland Off-Road and has no tracker, fetching around $16,140 at a buyer or $6,700 to register in your own garage.",
+      "Built for loose terrain (7.2/10 Off-Road rating, 5.4 Strength) with an armored/reinforced chassis and pre-installed front recovery winch—not fully bulletproof like the <a href=\"#/vehicles/bravado-devils-rope-gauntlet\">Gauntlet</a> or <a href=\"#/vehicles/buckingham-bourbon-windsor\">Windsor</a>, but rugged enough to smash through police roadblocks and soak extra damage. It pairs well with upgrades from Wasteland Off-Road and has no tracker, fetching around $16,140 at a buyer or $6,700 to register in your own garage.",
       "Another one spawns in Balsero every 1–2 in-game days until you register it."
     ],
     "class": "SUVs",
@@ -5217,7 +5217,7 @@
     "title": "Bravado Circles of Hell Youga",
     "description": "Parked at the Satanist house in Port Gellhorn; shares this spawn with the Driveshaft Marshall.",
     "content": [
-      "Parked at the Satanist house in Port Gellhorn; shares this spawn with the Driveshaft Marshall—'79 Bravado Youga XL with a metal-inspired design, owned by some Satanists in Port Gellhorn.",
+      "Parked at the Satanist house in Port Gellhorn; shares this spawn with the <a href=\"#/vehicles/vapid-driveshaft-marshall\">Driveshaft Marshall</a>—'79 Bravado Youga XL with a metal-inspired design, owned by some Satanists in Port Gellhorn.",
       "Claiming it as a personal ride runs $3,200 at Pay 'n' Spray, or you can fence it for roughly $2,900. If you lose or wreck it before registering, check back in 1–2 in-game days for a fresh spawn."
     ],
     "class": "Vans",
@@ -6944,10 +6944,10 @@
   {
     "id": "dinka-crushed-velvet-double-t",
     "title": "Dinka Crushed Velvet Double-T",
-    "description": "The Crushed Velvet Double-T is parked outside the Sound4Sound recording studio in Stockyard.",
+    "description": "Parked outside the Sound4Sound recording studio in Stockyard.",
     "content": [
       "The Crushed Velvet Double-T is parked outside the Sound4Sound recording studio in Stockyard.",
-      "Just a couple blocks away from the Sunrise Emperor spawn in Stockyard—grab both on one loop. Valued around $1,700 on a clean sale, with permanent registration set at $6,250.",
+      "Just a couple blocks away from the <a href=\"#/vehicles/albany-sunrise-emperor\">Sunrise Emperor</a> spawn in Stockyard—grab both on one loop. Valued around $1,700 on a clean sale, with permanent registration set at $6,250.",
       "Respawns at Stockyard on a 1–2 day cycle unless already registered to your garage."
     ],
     "class": "Motorcycles",
@@ -7196,7 +7196,7 @@
     "description": "The Sunrise Emperor parks in a mural-lined Stockyard alley, with an indoor garage spawn just north.",
     "content": [
       "The Sunrise Emperor parks in a mural-lined Stockyard alley, with an indoor garage spawn just north. Unique lowrider built out of an '85 Albany Emperor, found down an alleyway in Stockyard.",
-      "Check the northern indoor garage if the mural alley is empty; Sound4Sound's Double-T is also nearby. Claiming it as a personal ride runs $5,650 at Pay 'n' Spray, or you can fence it for roughly $1,550.",
+      "Check the northern indoor garage if the mural alley is empty; <a href=\"#/vehicles/dinka-crushed-velvet-double-t\">Sound4Sound's Double-T</a> is also nearby. Claiming it as a personal ride runs $5,650 at Pay 'n' Spray, or you can fence it for roughly $1,550.",
       "Respawns after 1–2 in-game days if not yet registered."
     ],
     "class": "Sedans",

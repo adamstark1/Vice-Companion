@@ -4980,10 +4980,11 @@
   {
     "id": "electric-fang-blacklight-arcade",
     "title": "Electric Fang Blacklight Arcade Secret",
-    "description": "Play the back arcade cabinet inside Electric Fang Tattoo in Stockyard (Ultimate Edition) to bathe the shop in blacklight neon and unlock the \"Butterfly Lady\" tattoo and free FAILE shirts.",
+    "description": "Visit Electric Fang Tattoo in Stockyard (Ultimate Edition) at night and follow the back arcade sequence to bathe the shop in blacklight neon, unlock the \"Butterfly Lady\" tattoo ($6,620), claim free FAILE shirts at Stock 305, and watch the \"White Lobster Dropper\" cartoon.",
     "content": [
       "Exclusive to GTA 6’s Ultimate Edition (and accessible from Chapter 1), Electric Fang Tattoo sits inside The Hub Gallery on Coral Avenue in Stockyard, Vice City—styled in crisp monochrome black-and-white artwork by real-world collective FAILE.",
-      "Walk to the arcade cabinet in the back and play a session to transform the entire room into glowing ultraviolet blacklight neon, play the \"White Lobster Dropper\" FAILE animated cartoon, reveal the \"Radiant Vices\" poster to unlock the unique \"Butterfly Lady\" tattoo, and unlock free FAILE T-shirts for both Jason and Lucia at nearby Stock 305."
+      "Visit the shop at night (during daytime the back arcade cabinet stays powered off / out of order with no interaction prompt; step away and return at night if the interior stayed loaded) and follow the sequence in order:",
+      "1) Interact with the back arcade cabinet to transform the room into glowing ultraviolet blacklight neon. 2) Inspect the illuminated \"Radiant Vices\" poster to unlock the secret \"Butterfly Lady\" back tattoo ($6,620—it does not appear in the catalog beforehand). 3) Get the \"Butterfly Lady\" inked onto Jason or Lucia, then interact with the arcade cabinet again to reveal a new set of lights (and a blue sticky note on the wall); inspect those lights to trigger a notification for a free FAILE T-shirt at nearby Stock 305 on NE 15th St (Jason and Lucia unlock different shirt variants). 4) Interact with the arcade cabinet one final time to play the short \"White Lobster Dropper\" animated cartoon."
     ],
     "author": "xGarbett",
     "date": "2026-12-14",
