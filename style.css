@@ -234,6 +234,10 @@ footer p{margin:.9rem 0 0}
 .sub-pin-go:hover{color:var(--pink);transform:translateX(2px)}
 .sub-step-item.is-found .sub-pin-go:hover{color:var(--green)}
 .acts-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-top:1.5rem}
+.thread-patch{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin-top:.85rem;font-size:.8rem;color:#8d869a}
+.patch-badge{--ls:.08em;--px:.52rem;display:inline-flex;align-items:center;justify-content:center;padding:.28rem calc(var(--px) - var(--ls)) .2rem var(--px);border:1px solid var(--line);border-radius:3px;font:700 .7rem/1 Inter,sans-serif;letter-spacing:var(--ls);text-transform:uppercase;color:#ddd5ea;background:rgba(255,255,255,.06)}
+.patch-badge.is-working{color:var(--green);border-color:rgba(37,244,154,.52);background:rgba(37,244,154,.12)}
+.patch-badge.is-patched{color:#ff6b8b;border-color:rgba(255,107,139,.52);background:rgba(255,107,139,.12)}
 .btn{padding:.6rem 1.2rem;border:1px solid var(--line);border-radius:99px;font-size:.9rem;font-weight:600;background:none;color:#fff;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
 .btn:hover{border-color:var(--pink);color:var(--pink)}
 @keyframes foundPop{0%{transform:scale(.82)}55%{transform:scale(1.18)}100%{transform:scale(1)}}

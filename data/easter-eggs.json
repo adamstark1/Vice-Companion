@@ -1357,14 +1357,18 @@
     ]
   },
   {
-    "id": "lucia-topless-glitch-npc-reactions",
-    "title": "Lucia Topless Glitch & Cut NPC Reactions",
-    "description": "Use an exploit at Bargain World in Port Gellhorn to trigger hidden NPC voice lines, phone cameras, and protective fights from Jason.",
+    "id": "lucia-topless-glitch",
+    "title": "Lucia Topless Glitch",
+    "description": "Use a changing-room and vehicle-trunk exploit at Bargain World in Port Gellhorn to trigger hidden NPC voice lines, phone cameras, and protective fights from Jason.",
     "content": [
-      "Although Grand Theft Auto VI offers no legitimate menu option to remove all of Lucia’s upper clothing in free roam, Rockstar Games still programmed full AI states, animations, and voiced dialogue for public nudity. When walking down Vice Beach or through the city with the glitch active, pedestrians visibly do double-takes, make shocked or flirty remarks, and pull out their smartphones to record or snap photos—leading the community to conclude that a topless or nudist toggle was either cut late in development or given dedicated developer failsafe reactions.",
-      "To trigger the glitch in free roam starting in Chapter 2, head to the Bargain World thrift store in southern Port Gellhorn and buy any long denim jacket (such as the Distressed Trucker Jacket). In the changing room, equip the jacket under Jackets > Denim, switch the wear style to Style 3 (closed), and press Triangle (PS5) / Y (Xbox) on Remove Tank Top so nothing is worn underneath. Back out to Saved Outfits, save/copy this outfit (Triangle / Y), and store it in your vehicle’s trunk (Square / X).",
-      "Switch into any different outfit (such as a one-piece dress), step outside the store, and equip a Bulletproof Vest via your loadout wheel (L1 -> R1 -> Body Armor, purchased from the counter at any Gun & Pawn shop). Walk to your car’s trunk (L1 -> R1 -> Swap Outfit) and swap back to the saved denim jacket outfit so the vest overrides the jacket, leaving only the armor on Lucia’s upper body. Run back into the store’s wardrobe, change your shoes to any other pair, and save the outfit once more.",
-      "Exit into the open world and destroy your body armor—either by dropping a frag grenade nearby or taking gunfire from police—and the vest will break without reloading an underlying shirt. Beyond random beachgoers snapping photos, walking down Vice Beach holding hands with Jason causes him to angrily confront and fight male NPCs who hit on Lucia, and even story NPCs like Port Gellhorn car fence Moses Watkins have dedicated voice lines asking why she isn’t wearing clothes."
+      "Although Grand Theft Auto VI offers no legitimate menu option to remove all of Lucia’s upper clothing in free roam, Rockstar Games still programmed full AI states, animations, and voiced dialogue for public nudity. Walking down Vice Beach or through the city with the glitch active causes pedestrians to visibly do double-takes, make shocked or flirty remarks, and pull out their smartphones to record or snap photos—while holding hands with Jason makes him angrily confront and fight male NPCs who hit on Lucia, and even story NPCs like Port Gellhorn car fence Moses Watkins have dedicated reaction lines.",
+      "<b>Note:</b> This original method worked prior to Update 1.003 (which fixed temporary upper-body clothing layers remaining after body armor breaks). To try it on an unpatched build starting in <b>Chapter 2</b>, head to <b>Bargain World</b> in southern Port Gellhorn and purchase any long denim jacket (such as the <b>Distressed Trucker Jacket</b>) plus a <b>Bulletproof Vest</b> from any <b>Gun &amp; Pawn</b> shop.",
+      "1. Enter the changing room at <b>Bargain World</b>, go to <b>Jackets &gt; Denim</b>, equip your long denim jacket, and switch its wear style to <b>Style 3 (Closed)</b>.",
+      "2. Press <b>Triangle / Y</b> on <b>Remove Tank Top</b> so nothing is worn underneath.",
+      "3. Back out to <b>Saved Outfits</b>, save/copy this outfit (<b>Triangle / Y</b>), and store it in your personal vehicle’s trunk (<b>Square / X</b>).",
+      "4. Switch into any different outfit (such as a one-piece dress), step outside, and equip a <b>Bulletproof Vest</b> via your loadout wheel (<b>L1 &rarr; R1 &rarr; Body Armor</b>).",
+      "5. Walk to your car’s trunk (<b>L1 &rarr; R1 &rarr; Swap Outfit</b>) and swap back to the saved denim jacket outfit so the armor overrides the jacket, leaving only the vest on Lucia’s upper body.",
+      "6. Run back into the store’s wardrobe, change your <b>shoes</b> to any other pair, save the outfit once more, then head outside and destroy your armor (drop a frag grenade nearby or take police gunfire) so it breaks without reloading an underlying shirt."
     ],
     "author": "Cranefomo",
     "date": "2026-11-26",
@@ -1376,9 +1380,56 @@
     "source": "https://x.com/Cranefomo/status/2126033168276787555",
     "embed": "https://x.com/Cranefomo/status/2126033168276787555",
     "addedBy": "AdamStark",
+    "patch": "1.002.002",
+    "patchStatus": "patched",
     "pos": [
       -6356,
       2777
+    ]
+  },
+  {
+    "id": "lucia-bottomless-glitch",
+    "title": "Lucia Bottomless Glitch",
+    "description": "Use a wardrobe exploit with items from De'Luge Swimwear and Alpha Sports to trigger Lucia's bottomless glitch.",
+    "content": [
+      "Even after Update 1.003 patched the original <a href=\"#/easter-eggs/lucia-topless-glitch\">Lucia Topless Glitch</a>, players uncovered a post-patch wardrobe layering exploit that removes Lucia’s bottoms in free roam. Just like the topless glitch, walking through Vice Beach or Vice City triggers Rockstar’s hidden nudity AI—pedestrians perform double-takes, stop to stare, pull out smartphones to record or snap photos, beachgoers shout comments and flirt, and Jason has unique reaction dialogue when interacting with Lucia.",
+      "To pull it off, you need four items bought from two stores: <b>Open Denim Cutoffs Shorts (Medium Faded Indigo)</b>, any <b>One-Piece Swimsuit</b>, and <b>any Bikini Top</b> from <b>De'Luge Swimwear</b> on Ocean Beach, plus the <b>Light Zipped Track Jacket (Teal &amp; Orange Brushstroke)</b> from <b>Alpha Sports</b> in Downtown Vice City. This works in <b>both a clothing store changing room and your safehouse wardrobe</b>—just never save the outfit.",
+      "1. Enter a <b>clothing store changing room</b> or your <b>safehouse wardrobe</b> after purchasing all four items.",
+      "2. Go to <b>Bottoms &gt; Shorts &gt; Denim</b> and equip the <b>Open Denim Cutoffs Shorts (Medium Faded Indigo)</b>.",
+      "3. Go to <b>One Pieces &gt; Swimsuits</b> and equip any <b>One-Piece Swimsuit</b>.",
+      "4. Go to <b>Tops &gt; Bikini Tops</b> and equip <b>any Bikini Top</b>.",
+      "5. Go to <b>Tops &gt; Jackets &gt; Sport</b>, highlight the <b>Light Zipped Track Jacket (Teal &amp; Orange Brushstroke)</b>, switch <b>Wear Style to 2/2</b> and equip it, then switch <b>Wear Style back to 1/2</b> and equip it once more.",
+      "6. Press <b>Circle / B</b> to back straight out of the menu without saving—the shorts briefly flash in the menu, then disappear completely once you exit.",
+      "<b>Note:</b> Lying down in a safehouse bed removes both Lucia’s <b>shoes</b> and the <b>track jacket</b> while keeping her bottomless indoors, but stepping back outside the safehouse afterward immediately resets everything and restores normal clothing."
+    ],
+    "author": "Jay Dunna",
+    "date": "2026-12-14",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Clothing"
+    ],
+    "source": "https://youtu.be/FhuU9jMA0lI",
+    "embed": "https://youtu.be/FhuU9jMA0lI",
+    "addedBy": "AdamStark",
+    "patch": "1.003.001",
+    "patchStatus": "working",
+    "pos": [
+      [
+        1869,
+        859,
+        "Step 1: De'Luge Swimwear (Ocean Beach) — Buy Open Denim Cutoffs Shorts, any One-Piece Swimsuit & any Bikini Top"
+      ],
+      [
+        1720,
+        1183,
+        "Step 2: Alpha Sports (Downtown Vice City) — Buy Light Zipped Track Jacket (Teal & Orange Brushstroke)"
+      ],
+      [
+        2015,
+        860,
+        "Step 3: Complete (Vice Beach Promenade) — Trigger the glitch in a changing room/wardrobe, then walk Ocean Drive & Vice Beach for NPC reactions"
+      ]
     ]
   },
   {

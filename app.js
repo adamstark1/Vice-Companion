@@ -192,6 +192,11 @@ function saveCachedUser(user) {
 
 const TRACKABLE_CATS = ['easter-eggs', 'vehicles'];
 const isTrackableCat = k => TRACKABLE_CATS.includes(k);
+const ID_ALIASES = {
+  'lucia-topless-glitch-npc-reactions': 'lucia-topless-glitch',
+  'lucia-bottomless-glitch-npc-reactions': 'lucia-bottomless-glitch'
+};
+const resolveAliasId = id => (typeof id === 'string' && ID_ALIASES[id]) ? ID_ALIASES[id] : id;
 
 function hasTrackableData() {
   return Boolean(data['easter-eggs'] && data.vehicles);
@@ -206,7 +211,8 @@ function sanitizeIds(arr) {
   const validKnown = hasTrackableData() ? new Set(getKnownTrackableItems().map(i => i.id)) : null;
   const seen = new Set();
   const out = [];
-  for (const x of arr) {
+  for (const rawId of arr) {
+    const x = resolveAliasId(rawId);
     if (typeof x === 'string' && VALID_ID_RE.test(x) && (!validKnown || validKnown.has(x)) && !seen.has(x)) {
       seen.add(x);
       out.push(x);
@@ -336,8 +342,9 @@ function sanitizeSubFoundRaw(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
   const hasData = hasTrackableData();
   let count = 0;
-  for (const [id, arr] of Object.entries(raw)) {
+  for (const [rawId, arr] of Object.entries(raw)) {
     if (count >= 2000) break;
+    const id = resolveAliasId(rawId);
     if (!VALID_ID_RE.test(id) || !Array.isArray(arr)) continue;
     let maxN = 2000;
     if (hasData) {
@@ -348,8 +355,12 @@ function sanitizeSubFoundRaw(raw) {
     }
     const clean = [...new Set(arr.filter(x => Number.isInteger(x) && x >= 0 && x < maxN))].sort((a, b) => a - b);
     if (clean.length) {
-      out[id] = new Set(clean);
-      count++;
+      if (!out[id]) {
+        out[id] = new Set(clean);
+        count++;
+      } else {
+        clean.forEach(x => out[id].add(x));
+      }
     }
   }
   return out;
@@ -1599,12 +1610,22 @@ function buildSubStepsChecklist(i, pts, cat = 'easter-eggs') {
   </details>`;
 }
 
+function renderPatchMeta(i) {
+  if (!i || (!i.patch && !i.patchStatus)) return '';
+  const st = String(i.patchStatus || '').trim().toLowerCase();
+  const verText = i.patch ? `Tested on Patch ${i.patch}` : '';
+  const cls = st === 'working' ? 'is-working' : st === 'patched' ? 'is-patched' : '';
+  const badge = st ? `<span class="patch-badge ${cls}">${st.toUpperCase()}</span>` : '';
+  return `<div class="thread-patch">${verText}${verText && badge ? ' · ' : ''}${badge}</div>`;
+}
+
 function showThread(id) {
   const list = data['easter-eggs'];
   if (!list) return false;
   const vehThread = $('#veh-thread');
   if (vehThread) vehThread.innerHTML = '';
-  const i = id ? list.find(x => x.id === id) : null;
+  const resolvedId = resolveAliasId(id);
+  const i = resolvedId ? list.find(x => x.id === resolvedId) : null;
   $('#ee-list').hidden = !!i;
   $('#ee-thread').hidden = !i;
   if (!i) {
@@ -1635,7 +1656,8 @@ function showThread(id) {
       ${i.source ? `<a class="btn" href="${i.source}" target="_blank" rel="noopener noreferrer">Original post ↗</a>` : ''}
       ${pts.length ? `<a class="btn" href="#/map/easter-eggs:${i.id}">${mapBtnLabel}</a>` : ''}
       <a class="btn star-btn" href="${REPO_URL}" target="_blank" rel="noopener noreferrer">★ Star Repo</a>
-    </div>`;
+    </div>
+    ${renderPatchMeta(i)}`;
   const cb = $('#found-cb');
   if (cb) {
     cb.onchange = () => {
@@ -3030,10 +3052,14 @@ function initMap(focus) {
   let markerKey = focus || '';
   let focusIdx = -1;
   if (markerKey && !markers[markerKey]) {
-    const m = markerKey.match(/^(.+):(\d+)$/);
-    if (m && markers[m[1]]) {
-      markerKey = m[1];
-      focusIdx = Number(m[2]);
+    const aliasFocus = markerKey.replace(/^([^:]+):([^:]+)(.*)$/, (_, cat, itemId, rest) => `${cat}:${resolveAliasId(itemId)}${rest}`);
+    if (markers[aliasFocus]) markerKey = aliasFocus;
+    else {
+      const m = aliasFocus.match(/^(.+):(\d+)$/);
+      if (m && markers[m[1]]) {
+        markerKey = m[1];
+        focusIdx = Number(m[2]);
+      }
     }
   }
 
