@@ -35,11 +35,19 @@ const SUBMIT_TYPES = {
 const PAGES = ['home', 'easter-eggs', 'outfits', 'vehicles', 'map', 'profile'];
 const CDN_IMG_BASE = 'https://cdn.jsdelivr.net/gh/adamstark1/Vice-Companion@main/';
 const USE_LOCAL_ASSETS = location.protocol === 'file:' || ['localhost', '127.0.0.1', ''].includes(location.hostname);
+const ASSET_VERSIONS = {
+  'images/vehicles/benefactor-drequans-dubsta.jpg': 2,
+  'images/vehicles/benefactor-freddies-dubsta.jpg': 2,
+  'images/vehicles/maibatsu-penumbra-paul-walker-tribute.jpg': 2,
+  'images/vehicles/pfister-comet-s2-hardtop.jpg': 2
+};
 function resolveAssetUrl(path) {
   if (!path) return '';
   if (/^(?:https?:|data:|blob:)/i.test(path)) return path;
   const clean = String(path).replace(/^\/+/, '');
-  return USE_LOCAL_ASSETS ? clean : CDN_IMG_BASE + clean;
+  const base = USE_LOCAL_ASSETS ? clean : CDN_IMG_BASE + clean;
+  const v = ASSET_VERSIONS[clean];
+  return v ? `${base}?v=${v}` : base;
 }
 const MAP_TILE_URL = 'https://cdn.jsdelivr.net/gh/rolux/gtadb.org@main/maps/tiles/6/day/{z}/{z},{y},{x}.jpg';
 const MAP_RANGES = {
