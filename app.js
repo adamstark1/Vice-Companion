@@ -1936,20 +1936,20 @@ function buildPopupItemHtml(entry, compact = false) {
     : `<span class="pop-tag"><i>${locLabel}</i></span>`;
   const stepText = pt.label ? (totalPts > 1 ? formatStepLabel(pt, idx) : pt.label) : '';
   const stepNote = stepText ? `<div class="pop-step">${stepText}</div>` : '';
+  const foundBox = '<span class="pop-found-box" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2.3 6.2L5 8.9 9.8 3.3"/></svg></span>';
   let subActsHtml = '';
   if (st.canTrack && st.isCustomMulti) {
     subActsHtml = `<div class="pop-sub-acts">${st.customSteps.map((lbl, sIdx) => {
       const done = isPointFound(i.id, sIdx);
-      return `<button class="pop-found-btn pop-sub-btn${done ? ' on' : ''}" type="button" data-found-id="${i.id}" data-found-idx="${sIdx}">${done ? '✓ ' : ''}${lbl}</button>`;
+      return `<button class="pop-found-btn pop-sub-btn${done ? ' on' : ''}" type="button" data-found-id="${i.id}" data-found-idx="${sIdx}">${foundBox}<span class="pop-found-txt">${lbl}</span></button>`;
     }).join('')}</div>`;
   }
   let foundBtnHtml = '';
   if (st.canTrack) {
-    const btnLabel = st.isCombinedMulti
-      ? (st.fullFound ? '✓ Found All' : 'Mark All Found')
-      : (st.ptFound ? '✓ Found' : 'Mark Found');
+    const markLbl = st.isCombinedMulti ? 'Mark All Found' : 'Mark Found';
+    const doneLbl = st.isCombinedMulti ? 'Found All' : 'Found';
     const subAttr = !st.isCombinedMulti && totalPts > 1 ? ` data-found-idx="${idx}"` : '';
-    foundBtnHtml = `<button class="pop-found-btn${st.ptFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}>${btnLabel}</button>`;
+    foundBtnHtml = `<button class="pop-found-btn${st.ptFound ? ' on' : ''}" type="button" data-found-id="${i.id}"${subAttr}><span class="pop-found-sizer" aria-hidden="true">${foundBox}<span>${markLbl}</span></span><span class="pop-found-inner">${foundBox}<span class="pop-found-txt"><span class="pf-mark">${markLbl}</span><span class="pf-done">${doneLbl}</span></span></span></button>`;
   }
   let vehMediaHtml = '';
   if (k === 'vehicles' && i.image) {
@@ -1990,6 +1990,7 @@ function buildClusterPopup(entries) {
 }
 
 const loadedVehMediaSet = new Set();
+let animatePinToggle = false;
 
 function vcMarkVehMediaLoaded(img) {
   if (!img) return;
@@ -2025,15 +2026,73 @@ function patchOpenPopupDom(m, nextHtml) {
 
     const curTags = cur.querySelector('.pop-tags');
     const nxtTags = nxt.querySelector('.pop-tags');
-    if (curTags && nxtTags) curTags.innerHTML = nxtTags.innerHTML;
+    if (curTags && nxtTags) {
+      const prevStatus = curTags.querySelector('.pop-tag-found') ? 'f' : curTags.querySelector('.pop-tag-partial') ? 'p' : '';
+      const nextStatus = nxtTags.querySelector('.pop-tag-found') ? 'f' : nxtTags.querySelector('.pop-tag-partial') ? 'p' : '';
+      curTags.innerHTML = nxtTags.innerHTML;
+      if (nextStatus && nextStatus !== prevStatus) {
+        const badge = curTags.querySelector('.pop-tag-found, .pop-tag-partial');
+        if (badge) badge.classList.add('is-pop');
+      }
+    }
+
+    const syncPopBtns = (curWrap, nxtWrap) => {
+      const curBtns = [...curWrap.querySelectorAll('.pop-found-btn')];
+      const nxtBtns = [...nxtWrap.querySelectorAll('.pop-found-btn')];
+      if (curBtns.length !== nxtBtns.length) return false;
+      for (let b = 0; b < curBtns.length; b++) {
+        const cb = curBtns[b];
+        const nb = nxtBtns[b];
+        if (cb.dataset.foundId !== nb.dataset.foundId || (cb.dataset.foundIdx ?? '') !== (nb.dataset.foundIdx ?? '')) return false;
+        const wasOn = cb.classList.contains('on');
+        const nextOn = nb.classList.contains('on');
+        const cm = cb.querySelector('.pf-mark');
+        const cd = cb.querySelector('.pf-done');
+        const nm = nb.querySelector('.pf-mark');
+        const nd = nb.querySelector('.pf-done');
+        const cSizer = cb.querySelector('.pop-found-sizer>span:last-child');
+        const nSizer = nb.querySelector('.pop-found-sizer>span:last-child');
+        if (cSizer && nSizer && cSizer.textContent !== nSizer.textContent) cSizer.textContent = nSizer.textContent;
+        const txt = cb.querySelector('.pop-found-txt');
+        if (cm && cd && nm && nd) {
+          if (cm.textContent !== nm.textContent) cm.textContent = nm.textContent;
+          if (cd.textContent !== nd.textContent) cd.textContent = nd.textContent;
+          if (txt && wasOn !== nextOn) {
+            const startW = txt.getBoundingClientRect().width;
+            const nextSpan = nextOn ? cd : cm;
+            const endW = nextSpan ? nextSpan.getBoundingClientRect().width : startW;
+            txt.style.width = `${startW}px`;
+            txt.offsetWidth;
+            txt.style.width = `${endW}px`;
+            clearTimeout(cb._vcWidthTimer);
+            cb._vcWidthTimer = setTimeout(() => { txt.style.width = ''; }, 280);
+          }
+        } else {
+          const ct = cb.querySelector('.pop-found-txt');
+          const nt = nb.querySelector('.pop-found-txt');
+          if (ct && nt) ct.textContent = nt.textContent;
+          else cb.innerHTML = nb.innerHTML;
+        }
+        cb.classList.toggle('on', nextOn);
+        if (wasOn !== nextOn) {
+          cb.classList.remove('is-pop', 'is-unpop');
+          cb.offsetWidth;
+          const animCls = nextOn ? 'is-pop' : 'is-unpop';
+          cb.classList.add(animCls);
+          clearTimeout(cb._vcAnimTimer);
+          cb._vcAnimTimer = setTimeout(() => cb.classList.remove('is-pop', 'is-unpop'), 450);
+        }
+      }
+      return true;
+    };
 
     const curActs = cur.querySelector('.pop-acts');
     const nxtActs = nxt.querySelector('.pop-acts');
-    if (curActs && nxtActs) curActs.innerHTML = nxtActs.innerHTML;
+    if (curActs && nxtActs && !syncPopBtns(curActs, nxtActs)) curActs.innerHTML = nxtActs.innerHTML;
 
     const curSub = cur.querySelector('.pop-sub-acts');
     const nxtSub = nxt.querySelector('.pop-sub-acts');
-    if (curSub && nxtSub) curSub.innerHTML = nxtSub.innerHTML;
+    if (curSub && nxtSub && !syncPopBtns(curSub, nxtSub)) curSub.innerHTML = nxtSub.innerHTML;
     else if (curSub && !nxtSub) curSub.remove();
     else if (!curSub && nxtSub && curActs) curActs.before(nxtSub.cloneNode(true));
   }
@@ -2044,7 +2103,24 @@ function updateMarkerVisual(m, icon, popupFactory) {
   const mapEl = $('#p-map');
   const mapVisible = Boolean(map && !(mapEl && mapEl.hidden));
   const wasOpen = mapVisible && m.isPopupOpen();
+  const prevIconCls = m.options && m.options.icon && m.options.icon.options ? (m.options.icon.options.className || '') : '';
+  const nextIconCls = icon && icon.options ? (icon.options.className || '') : '';
   m.setIcon(icon);
+  if (animatePinToggle && mapVisible && prevIconCls !== nextIconCls) {
+    const pinEl = m.getElement ? m.getElement() : null;
+    if (pinEl) {
+      const animCls = nextIconCls.includes('pin-found')
+        ? 'pin-anim-found'
+        : nextIconCls.includes('pin-partial')
+          ? 'pin-anim-partial'
+          : 'pin-anim-unfound';
+      pinEl.classList.remove('pin-anim-found', 'pin-anim-partial', 'pin-anim-unfound');
+      pinEl.offsetWidth;
+      pinEl.classList.add(animCls);
+      clearTimeout(pinEl._vcAnimTimer);
+      pinEl._vcAnimTimer = setTimeout(() => pinEl.classList.remove('pin-anim-found', 'pin-anim-partial', 'pin-anim-unfound'), 520);
+    }
+  }
   if (wasOpen) {
     const nextHtml = typeof popupFactory === 'function' ? popupFactory() : popupFactory;
     if (!patchOpenPopupDom(m, nextHtml)) {
@@ -2815,10 +2891,15 @@ function initMap(focus) {
       const id = btn.dataset.foundId;
       if (!id) return;
       const nextChecked = !btn.classList.contains('on');
-      if (btn.dataset.foundIdx !== undefined) {
-        toggleSubFound(id, Number(btn.dataset.foundIdx), nextChecked);
-      } else {
-        toggleFound(id, nextChecked);
+      animatePinToggle = true;
+      try {
+        if (btn.dataset.foundIdx !== undefined) {
+          toggleSubFound(id, Number(btn.dataset.foundIdx), nextChecked);
+        } else {
+          toggleFound(id, nextChecked);
+        }
+      } finally {
+        animatePinToggle = false;
       }
     }, true);
     map.on('click', e => {
