@@ -2204,14 +2204,18 @@ function initNightWebGL() {
     const fsSrc = `
       precision mediump float;
       uniform sampler2D u_tex;
+      uniform vec2 u_texel;
       varying vec2 v_uv;
+      float calcLum(vec3 c) {
+        return 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+      }
       void main() {
         vec3 c = texture2D(u_tex, v_uv).rgb;
         float mx = max(c.r, max(c.g, c.b));
         float mn = min(c.r, min(c.g, c.b));
         float diff = mx - mn;
         float sat = mx > 1e-5 ? diff / mx : 0.0;
-        float lum = 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+        float lum = calcLum(c);
 
         float hue = 0.0;
         if (diff > 1e-5) {
@@ -2222,11 +2226,23 @@ function initNightWebGL() {
           if (hue < 0.0) hue += 360.0;
         }
 
-        float waterW = (hue >= 165.0 && hue <= 235.0 && sat > 0.20)
-          ? min(1.0, (sat - 0.20) / 0.18) : 0.0;
+        float waterW = (hue >= 165.0 && hue <= 235.0 && sat > 0.24 && lum < 0.62)
+          ? min(1.0, (sat - 0.24) / 0.16) : 0.0;
 
-        float landShade = clamp((lum - 0.30) / 0.50, 0.0, 1.0);
-        vec3 col = vec3(0.082, 0.112, 0.172) + landShade * vec3(0.078, 0.098, 0.128);
+        float lumL = calcLum(texture2D(u_tex, v_uv - vec2(u_texel.x, 0.0)).rgb);
+        float lumR = calcLum(texture2D(u_tex, v_uv + vec2(u_texel.x, 0.0)).rgb);
+        float lumU = calcLum(texture2D(u_tex, v_uv - vec2(0.0, u_texel.y)).rgb);
+        float lumD = calcLum(texture2D(u_tex, v_uv + vec2(0.0, u_texel.y)).rgb);
+        float avgLum = 0.25 * (lumL + lumR + lumU + lumD);
+        float detail = clamp((lum - avgLum) * 1.55, -0.14, 0.18) * (1.0 - waterW);
+
+        float landShade = clamp((lum - 0.22) / 0.54, 0.0, 1.0);
+        float isBldg = (hue >= 185.0 && hue <= 235.0 && sat > 0.06 && lum > 0.48 && lum < 0.77)
+          ? min(1.0, (sat - 0.06) / 0.09) * (1.0 - waterW) : 0.0;
+        vec3 col = vec3(0.058, 0.082, 0.135)
+          + landShade * vec3(0.135, 0.155, 0.190)
+          + isBldg * vec3(0.064, 0.078, 0.098)
+          + detail * vec3(0.468, 0.523, 0.578);
 
         if (waterW > 0.0) {
           float depth = clamp((lum - 0.39) / 0.19, 0.0, 1.0);
@@ -2234,17 +2250,17 @@ function initNightWebGL() {
           col = mix(col, wcol, waterW);
         }
 
-        if (lum > 0.72 && waterW < 0.5) {
+        if (lum > 0.75 && waterW < 0.5) {
           bool isSand = hue >= 25.0 && hue <= 68.0 && sat > 0.23 && lum < 0.78;
           if (!isSand) {
-            float roadRaw = clamp((lum - 0.72) / 0.14, 0.0, 1.0);
+            float roadRaw = clamp((lum - 0.75) / 0.12, 0.0, 1.0);
             float satMask = max(0.0, 1.0 - max(0.0, (sat - 0.22) * 2.5));
             float rw = clamp(roadRaw * satMask, 0.0, 1.0) * (1.0 - waterW);
-            col = mix(col, vec3(0.44, 0.53, 0.66), rw);
+            col = mix(col, vec3(0.48, 0.57, 0.70), rw);
           }
         }
 
-        gl_FragColor = vec4(col, 1.0);
+        gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
       }
     `;
 
@@ -2272,6 +2288,7 @@ function initNightWebGL() {
     const loc = gl.getAttribLocation(prog, 'a_pos');
     gl.enableVertexAttribArray(loc);
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const texelLoc = gl.getUniformLocation(prog, 'u_texel');
 
     const tex = gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, tex);
@@ -2285,7 +2302,7 @@ function initNightWebGL() {
       nightGlState = null;
     });
 
-    nightGlState = { canvas, gl, tex };
+    nightGlState = { canvas, gl, tex, texelLoc };
     return nightGlState;
   } catch {
     nightGlState = false;
@@ -2300,12 +2317,13 @@ function renderNightTile(img, onReady) {
   const glState = initNightWebGL();
   if (glState) {
     try {
-      const { canvas, gl, tex } = glState;
+      const { canvas, gl, tex, texelLoc } = glState;
       if (canvas.width !== w || canvas.height !== h) {
         canvas.width = w;
         canvas.height = h;
       }
       gl.viewport(0, 0, w, h);
+      if (texelLoc) gl.uniform2f(texelLoc, 1.0 / w, 1.0 / h);
       gl.bindTexture(gl.TEXTURE_2D, tex);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
@@ -2358,65 +2376,85 @@ function remapNightTileCanvas(img, canvas) {
     return;
   }
   const d = imgData.data;
-  for (let i = 0, len = d.length; i < len; i += 4) {
-    const r0 = d[i] / 255;
-    const g0 = d[i + 1] / 255;
-    const b0 = d[i + 2] / 255;
-    const mx = r0 > g0 ? (r0 > b0 ? r0 : b0) : (g0 > b0 ? g0 : b0);
-    const mn = r0 < g0 ? (r0 < b0 ? r0 : b0) : (g0 < b0 ? g0 : b0);
-    const diff = mx - mn;
-    const sat = mx > 1e-5 ? diff / mx : 0;
-    const lum = 0.2126 * r0 + 0.7152 * g0 + 0.0722 * b0;
+  const lumBuf = new Float32Array(w * h);
+  for (let p = 0, i = 0; p < lumBuf.length; p++, i += 4) {
+    lumBuf[p] = (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255;
+  }
+  for (let y = 0; y < h; y++) {
+    const ym = y > 0 ? y - 1 : 0;
+    const yp = y < h - 1 ? y + 1 : h - 1;
+    for (let x = 0; x < w; x++) {
+      const xm = x > 0 ? x - 1 : 0;
+      const xp = x < w - 1 ? x + 1 : w - 1;
+      const p = y * w + x;
+      const i = p * 4;
+      const r0 = d[i] / 255;
+      const g0 = d[i + 1] / 255;
+      const b0 = d[i + 2] / 255;
+      const mx = r0 > g0 ? (r0 > b0 ? r0 : b0) : (g0 > b0 ? g0 : b0);
+      const mn = r0 < g0 ? (r0 < b0 ? r0 : b0) : (g0 < b0 ? g0 : b0);
+      const diff = mx - mn;
+      const sat = mx > 1e-5 ? diff / mx : 0;
+      const lum = lumBuf[p];
 
-    let hue = 0;
-    if (diff > 1e-5) {
-      if (mx === r0) hue = ((g0 - b0) / diff) % 6;
-      else if (mx === g0) hue = (b0 - r0) / diff + 2;
-      else hue = (r0 - g0) / diff + 4;
-      hue *= 60;
-      if (hue < 0) hue += 360;
-    }
-
-    const waterW = (hue >= 165 && hue <= 235 && sat > 0.20)
-      ? Math.min(1, (sat - 0.20) / 0.18) : 0;
-
-    let landShade = (lum - 0.30) / 0.50;
-    if (landShade < 0) landShade = 0;
-    else if (landShade > 1) landShade = 1;
-    let br = 0.082 + landShade * 0.078;
-    let bg = 0.112 + landShade * 0.098;
-    let bb = 0.172 + landShade * 0.128;
-
-    if (waterW > 0) {
-      let depth = (lum - 0.39) / 0.19;
-      if (depth < 0) depth = 0;
-      else if (depth > 1) depth = 1;
-      const wr = 0.014 + depth * 0.068;
-      const wg = 0.042 + depth * 0.135;
-      const wb = 0.098 + depth * 0.235;
-      br = br * (1 - waterW) + wr * waterW;
-      bg = bg * (1 - waterW) + wg * waterW;
-      bb = bb * (1 - waterW) + wb * waterW;
-    }
-
-    if (lum > 0.72 && waterW < 0.5) {
-      const isSand = hue >= 25 && hue <= 68 && sat > 0.23 && lum < 0.78;
-      if (!isSand) {
-        let roadRaw = (lum - 0.72) / 0.14;
-        if (roadRaw > 1) roadRaw = 1;
-        const satMask = 1 - Math.max(0, (sat - 0.22) * 2.5);
-        let rw = roadRaw * (satMask > 0 ? satMask : 0);
-        if (rw > 1) rw = 1;
-        rw *= (1 - waterW);
-        br = br * (1 - rw) + 0.44 * rw;
-        bg = bg * (1 - rw) + 0.53 * rw;
-        bb = bb * (1 - rw) + 0.66 * rw;
+      let hue = 0;
+      if (diff > 1e-5) {
+        if (mx === r0) hue = ((g0 - b0) / diff) % 6;
+        else if (mx === g0) hue = (b0 - r0) / diff + 2;
+        else hue = (r0 - g0) / diff + 4;
+        hue *= 60;
+        if (hue < 0) hue += 360;
       }
-    }
 
-    d[i] = Math.round(br * 255);
-    d[i + 1] = Math.round(bg * 255);
-    d[i + 2] = Math.round(bb * 255);
+      const waterW = (hue >= 165 && hue <= 235 && sat > 0.24 && lum < 0.62)
+        ? Math.min(1, (sat - 0.24) / 0.16) : 0;
+
+      const avgLum = 0.25 * (lumBuf[y * w + xm] + lumBuf[y * w + xp] + lumBuf[ym * w + x] + lumBuf[yp * w + x]);
+      let detail = (lum - avgLum) * 1.55;
+      if (detail < -0.14) detail = -0.14;
+      else if (detail > 0.18) detail = 0.18;
+      detail *= (1 - waterW);
+
+      let landShade = (lum - 0.22) / 0.54;
+      if (landShade < 0) landShade = 0;
+      else if (landShade > 1) landShade = 1;
+      const isBldg = (hue >= 185 && hue <= 235 && sat > 0.06 && lum > 0.48 && lum < 0.77)
+        ? Math.min(1, (sat - 0.06) / 0.09) * (1 - waterW) : 0;
+      let br = 0.058 + landShade * 0.135 + isBldg * 0.064 + detail * 0.468;
+      let bg = 0.082 + landShade * 0.155 + isBldg * 0.078 + detail * 0.523;
+      let bb = 0.135 + landShade * 0.190 + isBldg * 0.098 + detail * 0.578;
+
+      if (waterW > 0) {
+        let depth = (lum - 0.39) / 0.19;
+        if (depth < 0) depth = 0;
+        else if (depth > 1) depth = 1;
+        const wr = 0.014 + depth * 0.068;
+        const wg = 0.042 + depth * 0.135;
+        const wb = 0.098 + depth * 0.235;
+        br = br * (1 - waterW) + wr * waterW;
+        bg = bg * (1 - waterW) + wg * waterW;
+        bb = bb * (1 - waterW) + wb * waterW;
+      }
+
+      if (lum > 0.75 && waterW < 0.5) {
+        const isSand = hue >= 25 && hue <= 68 && sat > 0.23 && lum < 0.78;
+        if (!isSand) {
+          let roadRaw = (lum - 0.75) / 0.12;
+          if (roadRaw > 1) roadRaw = 1;
+          const satMask = 1 - Math.max(0, (sat - 0.22) * 2.5);
+          let rw = roadRaw * (satMask > 0 ? satMask : 0);
+          if (rw > 1) rw = 1;
+          rw *= (1 - waterW);
+          br = br * (1 - rw) + 0.48 * rw;
+          bg = bg * (1 - rw) + 0.57 * rw;
+          bb = bb * (1 - rw) + 0.70 * rw;
+        }
+      }
+
+      d[i] = Math.round(Math.max(0, Math.min(1, br)) * 255);
+      d[i + 1] = Math.round(Math.max(0, Math.min(1, bg)) * 255);
+      d[i + 2] = Math.round(Math.max(0, Math.min(1, bb)) * 255);
+    }
   }
   ctx.putImageData(imgData, 0, 0);
 }
