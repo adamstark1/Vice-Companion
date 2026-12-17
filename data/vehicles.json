@@ -1877,10 +1877,10 @@
   {
     "id": "maibatsu-speedy-boomazoom",
     "title": "Maibatsu Speedy Boomazoom",
-    "description": "Souped-up mobility scooter hidden inside a Little Cuba garage for extra speed.",
+    "description": "Hidden inside a Little Cuba garage for extra speed.",
     "content": [
       "Tucked inside a garage in Little Cuba, the Speedy Boomazoom takes Maibatsu's humble mobility scooter and adds a modest performance kick—\"extra speed\" still topping out near 0.6/10 on the Speed bar.",
-      "It respawns at the Little Cuba garage every 1–2 in-game days.",
+      "It respawns at the  garage every 1–2 in-game days.",
       "Like other Standout Boomazoom variants, it cannot be sold or registered as a personal vehicle—scan or ride it to log the Leonida Man Standout entry."
     ],
     "class": "Motorcycles",
@@ -1903,8 +1903,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -1094,
-      -40
+      -1100,
+      -41
     ],
     "image": "images/vehicles/maibatsu-speedy-boomazoom.jpg"
   },
@@ -4655,10 +4655,10 @@
   {
     "id": "nagasaki-kds-sfb-1000",
     "title": "Nagasaki KD's SFB 1000",
-    "description": "Parked behind Ronald's Auto Repair & Body Shop (La Perle Pay 'n' Spray) in Chapter 4 via the Dre'Quan's Gift objective after Photo/Shoot.",
+    "description": "Parked behind Ronald's Auto Repair & Body Shop, gifted by Dre'Quan after Photo/Shoot.",
     "content": [
       "Unlocked in Chapter 4 after completing Photo/Shoot and waiting a few in-game days for Dre'Quan's text, which spawns the bike behind Ronald's Auto Repair & Body Shop (the La Perle Pay 'n' Spray) under the Dre'Quan's Gift marker.",
-      "Trackerless ('None') custom Nagasaki SFB 1000: claim it permanently at Pay 'n' Spray for $3,150, or fence it for roughly $7,350 ($8,085 with GTA+).",
+      "Trackerless custom Nagasaki SFB 1000: claim it permanently at Pay 'n' Spray for $3,150, or fence it for roughly $7,350 ($8,085 with GTA+).",
       "Unlike standard street Standouts, this mission reward doesn't respawn on a timer once unlocked."
     ],
     "class": "Motorcycles",
@@ -4682,8 +4682,8 @@
     ],
     "addedBy": "AdamStark",
     "pos": [
-      -1120,
-      1208
+      -1118,
+      1210
     ],
     "image": "images/vehicles/nagasaki-kds-sfb-1000.jpg",
     "tracker": "None"
