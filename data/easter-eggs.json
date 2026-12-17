@@ -5183,11 +5183,11 @@
   {
     "id": "sundown-beach-cut-city-assets",
     "title": "Sundown Beach (Cut City & Daytona Beach Leftovers)",
-    "description": "Visit six in-game locations preserving references to Sundown Beach, a cut coastal city.",
+    "description": "Visit seven in-game locations preserving references to Sundown Beach, a cut coastal city based on Daytona Beach.",
     "content": [
-      "Sundown Beach was originally planned as GTA 6’s parody of Daytona Beach, Florida (even sketched with a beach town and oval speedway in early pre-release leaks) before being cut or reworked—yet leftover props, signage, and clothing still reference it across Leonida.",
+      "Sundown Beach was originally planned as GTA 6’s parody of Daytona Beach, Florida (even sketched with Daytona International Speedway and a surrounding coastal town in the 2015 prototype map) before being cut or reworked—yet leftover props, signage, and clothing still reference it across Leonida.",
       "Look up inside the Charles J. Trowell Center (Vice Civic Center) atrium in Downtown Vice City to spot ceiling banners bearing the seal 'THE CITY OF SUNDOWN BEACH — ESTABLISHED 1872' (mirroring Daytona Beach’s 1876 city seal). Down in Key Lento, Nifty Threads Island Wear sells a distressed 'Sundown Beach — Leonida State' flag tank top, while The Wonder Whale stocks vintage 'Greetings from Sundown Beach' tourist postcards.",
-      "Up north, 'Bike Fest 1995 — Sundown Beach' posters (spoofing Daytona Bike Week) hang inside the Farm Fix Meth Lab workshop north of Belville and outside Captain Starlings Barber Shop in Ambrosia, while Sundown Private Airfield in Waning Sands preserves the cut city’s name directly on the map."
+      "Up north, 'Bike Fest 1995 — Sundown Beach' posters (spoofing Daytona Bike Week) hang inside the Farm Fix Meth Lab workshop north of Belville and outside Captain Starlings Barber Shop in Ambrosia, Sundown Private Airfield in Waning Sands preserves the cut city’s name directly on the map, and a Globeoil-sponsored <a href=\"https://x.com/GTAWikiOfficial/status/2133244074148679696\" target=\"_blank\" rel=\"noopener noreferrer\">'Sundown Beach International Road Race' poster</a> hangs inside the Capri Classic mod shop in Capri."
     ],
     "author": "GTAWikiOfficial",
     "date": "2026-12-15",
@@ -5199,6 +5199,8 @@
       "Ambrosia",
       "Kelly County",
       "Waning Sands",
+      "Capri",
+      "Mariana County",
       "Clothing",
       "Reference"
     ],
@@ -5235,6 +5237,11 @@
         -816,
         4358,
         "Sundown Private Airfield (Waning Sands, Leonard County) — Surviving private airstrip retaining the cut city’s namesake"
+      ],
+      [
+        -6633,
+        -136,
+        "Capri Classic Mod Shop (Capri, Mariana County) — Framed 'Sundown Beach International Road Race' poster"
       ]
     ]
   },
@@ -5452,6 +5459,87 @@
     "pos": [
       -470,
       -303
+    ]
+  },
+  {
+    "id": "conspiracist-type-9-secret-bunker",
+    "title": "Conspiracist Type 9 & Secret Trailer Bunker",
+    "description": "Drop through a hidden kitchen floor hatch inside a flag-draped trailer north of VCIA to uncover a deceased prepper’s underground bunker, his final phone video, a Rocket Launcher, and the unique Conspiracist Type 9 SMG.",
+    "content": [
+      "Inside a fenced industrial scrapyard north of the highway spur overlooking Vice City International Airport (VCIA), look for an aging trailer draped with a large American flag over its side and orange hoses snaking underneath. Step through the trailer’s side door into the kitchen and open the concealed wooden floor hatch beside the stove to climb down a ladder into a buried shipping-container bunker.",
+      "The green-lit underground shelter—decorated with \"GOODWIN\" bear banners and an upside-down US flag—holds the body of a conspiracy theorist slumped in his chair holding a smartphone. Examining the phone plays his final recorded wiring tutorial before an accidental detonation cuts the clip short.",
+      "From the workbench case, pick up the unique Conspiracist Type 9 SMG alongside SMG ammo and Full Adrenaline, then inspect the storage safes beside his desk to claim a Rocket Launcher (H-AT Launcher) and pistol ammo."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-16",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Weapon",
+      "Secret Quest"
+    ],
+    "source": "https://x.com/xGarbett/status/2133062581346799753",
+    "embed": "https://x.com/xGarbett/status/2133062581346799753",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2530,
+      1222
+    ]
+  },
+  {
+    "id": "ambrosia-rival-mayor-hqs",
+    "title": "Ambrosia Rival Mayoral Campaign Houses (Krever vs. Henshaw)",
+    "description": "Visit two immediately neighboring houses on Maple Lane in western Ambrosia plastered with dueling campaign signs for rival mayoral candidates Buddy Krever and Erin Henshaw.",
+    "content": [
+      "Along Maple Lane in western Ambrosia (just one block west of the <a href=\"#/easter-eggs/ambrosia-spaceship-house-ufo-chair\">Ambrosia Spaceship House</a>), two immediately adjacent bungalows turn the town’s bitter mayoral race between Buddy Krever and Erin Henshaw into an awkward next-door neighbor standoff.",
+      "The blue-trimmed house on the left is plastered head to toe in \"LET’S GO BUDDY\" and \"A KIND STREET IS A SAFE STREET — Buddy Krever FOR MAYOR\" banners (and hides the Blake Balls Gold Liberty City Swingers collectible card inside), while its next-door neighbor on the right flies a U.S. flag and red Henshaw banners boasting \"THIS IS HENSHAW COUNTRY\", \"GRAB ’EM BY THE GILLS!\", and \"BUDDY CAN BUCK OFF!\"."
+    ],
+    "author": "Pilasto1",
+    "date": "2026-12-17",
+    "tags": [
+      "Ambrosia",
+      "Kelly County",
+      "Reference"
+    ],
+    "source": "https://x.com/Pilasto1/status/2133359497578185068",
+    "embed": "https://x.com/Pilasto1/status/2133359497578185068",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3255,
+      4047
+    ]
+  },
+  {
+    "id": "secret-diy-mini-golf-courses",
+    "title": "Secret Rooftop DIY Mini-Golf Courses",
+    "description": "Discover two hidden playable makeshift mini-golf courses built out of plywood, cardboard, and pipes—one atop a coastal hotel in Capri and another on a trailer roof in Port Gellhorn.",
+    "content": [
+      "Alongside the <a href=\"#/easter-eggs/leaf-links-secret-golf-minigame\">Leaf Links Secret Golf Minigame</a>, Rockstar hid two scrappy, fully playable one-hole DIY mini-golf courses on completely unexpected rooftops across western Leonida—complete with working Driver, Putter, and Golf Ball interactions.",
+      "In Capri (Mariana County), ride the elevator to the top floor of the coastal hotel just southwest of the central roundabout and walk around the AC units to find a cardboard-tube-and-ramp rooftop course. Up north in Port Gellhorn (Kelly County), hop the fence in the western canal trailer park and climb a stack of cinderblocks onto a graffiti-covered purple trailer roof for a second <a href=\"https://x.com/xGarbett/status/2133235471178473769\" target=\"_blank\" rel=\"noopener noreferrer\">DIY pipe-and-plywood mini-golf course</a>."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-16",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Port Gellhorn",
+      "Kelly County",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2133271164919087361",
+    "embed": "https://x.com/xGarbett/status/2133271164919087361",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6935,
+        95,
+        "1. Capri — Coastal Hotel Rooftop (playable makeshift mini-golf course past the AC units)"
+      ],
+      [
+        -6803,
+        3872,
+        "2. Port Gellhorn — Graffiti Trailer Roof (climb cinderblocks to play the pipe-and-plywood course)"
+      ]
     ]
   }
 ]
