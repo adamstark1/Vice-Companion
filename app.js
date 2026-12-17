@@ -1460,7 +1460,20 @@ function renderProfile() {
 function embed(u) {
   const yt = (u || '').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
   if (yt) {
-    return `<div class="embed embed-yt"><iframe src="https://www.youtube.com/embed/${yt[1]}" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
+    let startQs = '';
+    const tm = (u || '').match(/[?&](?:t|start)=([0-9hms]+)/i);
+    if (tm) {
+      let secs = 0;
+      if (/^\d+$/.test(tm[1])) secs = Number(tm[1]);
+      else {
+        const h = tm[1].match(/(\d+)h/i), m = tm[1].match(/(\d+)m/i), s = tm[1].match(/(\d+)s/i);
+        if (h) secs += Number(h[1]) * 3600;
+        if (m) secs += Number(m[1]) * 60;
+        if (s) secs += Number(s[1]);
+      }
+      if (secs > 0) startQs = `?start=${secs}`;
+    }
+    return `<div class="embed embed-yt"><iframe src="https://www.youtube.com/embed/${yt[1]}${startQs}" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
   }
   const m = (u || '').match(/(?:x|twitter)\.com\/([^/]+)\/status\/(\d+)/);
   if (!m) return '';
