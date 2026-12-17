@@ -2109,11 +2109,10 @@
   {
     "id": "peekhole-michaels-house-stripper",
     "title": "Peekhole Photo in Michael De Santa's Bedroom",
-    "description": "Spot an open in-world office monitor displaying a Peekhole.com/VavaVice profile where a GTA V stripper poses inside Michael De Santa's Los Santos bedroom.",
+    "description": "Spot an office monitor displaying a Peekhole.com/VavaVice profile.",
     "content": [
       "Unlike in Grand Theft Auto V, players cannot freely browse websites like Peekhole or EyeFind on their smartphone in GTA 6, meaning internet gags only appear on pre-opened desktop monitors inside enterable world interiors. One remarkable monitor discovered by CaptainGlack displays the URL Peekhole.com/VavaVice next to an open EyeFind browser tab.",
-      "The page belongs to creator \"Some Lady\" (@SomeLady, 234K subscribers) and features a photo of one of the Vanilla Unicorn strippers from GTA V posing indoors. Looking closely at the background architecture confirms she is standing directly in front of the distinctive stained-glass arched doorway inside Michael De Santa's Rockford Hills bedroom in Los Santos.",
-      "While the exact building coordinates in Leonida have not yet been pinpointed by the community, clues outside the office window show ground-level double railroad tracks with a red-and-white crossing arm beside a palm tree and a steel-truss drawbridge over a waterfront canal with a cargo barge."
+      "The page belongs to creator \"Some Lady\" (@SomeLady, 234K subscribers) and features a photo of one of the Vanilla Unicorn strippers from GTA V posing indoors. Looking closely at the background architecture confirms she is standing directly in front of the distinctive stained-glass arched doorway inside Michael De Santa's Rockford Hills bedroom in Los Santos."
     ],
     "author": "CaptainGlack",
     "date": "2026-11-25",
@@ -2124,7 +2123,18 @@
     "source": "https://x.com/CaptainGlack/status/2125585842412671168",
     "embed": "https://x.com/CaptainGlack/status/2125585842412671168",
     "addedBy": "AdamStark",
-    "pos": []
+    "pos": [
+      [
+        -7140,
+        4345,
+        "Gowing Railroad Draw Bridge: Control Room"
+      ],
+      [
+        -1138,
+        383,
+        "Casa Guardia: 2nd Floor Safe Room"
+      ]
+    ]
   },
   {
     "id": "trolley-car-reefs-saint-denis-tram",
@@ -4849,13 +4859,13 @@
   {
     "id": "i297-singing-road-gta3-pager",
     "title": "Singing Road (GTA III Pager Jingle)",
-    "description": "Drive at 70 mph over the grooved rumble strips on westbound Interstate 297 near Millport.",
+    "description": "Drive at 70 mph over the grooved rumble strips on Interstate 297 near Millport to hear the GTA III pager jingle in either direction.",
     "content": [
       "Along westbound Interstate 297 (I-297) in Leonard County—between Millport and North Leonard County, just south of Millport near Exit 1 and the \"WE GOT IT!\" billboard—a stretch of grooved rumble strips along the inside lane / left shoulder doubles as a functional musical road.",
-      "Mute or turn off your car radio and drive cleanly over the carved grooves at roughly the 70 mph (~110 km/h) highway speed limit (a quiet electric car or golf cart makes the audio especially clear). Instead of coming from your speakers, tire friction against the pavement plays a chiptune rendition of the iconic Grand Theft Auto III pager jingle (originally adapted from the GTA 1 theme).",
-      "Speeding up or slowing down shifts the melody’s pitch and tempo in real time, while driving over the grooves in the opposite direction (eastbound against westbound traffic) plays the tune cleanly in reverse."
+      "Mute or turn off your car radio and align your left tires cleanly over the carved grooves at roughly the 70 mph (~110 km/h) highway speed limit (a quiet electric car or golf cart makes the notes especially clear). Instead of coming from your speakers, tire friction against the pavement plays a chiptune rendition of the iconic Grand Theft Auto III pager jingle (originally adapted from the original 1997 GTA 1 theme).",
+      "Despite viral claims (such as @GTAClipperLive’s post) that it only works when driving the wrong way, side-by-side player tests (including Postmode and Kleygor1997, following Robbin Rams’ initial discovery) confirm it triggers in both directions—speed shifts the pitch and tempo in real time, while driving eastbound against traffic flips the note order and often sounds cleaner or closer to the original tune without highway noise."
     ],
-    "author": "Kleygor1997",
+    "author": "Kleygor1997 / GTAClipperLive",
     "date": "2026-12-08",
     "tags": [
       "Leonard County",
@@ -4865,7 +4875,9 @@
     "pos": [
       -1094,
       6147
-    ]
+    ],
+    "source": "https://x.com/GTAClipperLive/status/2131477855230214467",
+    "embed": "https://x.com/GTAClipperLive/status/2131477855230214467"
   },
   {
     "id": "bluegrass-sign-language-chimp",
@@ -5129,6 +5141,303 @@
         1837,
         "Step 2: Hotel Sapphire Lobby (Oldby Island / Nautilus, Vice Beach) — Grab the unique Hollow Earth Cap off the exhibition globe"
       ]
+    ]
+  },
+  {
+    "id": "andres-de-leon-rafa-birthday-easter-egg",
+    "title": "Andrés de León & Rafa’s Real-Life Birthday",
+    "description": "Actor Eddie Martinez (Andrés de León) reveals Rockstar let him set his on-screen son Rafa’s birthday to his real-life son’s birthday—pinned by the private jet at VCIA’s Autograph Aviation terminal from 'Party Hard'.",
+    "content": [
+      "During the Chapter 4 mission 'Party Hard' (Work Personal Security), Jason and Lucia head to the Autograph Aviation private terminal at Vice City International Airport (VCIA) off Sallow Springs Drive, meeting telenovela star Andrés de León and Elonzo right by Andrés’s private jet on the tarmac before escorting them to Megamundo Network HQ.",
+      "In a behind-the-scenes interview shared by veizau, actor Eddie Martinez (who portrays Andrés de León) revealed that Rockstar Games honored a personal family request: \"They let me do it. Rafa’s birthday, I asked them if I could make it his birthday instead\"—giving his character’s son Rafa the real-life birthday of Martinez’s own son."
+    ],
+    "author": "veizau",
+    "date": "2026-12-16",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/veizau/status/2132998059185561919",
+    "embed": "https://x.com/veizau/status/2132998059185561919",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2625,
+      -108
+    ]
+  },
+  {
+    "id": "sundown-beach-cut-city-assets",
+    "title": "Sundown Beach (Cut City & Daytona Beach Leftovers)",
+    "description": "Visit six in-game locations preserving references to Sundown Beach, a cut coastal city.",
+    "content": [
+      "Sundown Beach was originally planned as GTA 6’s parody of Daytona Beach, Florida (even sketched with a beach town and oval speedway in early pre-release leaks) before being cut or reworked—yet leftover props, signage, and clothing still reference it across Leonida.",
+      "Look up inside the Charles J. Trowell Center (Vice Civic Center) atrium in Downtown Vice City to spot ceiling banners bearing the seal 'THE CITY OF SUNDOWN BEACH — ESTABLISHED 1872' (mirroring Daytona Beach’s 1876 city seal). Down in Key Lento, Nifty Threads Island Wear sells a distressed 'Sundown Beach — Leonida State' flag tank top, while The Wonder Whale stocks vintage 'Greetings from Sundown Beach' tourist postcards.",
+      "Up north, 'Bike Fest 1995 — Sundown Beach' posters (spoofing Daytona Bike Week) hang inside the Farm Fix Meth Lab workshop north of Belville and outside Captain Starlings Barber Shop in Ambrosia, while Sundown Private Airfield in Waning Sands preserves the cut city’s name directly on the map."
+    ],
+    "author": "GTAWikiOfficial",
+    "date": "2026-12-15",
+    "tags": [
+      "Vice City",
+      "Key Lento",
+      "Belville",
+      "Leonard County",
+      "Ambrosia",
+      "Kelly County",
+      "Waning Sands",
+      "Clothing",
+      "Reference"
+    ],
+    "source": "https://x.com/GTAWikiOfficial/status/2132885000651440212",
+    "embed": "https://x.com/GTAWikiOfficial/status/2132885000651440212",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -896,
+        96,
+        "Charles J. Trowell Center — Hanging atrium banners reading 'THE CITY OF SUNDOWN BEACH — ESTABLISHED 1872'"
+      ],
+      [
+        -2672,
+        -6118,
+        "Nifty Threads Island Wear (Key Lento, Mariana County) — Sells the distressed 'Sundown Beach — Leonida State' flag tank top"
+      ],
+      [
+        -2934,
+        -6410,
+        "The Wonder Whale (Key Lento, Mariana County) — Postcard rack stocking vintage 'Greetings from Sundown Beach' postcards"
+      ],
+      [
+        -1184,
+        3741,
+        "Farm Fix Meth Lab Workshop (N of Belville, Leonard County) — Framed 'Bike Fest 1995 — Sundown Beach' poster on the interior wall"
+      ],
+      [
+        -2774,
+        4339,
+        "Captain Starlings Barber Shop (Ambrosia, Kelly County) — Exterior 'Bike Fest 1995' Sundown Beach signage"
+      ],
+      [
+        -816,
+        4358,
+        "Sundown Private Airfield (Waning Sands, Leonard County) — Surviving private airstrip retaining the cut city’s namesake"
+      ]
+    ]
+  },
+  {
+    "id": "downtown-cab-co-taxi-shirt-curtain-easter-egg",
+    "title": "GTA Online ‘Taxi Shirt’ Teaser Pattern on Billie’s Changing Curtains",
+    "description": "Spot the Downtown Cab Co. Revere Collar palm-skyline taxi pattern from GTA Online—once suspected to be a GTA 6 teaser—reused on a fitting room curtain inside Billie’s Key Lento Gift Shop.",
+    "content": [
+      "Back in January 2023 (after leaking in late 2022), GTA Online added the 'Downtown Cab Co. Revere Collar' shirt—a camp shirt whose palm-lined skyline behind a reddish-brown cab immediately sparked speculation that Rockstar was teasing GTA 6’s Vice City.",
+      "As CaptainGlack confirmed in GTA 6, that exact artwork appears inside Billie’s Key Lento Gift Shop along US-1 in Key Lento: walk past the green gondola shelves toward the six yellow-framed fitting room stalls along the southern wall (right next to the teal-and-red 'Hats' display table and beneath the bikini mannequins). The fourth curtain from the left uses the identical repeating palm-skyline and red taxi pattern from GTA Online’s teaser shirt."
+    ],
+    "author": "CaptainGlack",
+    "date": "2026-12-15",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "Leonida Keys",
+      "Clothing",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://x.com/CaptainGlack/status/2132820555636080825",
+    "embed": "https://x.com/CaptainGlack/status/2132820555636080825",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2381,
+      -5862
+    ]
+  },
+  {
+    "id": "elder-jason-lucia-face-attacker",
+    "title": "Elder Jason & Lucia Doppelgänger ('Face Attacker' Encounter)",
+    "description": "Get into a vehicle near Eager Beaver Gas in Southern Port Gellhorn to trigger the 'Face Attacker' random event—an aggressive, aged elderly doppelgänger of Jason or Lucia wielding a knife.",
+    "content": [
+      "Originally mistaken by dataminers for unused prologue or epilogue head models, the aged versions of Jason Duval and Lucia Caminos actually appear in-game during a surreal 'Face Attacker' random encounter in Southern Port Gellhorn (Kelly County).",
+      "How to activate it: visit the Eager Beaver Gas / Eager Beaver Express station along Port Gellhorn’s main road (just east of Bargain World) and enter a vehicle nearby. When the random event triggers, an elderly doppelgänger of whichever protagonist you are playing—sporting grey hair, age spots, and starter-style shorts or tank top—rushes your door with a knife while shouting \"That’s my face!\". Defeating them lets you loot an adrenaline shot."
+    ],
+    "author": "frnchisegta",
+    "date": "2026-12-14",
+    "tags": [
+      "Port Gellhorn",
+      "Kelly County",
+      "Secret Quest"
+    ],
+    "source": "https://x.com/frnchisegta/status/2132616486510616985",
+    "embed": "https://x.com/frnchisegta/status/2132616486510616985",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6333,
+      2774
+    ]
+  },
+  {
+    "id": "mile-zero-fort-zancudo-soldier-dialogue",
+    "title": "Fort Zancudo Reference (Mile Zero Soldier Dialogue)",
+    "description": "Sneak into the northern utility compound inside Mile Zero Air Station to overhear a soldier joking about maniacs ramping cars over the fence at San Andreas’s military base.",
+    "content": [
+      "Inside the restricted northern utility compound of Mile Zero Air Station—along the shipping-container alley beside building 6439, just northwest of the large cylindrical storage tank—patrolling soldiers can trigger a meta GTA V / Fort Zancudo Easter egg.",
+      "Originally clipped by @TheMG3D and shared by @therealbuni, one soldier remarks to his comrade that the military base over in San Andreas (Fort Zancudo) is constantly swarmed by lunatics trying to jump cars over the perimeter fence—adding that a buddy stationed there saw more combat than in an actual war."
+    ],
+    "author": "TheMG3D / therealbuni",
+    "date": "2026-12-15",
+    "tags": [
+      "Mariana County",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://x.com/therealbuni/status/2132682503727010028",
+    "embed": "https://x.com/therealbuni/status/2132682503727010028",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6912,
+      -6025
+    ]
+  },
+  {
+    "id": "mandys-dark-secret-key-lento",
+    "title": "Mandy’s Dark Secret (Severed Finger, Acid & Grave)",
+    "description": "Investigate Mandy’s Key Lento home during and after Chapter 1’s ‘Pipework’ mission to uncover a severed finger in her sink, tubs of acid, a freshly dug grave, and weapons in her trunk.",
+    "content": [
+      "During Chapter 1’s \"Pipework\" mission, Jason visits Mandy’s pale-blue bungalow on Peach Palm Drive in northern Key Lento (right next to a yellow house flying an American flag) to collect overdue rent for Brian Heder. While unclogging her kitchen sink, Jason pulls an object from the drain resembling a severed human finger before Mandy quickly snatches it away.",
+      "Exploring the property afterward—or returning in free roam as Jason—reveals much darker clues: a freshly covered, body-sized gravel hole in the backyard alongside tubs of battery acid, saws, and power cutting tools. Checking her car trunk also turns up a meat cleaver, hatchet, duct tape, wire, rope, and bleach/acid, capped off by a threatening text hinting at cutting off Jason’s fingers."
+    ],
+    "author": "IGN",
+    "date": "2026-11-19",
+    "tags": [
+      "Key Lento",
+      "Mariana County",
+      "Leonida Keys",
+      "Horror",
+      "Reference"
+    ],
+    "source": "https://x.com/IGN/status/2123236369220698155",
+    "embed": "https://x.com/IGN/status/2123236369220698155",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2207,
+      -5454
+    ]
+  },
+  {
+    "id": "cottonmouth-lake-trailer-safe-code",
+    "title": "Cottonmouth Lake Trailer Safe Code (44017 / 44011)",
+    "description": "Decode the white numbers painted across GTA V postcards inside an abandoned Cottonmouth Lake camper trailer to crack the hidden kitchen safe beneath the microwave.",
+    "content": [
+      "Take a boat or jet ski to the burned-out settlement on the sandy spit on the southwestern shore of Cottonmouth Lake in Grassrivers (Mariana County)—accessible right from Chapter 1 free roam—and step inside the abandoned cream-and-red camper trailer.",
+      "Inspect the five postcards and photos pinned to the back bedroom wall (featuring GTA V locations like Grapeseed and the Port of Los Santos) to read the white painted numbers spelling out 44017 from left to right (note: some players and playthroughs, including @GTAViceRelapse, report 44011 opening the safe instead). Entering the combination into the keypad safe hidden beneath the kitchen microwave yields around $180–$219 in cash, ammo, and the Laki Maivia (Bronze) Los Santos Pounders collectible card."
+    ],
+    "author": "GTAViceRelapse",
+    "date": "2026-11-20",
+    "tags": [
+      "Grassrivers",
+      "Mariana County",
+      "Money",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://x.com/GTAViceRelapse/status/2123428096095457370",
+    "embed": "https://x.com/GTAViceRelapse/status/2123428096095457370",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3790,
+      -4955
+    ]
+  },
+  {
+    "id": "dr-froogal-race-and-chase-betty32-poster",
+    "title": "Race and Chase Poster & Trevor’s ‘BETTY 32’ Bodhi",
+    "description": "Inspect the back room of Dr Froogal in Stockyard for a retro Race and Chase poster packed with callbacks to GTA 1, GTA Online, and Trevor Philips’s BETTY 32 Canis Bodhi.",
+    "content": [
+      "Head into the back room of the Dr Froogal vintage thrift store in Stockyard (Vice City) to spot a framed Race and Chase poster hanging on the wall—a double nod to Race’n’Chase (the original 1990s working title for the first Grand Theft Auto) and GTA Online’s Race and Chase: Get Truckin’ arcade cabinet.",
+      "Zooming in on the poster artwork, DarkViperAU highlights a cluster of GTA V callbacks: the fleeing red pickup truck is Trevor Philips’s Canis Bodhi complete with his signature BETTY 32 license plate, driven by a figure in a Los Santos cap while a UFO hovers overhead and a pair of bare feet stick out of the truck bed."
+    ],
+    "author": "DarkViperAU",
+    "date": "2026-12-16",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://youtu.be/fTlrZA1r3AM?t=360",
+    "embed": "https://youtu.be/fTlrZA1r3AM?t=360",
+    "addedBy": "AdamStark",
+    "pos": [
+      -383,
+      1809
+    ]
+  },
+  {
+    "id": "real-qr-codes-fib-seized-website",
+    "title": "Real-World QR Codes (FIB ‘Website Seized’ Parody)",
+    "description": "Scan in-game QR codes on restroom posters, ‘For Sale’ signs, and conspiracy campers with your real smartphone to open Rockstar’s rotating FIB website seizure gag.",
+    "content": [
+      "While the protagonist’s standard camera ignores them (interactive #NOFLUSHERS restroom posters require the in-game WAiNK app), environmental QR codes across Leonida—such as the \"STOP! DON’T FLUSH\" poster inside Dynamix Fitness in Bayside, street-side \"For Sale\" signs, Jack of Hearts props, and a green Mount Chiliad-eye camper—can actually be scanned with your real-world smartphone.",
+      "As shown in clips like ohnePixel’s scan shared by @ikowwy, every QR code routes Rockstar’s short link (rsg.ms/qr1) to rotating parody pages on rockstargames.com/VI/seized/... claiming the domain was seized by the Federal Investigation Bureau (FIB) and VCPD under fictional statute 47 U.S.C. § 11.25(A) for rotating joke crimes (Organized Retail Theft, Blackmail, Wire Fraud, Human Experimentation, Treason), complete with satirical ads sold due to a lack of federal funding."
+    ],
+    "author": "ikowwy",
+    "date": "2026-11-22",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/ikowwy/status/2124287531697238486",
+    "embed": "https://x.com/ikowwy/status/2124287531697238486",
+    "addedBy": "AdamStark",
+    "pos": [
+      -363,
+      1504
+    ]
+  },
+  {
+    "id": "gellhorn-raceway-real-world-corners",
+    "title": "Gellhorn International Raceway (8 Real-World Corners)",
+    "description": "Drive the full loop at Gellhorn International Raceway to experience a mashup of iconic corners modeled on Sebring, Nürburgring, Laguna Seca, Suzuka, Monza, Le Mans, Istanbul Park, and Knockhill.",
+    "content": [
+      "Located south of Port Gellhorn in Kelly County, Gellhorn International Raceway’s paddock, airfield concrete footprint, and final Sunset Bend draw directly from Florida’s Sebring International Raceway—but driving a full lap reveals a deliberate mashup of iconic corners from real-world circuits.",
+      "As mapped by the Leonida Racing community, the circuit links together Suzuka’s 130R (flipped right before the highway tunnel), the Nürburgring Nordschleife’s banked Caracciola-Karussell (nodding to Edinburgh-based Rockstar North developers winning a 2022 24h Nürburgring class race), Laguna Seca’s Corkscrew drop, a Knockhill chicane (another Scottish nod to Rockstar North), Istanbul Park’s sweeping multi-apex Turn 8, Monza’s Parabolica curving past a pond, and Le Mans’ Porsche Curves."
+    ],
+    "author": "Leonida Racing",
+    "date": "2026-11-29",
+    "tags": [
+      "Port Gellhorn",
+      "Kelly County",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=v6zgHr7aZlA",
+    "embed": "https://www.youtube.com/watch?v=v6zgHr7aZlA",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6733,
+      2325
+    ]
+  },
+  {
+    "id": "party-hard-megamundo-die-hard-homage",
+    "title": "Megamundo Tower ‘Die Hard’ Homage (‘Party Hard’)",
+    "description": "Play through Chapter 4’s ‘Party Hard’ siege at Megamundo Network HQ in Downtown Vice City for an extended Die Hard (1988) tribute.",
+    "content": [
+      "In Chapter 4’s main story mission \"Party Hard\" (Work Personal Security), Jason and Lucia escort Andrés de León to the grand opening of the Megamundo skyscraper along Catalan Blvd in Downtown Vice City (modeled after Miami’s One Biscayne Tower)—only for armed revolutionaries to storm the building and take the 24th-floor party hostage in an extended tribute to Die Hard (1988).",
+      "Playing out like Nakatomi Plaza, Lucia loses her shoes and crawls barefoot through the air vents with a lighter, Jason lifts a gunman’s radio and rigs an explosive trap in the elevator shaft, dialogue echoes John McClane’s \"Come out to the coast, we’ll get together, have a few laughs\", and the sequence finishes with a rooftop helicopter rescue showdown on the Megamundo helipad."
+    ],
+    "author": "Gamer Case Files",
+    "date": "2026-11-27",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Movie",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/shorts/9H04PqbYDMM",
+    "embed": "https://www.youtube.com/shorts/9H04PqbYDMM",
+    "addedBy": "AdamStark",
+    "pos": [
+      -470,
+      -303
     ]
   }
 ]
