@@ -5017,25 +5017,39 @@
     ]
   },
   {
-    "id": "waning-sands-scam-call-center",
-    "title": "Scam Call Center (Waning Sands / Leaf Links)",
-    "description": "Break into a locked standalone garage on Flamingo Parkway (Waning Sands / Leaf Links border) to uncover a full phone-scam click farm and the Purple Drank hidden package.",
+    "id": "scam-call-center",
+    "title": "Scam Call Centers & Bot Farms",
+    "description": "Break into two hidden cyber-scam and bot-farm interiors across Leonida—an upstairs click-farm office above Mama Bean Coffee Company in Ambrosia and a server-packed mansion garage on Casanova Island.",
     "content": [
-      "Completely unrelated to the main story, a locked standalone garage on Flamingo Parkway along the southeastern Waning Sands / Leaf Links border opens up into an elaborate hidden scam call center. Inside sits a massive rack of dozens of wired smartphones forming a click farm, tables stacked with burner phones, prepaid cards, and bundles of cash.",
-      "Check the walls for dark-comedy details: a whiteboard reading \"STICK TO THE SCRIPT!\", \"$53,060 + HOWARD\", and \"NOT CUSTOMERS! FRIENDS / NOT ‘SELLING’! HELPING / NOT ‘VICTIMS’\", beside a corkboard titled \"TOP TARGETS\" covered in photos of elderly victims—including a flyer warning \"BEWARE! MF HACKED MY WEBCAM!\". Don’t miss the Purple Drank hidden package sitting on the table to the right just inside the doorway."
+      "Spot 1 — Ambrosia (Mama Bean Coffee Co. 2F): Just south of Ambrosia Raceway Park and east of US-35, lockpick the white side door beside the Mama Bean Coffee Company storefront, head down the rear hallway and up the stairs, and break through the upstairs office door to uncover the scam call center originally photographed by gachahori.",
+      "Inside sits a massive rack of dozens of wired smartphones forming a click farm alongside desks covered in burner phones, prepaid cards, and cash bundles. Check the walls for dark-comedy details: a whiteboard reading \"STICK TO THE SCRIPT!\", \"$53,060 + HOWARD\", and \"NOT CUSTOMERS! FRIENDS / NOT ‘SELLING’! HELPING / NOT ‘VICTIMS’\", beside a yellow corkboard titled \"TOP TARGETS\" covered in photos of elderly victims—including a flyer warning \"BEWARE! MF HACKED MY WEBCAM!\".",
+      "Spot 2 — Casanova Island (Mansion Garage Bot Farm): Highlighted in Fluxh’s two-spot showcase, the third luxury mansion east of the southern U-turn cul-de-sac on Casanova Island hides a residential bot farm inside its northwest garage—packed with a wall-mounted phone rack, shelves of laptops, six purple-lit server racks, a three-monitor rig flashing \"fatal error security breach\", cash, and a crackable safe. Open the garage door from inside and check the trunk of the silver sedan parked on the driveway to grab a bonus Plasma Flare Gun."
     ],
-    "author": "gachahori",
+    "author": "gachahori / Fluxh",
     "date": "2026-12-13",
     "tags": [
-      "Waning Sands",
+      "Ambrosia",
+      "Kelly County",
+      "Vice City",
+      "Vice-Dale County",
+      "Weapon",
+      "Money",
       "Reference"
     ],
     "source": "https://x.com/gachahori/status/2131978494175531234",
-    "embed": "https://x.com/gachahori/status/2131978494175531234",
+    "embed": "https://www.youtube.com/watch?v=0qOmblKiaf8",
     "addedBy": "AdamStark",
     "pos": [
-      815,
-      3502
+      [
+        -2782,
+        4526,
+        "1. Ambrosia — Scam Call Center Office (2F above Mama Bean Coffee Co.)"
+      ],
+      [
+        921,
+        1286,
+        "2. Casanova Island — Mansion Garage Bot Farm (plus Plasma Flare Gun in driveway trunk)"
+      ]
     ]
   },
   {

@@ -202,7 +202,8 @@ const TRACKABLE_CATS = ['easter-eggs', 'vehicles'];
 const isTrackableCat = k => TRACKABLE_CATS.includes(k);
 const ID_ALIASES = {
   'lucia-topless-glitch-npc-reactions': 'lucia-topless-glitch',
-  'lucia-bottomless-glitch-npc-reactions': 'lucia-bottomless-glitch'
+  'lucia-bottomless-glitch-npc-reactions': 'lucia-bottomless-glitch',
+  'waning-sands-scam-call-center': 'scam-call-center'
 };
 const resolveAliasId = id => (typeof id === 'string' && ID_ALIASES[id]) ? ID_ALIASES[id] : id;
 
