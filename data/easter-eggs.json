@@ -5861,5 +5861,59 @@
       -6450,
       3490
     ]
+  },
+  {
+    "id": "tortoise-head-mutant-animals",
+    "title": "Tortoise Head Mutated Wildlife (4 Species)",
+    "description": "Use binoculars in the polluted cooling canals just west of Tortoise Head Power Plant to log four mutated wildlife species in your Journal.",
+    "content": [
+      "Just east/southeast of Hamlet in Vice-Dale County—along the shallow industrial cooling canals immediately west of Tortoise Head Power Plant (as well as Vibrant Pond in Grassrivers)—toxic runoff has visibly deformed four local animal species.",
+      "Equip your binoculars to inspect and log all four variants separately under the 'Other' category of your Wildlife Journal (23 total entries): the multi-eyed <b>Mutated Eastern Brown Pelican</b>, the <b>Mutated American Herring Gull</b> (blending into regular flocks), the deformed <b>Mutated Mottled Duck</b>, and the extra-limbed <b>Mutated American Crocodile</b>."
+    ],
+    "author": "lilyaily1200",
+    "date": "2026-12-18",
+    "tags": [
+      "Hamlet",
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/lilyaily1200/status/2133933202037473344",
+    "embed": "https://x.com/lilyaily1200/status/2133933202037473344",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1740,
+      -3650
+    ]
+  },
+  {
+    "id": "donatello-lambrini-dicaprio-parody",
+    "title": "Donatello Lambrini (Leonardo DiCaprio Parody)",
+    "description": "Spot Rockstar's parody of Leonardo DiCaprio—movie star Donatello Lambrini—across Chapter 4's clubs and in-game TMI Media posts mocking his age-gap dating.",
+    "content": [
+      "During Chapter 4 in Vice City and Washington Beach, Vinewood heartthrob Donatello Lambrini serves as a biting satire of actor Leonardo DiCaprio—reversing his initials (D.L. / L.D.), swapping 'Leonardo' for another Renaissance Ninja Turtle name, and hiding beneath a low-pulled baseball cap in clubs like <b>The Vault</b> ('Adventures in Babysitting') and <b>Club VYB</b> ('Headliners', where he boasts 60.8M Snapmatic followers and pays $0 upfront).",
+      "Checking the in-game <b>TMI Media</b> gossip feed and Snapmatic comments turns up a headline about Donatello being spotted with his newest 18-year-old girlfriend—where he calls himself 'spiritually Gen-Z' who bonds over 'social media and vaping'—alongside club NPCs gossiping about him keeping headphones on in bed and dialogue winking at What's Eating Gilbert Grape and The Revenant."
+    ],
+    "author": "GameRoll_",
+    "date": "2026-12-18",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Reference"
+    ],
+    "source": "https://x.com/GameRoll_/status/2133992530299818402",
+    "embed": "https://x.com/GameRoll_/status/2133992530299818402",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -774,
+        462,
+        "The Vault Nightclub (Downtown Vice City) — Donatello Lambrini upstairs VIP cameo"
+      ],
+      [
+        1880,
+        1560,
+        "Washington Beach (Club VYB area) — Chapter 4 'Headliners' & TMI Media social post"
+      ]
+    ]
   }
 ]
