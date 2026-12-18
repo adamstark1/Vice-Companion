@@ -10290,9 +10290,13 @@
     "title": "Declasse Felipe's '80 Impaler",
     "description": "Missable gloss-black, red-interior Declasse '80 Impaler with Nitrous, chrome wire wheels, and whitewall tires—gifted by Felipe in Millport if spared during Chapter 4's \"Bad Driver!\".",
     "content": [
-      "Felipe's '80 Impaler is a unique, permanently missable Story Mode sedan featuring deep gloss-black paint, a bright red-orange interior, chrome hood pins, whitewall tires on chrome wire rims, and pre-installed Nitrous. To make the quest available, complete Chapter 3's \"The Cartel Heist\" imperfectly (such as under the $10,000,000 perfect take threshold) so getaway driver Felipe walks away from the crew.",
-      "In Chapter 4—after finishing \"Party Hard\" and before starting \"Power Play\"—Andrea calls to trigger the optional, timed mission \"Bad Driver!\" (Find Felipe) in Millport. Track Felipe down and choose to spare his life rather than killing him for Andrea's $20,000 bounty (sparing him also counts as a Restrained action toward your Professional Criminal Profile).",
-      "Later on, Felipe texts to thank you and unlocks the \"Collect Felipe's Gift\" objective on the grass beside the old chapel near Lost Heaven Cemetery in Millport. The car spawns unlocked with no tracker—drive it straight to Millport Pay 'n' Spray to register it permanently for just $1,050 (versus $3,500 for a standard Impaler '80; sell value $2,450)."
+      "Felipe's '80 Impaler is a unique, permanently missable Story Mode sedan featuring deep gloss-black paint, a bright red-orange interior, chrome hood pins, whitewall tires on chrome wire rims, and pre-installed <b>Nitrous</b>. To obtain it, you must trigger and spare Felipe during his optional Chapter 4 encounter:",
+      "1. In <b>Chapter 3</b>, complete <b>The Cartel Heist</b> imperfectly (for example, finishing below the <b>$10,000,000</b> perfect take threshold) so getaway driver <b>Felipe</b> walks away from the crew.",
+      "2. In <b>Chapter 4</b>—after completing <b>Party Hard</b> and before starting <b>Power Play</b>—answer <b>Andrea’s</b> phone call to trigger the optional, timed mission <b>Bad Driver!</b> (Find Felipe) in <b>Millport</b>.",
+      "3. Track down <b>Felipe</b> and choose to <b>spare his life</b> instead of killing him for Andrea’s $20,000 bounty.",
+      "4. Wait for <b>Felipe</b> to text you and unlock the <b>Collect Felipe's Gift</b> objective on the grass beside the old chapel near <b>Lost Heaven Cemetery</b> in Millport.",
+      "5. Drive the unlocked car straight to <b>Millport Pay 'n' Spray</b> and select <b>Register</b> (<b>$1,050</b>) to save it permanently.",
+      "<b>Note:</b> Sparing Felipe also counts as a <b>Restrained</b> action toward your Professional Criminal Profile. Because the car spawns with <b>no tracker</b>, registering it right away ensures you do not lose this one-per-save vehicle (versus <b>$3,500</b> to register a standard Impaler '80; sell value <b>$2,450</b>)."
     ],
     "class": "Sedans",
     "sellPrice": 2450,
