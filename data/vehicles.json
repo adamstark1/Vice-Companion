@@ -4968,11 +4968,11 @@
   {
     "id": "pegassi-rauls-tempesta",
     "title": "Pegassi Raul's Tempesta",
-    "description": "Raul Bautista's custom two-seat Pegassi Tempesta obtained during 'Collect the Tempesta' (no tracker).",
+    "description": "Unlocked after completing Randy's list and the Millport delivery.",
     "content": [
-      "Raul Bautista's custom Pegassi Tempesta, obtained during 'Collect the Tempesta' (uses a traditional key with no tracker—no Key Cloner needed).",
-      "WAiNK scans show $11,600 registration ($0 / auto-owned if kept from the mission) and ~$27,150 sell value in good condition.",
-      "Store it safely once acquired since mission unlocks don't endlessly respawn."
+      "Raul Bautista's custom Pegassi Tempesta, received for free with an additional garage from Randy after completing his list and delivering the last 2 rides to the docks in Millport.",
+      "WAiNK scans show $11,600 registration and ~$27,150 sell value in good condition.",
+      "Store it safely once acquired."
     ],
     "class": "Supercars",
     "standoutSet": "Ultra Luxe",
@@ -10284,5 +10284,40 @@
     ],
     "image": "images/vehicles/pfister-comet-s2-hardtop.jpg",
     "sellNote": "$16,500 ($7,050–$21,900)"
+  },
+  {
+    "id": "declasse-felipes-80-impaler",
+    "title": "Declasse Felipe's '80 Impaler",
+    "description": "Missable gloss-black, red-interior Declasse '80 Impaler with Nitrous, chrome wire wheels, and whitewall tires—gifted by Felipe in Millport if spared during Chapter 4's \"Bad Driver!\".",
+    "content": [
+      "Felipe's '80 Impaler is a unique, permanently missable Story Mode sedan featuring deep gloss-black paint, a bright red-orange interior, chrome hood pins, whitewall tires on chrome wire rims, and pre-installed Nitrous. To make the quest available, complete Chapter 3's \"The Cartel Heist\" imperfectly (such as under the $10,000,000 perfect take threshold) so getaway driver Felipe walks away from the crew.",
+      "In Chapter 4—after finishing \"Party Hard\" and before starting \"Power Play\"—Andrea calls to trigger the optional, timed mission \"Bad Driver!\" (Find Felipe) in Millport. Track Felipe down and choose to spare his life rather than killing him for Andrea's $20,000 bounty (sparing him also counts as a Restrained action toward your Professional Criminal Profile).",
+      "Later on, Felipe texts to thank you and unlocks the \"Collect Felipe's Gift\" objective on the grass beside the old chapel near Lost Heaven Cemetery in Millport. The car spawns unlocked with no tracker—drive it straight to Millport Pay 'n' Spray to register it permanently for just $1,050 (versus $3,500 for a standard Impaler '80; sell value $2,450)."
+    ],
+    "class": "Sedans",
+    "sellPrice": 2450,
+    "registerCost": 1050,
+    "tracker": "None",
+    "respawns": "No (Ch.4 missable)",
+    "seats": 4,
+    "stats": {
+      "speed": 4.1,
+      "acceleration": 4.0,
+      "asphalt": 3.4,
+      "offroad": 3.6,
+      "strength": 3.0
+    },
+    "date": "2026-12-18",
+    "tags": [
+      "Millport",
+      "Lummox County",
+      "Sedans"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -1362,
+      6528
+    ],
+    "image": "images/vehicles/declasse-felipes-80-impaler.jpg"
   }
 ]
