@@ -10181,9 +10181,9 @@
     "id": "dinka-flx-pwrd-blista",
     "linkedId": "back-to-the-future-flx-pwrd-blista",
     "title": "’85 Dinka Blista (FLX PWRD)",
-    "description": "Silver '85 Dinka Blista sporting a custom 'FLX PWRD' Back to the Future license plate inside a Flamingo Park garage in Ocean Beach.",
+    "description": "Silver '85 Dinka Blista with a custom 'FLX PWRD' Back to the Future license plate.",
     "content": [
-      "Follow the driveway past the fountain at Flamingo Park in Ocean Beach to find this silver '85 Dinka Blista parked inside a residential garage with a custom 'FLX PWRD' vanity plate—a clear nod to Doc Brown's Flux Capacitor and the DeLorean time machine from Back to the Future.",
+      "Follow the driveway past the fountain at the mansion to find this silver '85 Dinka Blista parked with a custom 'FLX PWRD' vanity plate—a clear nod to Doc Brown's Flux Capacitor and the DeLorean time machine from Back to the Future.",
       "It spawns without a tracker and posts 4.5 Speed and 4.7 Acceleration, bringing roughly $825 at a chop shop or $2,750 to register starting in Chapter 2. Important: registering or respraying it swaps out the 'FLX PWRD' tag for a standard plate, so park it unregistered in a personal garage if you want to preserve the Easter Egg.",
       "Linked to the <a href=\"#/easter-eggs/back-to-the-future-flx-pwrd-blista\">Back to the Future 'FLX PWRD' Blista</a> Easter Egg entry—marking Found on either page automatically updates both."
     ],
@@ -10202,15 +10202,14 @@
     },
     "date": "2026-12-11",
     "tags": [
-      "Ocean Beach",
-      "Vice Beach",
+      "Waning Sands",
       "Coupes",
       "Reference"
     ],
     "addedBy": "AdamStark",
     "pos": [
-      1522,
-      886
+      252,
+      4844
     ],
     "image": "images/vehicles/dinka-flx-pwrd-blista.jpg"
   },

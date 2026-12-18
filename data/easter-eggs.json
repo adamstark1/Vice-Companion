@@ -1278,13 +1278,12 @@
     ]
   },
   {
-    "id": "snapmatic-1010-grotti-cheetah",
-    "title": "Snapmatic 1010 X Grotti Cheetah & Garage",
-    "description": "Open the comments on @1010's Snapmatic post and photograph five optical-illusion street art murals across Vice City to unlock the Southside Storage garage and a custom '95 Grotti Cheetah.",
+    "id": "1010-cheetah-collab",
+    "title": "1010 Cheetah Collab",
+    "description": "Unlock the Southside Storage garage and the custom '95 Grotti 1010 Cheetah.",
     "content": [
-      "Starting in Chapter 3, open the Snapmatic app on your in-game phone, scroll to the post by real-world street artist @1010 titled 'New 1010 X Grotti Collab', and open its comments section to kick off a hidden five-part photo hunt across Vice City and Ocean Beach. At each location, stand directly on the circular white '1010' floor mark and snap a photo using the standard Camera app (not the WAiNK scanner) so the layered paint aligns into a 3D optical-illusion portal.",
-      "The five 1010 Murals can be photographed in the following order: (1) 'Loophole Architecture' — stand on the roof of the Parlor Apartments on Northbrook Drive in Rockridge and aim down at the circular rainbow roof across the street; (2) 'You Signed the Terms & Conditions' — stand on the NE 2nd Avenue sidewalk in Crosstown facing the elevated train station and wait for the matching painted train to pull in and stop so the artwork aligns; (3) 'Extraction Service' — stand on the northwest roof corner of New Quay Plaza on SE 1st Avenue in Downtown and photograph the painted lower roof; (4) 'Compliance Theater' — take the elevator to the roof of Piker Financial Center on SE 2nd Avenue in Downtown, climb the radio tower ladder, and aim straight down; and (5) 'Privatized Pains Socialized Gains' — stand on the Barlow Street sidewalk in Ocean Beach facing the underside of the public parking garage.",
-      "Once all five optical illusions are captured, @1010 sends a follow-up message pointing to Southside Storage at the southern tip of Salton (just north of the Slator Towing Inc. yard between SW 6th Street and SW 7th Avenue). Entering keypad code 1010 permanently unlocks the 1-car Southside Storage personal garage—complete with a custom portal-painted interior—and rewards you with the classic '95 Grotti Cheetah (1010 Cheetah) wrapped in an exclusive 1010 art livery."
+      "Starting in <b>Chapter 3</b>, open the <b>Snapmatic</b> app on your phone, scroll to real-world street artist <b>@1010</b>'s post titled <i>\"New 1010 X Grotti Collab\"</i>, and view its comments to kick off a five-part optical-illusion mural hunt across Vice City and Ocean Beach. At each of the five spots marked below—from rooftop vantage points to waiting for the matching painted Vice Metro train in Crosstown—stand on the circular white <b>'1010'</b> floor mark and snap a photo with the standard <b>Camera app</b> (not the WAiNK scanner) so the layered paint aligns into a 3D portal.",
+      "Once all five murals are photographed, @1010 messages you with the location of <b>Southside Storage</b> at the southern tip of <b>Salton</b>. Entering keypad code <b>1010</b> permanently unlocks the custom portal-painted personal garage and awards the <a href=\"#/vehicles/grotti-1010-cheetah\">Grotti 1010 Cheetah</a> wrapped in an exclusive art livery."
     ],
     "author": "Caspahz",
     "date": "2026-11-23",
@@ -1300,34 +1299,34 @@
     "addedBy": "AdamStark",
     "pos": [
       [
-        -1326,
-        741,
-        "Mural 1 ('Loophole Architecture' — Parlor Apartments Roof, Rockridge) — Aim down at circular rainbow roof"
+        -1331,
+        740,
+        "'Loophole Architecture': — Aim down at circular rainbow roof from Parlor Apartments"
       ],
       [
-        -657,
-        969,
-        "Mural 2 ('You Signed the Terms & Conditions' — NE 2nd Ave, Crosstown) — Photograph station when painted train stops"
+        -662,
+        962,
+        "'You Signed the Terms & Conditions': Photograph station when painted train stops"
       ],
       [
-        -477,
-        -124,
-        "Mural 3 ('Extraction Service' — New Quay Plaza Roof, Downtown) — Aim down at lower painted rooftop"
+        -484,
+        -123,
+        "'Extraction Service': Aim down at lower painted rooftop from New Quay Plaza"
       ],
       [
-        -491,
+        -493,
         -478,
-        "Mural 4 ('Compliance Theater' — Piker Financial Center Radio Tower, Downtown) — Climb tower ladder & aim straight down"
+        "'Compliance Theater': Climb Piker Financial Center roof ladder and aim straight down"
       ],
       [
-        1394,
-        1368,
-        "Mural 5 ('Privatized Pains Socialized Gains' — Barlow St, Ocean Beach) — Photograph parking garage underside"
+        1385,
+        1366,
+        "'Privatized Pains Socialized Gains': Photograph parking garage underside"
       ],
       [
-        -1425,
-        -1285,
-        "Finale: Southside Storage Garage (South Salton, north of Slator Towing) — Enter keypad code 1010 for garage & '95 Grotti Cheetah"
+        -1411,
+        -1278,
+        "Reward: Enter keypad code 1010 for garage and '95 Grotti 1010 Cheetah"
       ]
     ]
   },
@@ -4810,27 +4809,27 @@
     ]
   },
   {
-    "id": "back-to-the-future-flx-pwrd-blista",
+    "id": "back-to-the-future-blista",
     "linkedId": "dinka-flx-pwrd-blista",
-    "title": "Back to the Future 'FLX PWRD' Dinka Blista",
-    "description": "Follow the Flamingo Park driveway past the fountain in Ocean Beach to find a silver '85 Dinka Blista with a Back to the Future 'FLX PWRD' plate.",
+    "title": "Back to the Future Reference",
+    "description": "Enter a mansion's driveway near Vinewood Beach to find the movie reference.",
     "content": [
-      "Inside Ocean Beach's Flamingo Park in Vice Beach, follow the driveway leading past the central fountain up to a residential garage to spot a silver '85 Dinka Blista bearing a custom \"FLX PWRD\" license plate—a clean nod to Doc Brown's Flux Capacitor and the DeLorean time machine in Back to the Future.",
+      "Follow the driveway leading up to a residential garage to spot a silver '85 Dinka Blista bearing a custom \"FLX PWRD\" license plate—a clean nod to Doc Brown's Flux Capacitor and the DeLorean time machine in Back to the Future.",
       "This is a special Reference vehicle rather than an official Standout Set car, and registering or respraying it at a mod shop swaps out the custom plate for a standard one. Keep it unregistered in a personal garage if you want to preserve the tag. Linked to the <a href=\"#/vehicles/dinka-flx-pwrd-blista\">'85 Dinka Blista (FLX PWRD)</a> vehicle entry—marking Found on either page updates both."
     ],
-    "author": "yt_haydz",
+    "author": "xGarbett",
     "date": "2026-12-10",
     "tags": [
-      "Vice Beach",
+      "Waning Sands",
       "Movie",
       "Reference",
       "Vehicle"
     ],
-    "source": "https://www.instagram.com/reel/DgxJ375yTJb/",
+    "source": "https://x.com/xGarbett/status/2133250941583515957",
     "addedBy": "AdamStark",
     "pos": [
-      1522,
-      886
+      252,
+      4844
     ]
   },
   {
