@@ -39,7 +39,7 @@ const ASSET_VERSIONS = {
   'images/vehicles/benefactor-drequans-dubsta.jpg': 2,
   'images/vehicles/benefactor-freddies-dubsta.jpg': 2,
   'images/vehicles/maibatsu-penumbra-paul-walker-tribute.jpg': 2,
-  'images/vehicles/pfister-comet-s2-hardtop.jpg': 2
+  'images/vehicles/pfister-comet-s2-hardtop.jpg': 3
 };
 function resolveAssetUrl(path) {
   if (!path) return '';
