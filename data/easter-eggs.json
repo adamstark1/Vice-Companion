@@ -68,12 +68,12 @@
   {
     "id": "haymarket-killer-clown",
     "title": "Haymarket Killer Clown",
-    "description": "Ride the balloon-filled elevator in the Haymarket building at night for a killer clown jumpscare, then check Snapmatic and the hallway floor to uncover Benny \"Boo\" Bedson's \"Scared Shit\" prank show.",
+    "description": "Ride the balloon-filled elevator in the Haymarket building at night for a killer clown jumpscare.",
     "content": [
       "Inside the Haymarket building on Ocean Beach's waterfront (Vice Beach), an elevator packed with balloons hides a scripted horror jumpscare staged by viral prankster Benny \"Boo\" Bedson for his hidden-camera show, \"Scared Shit.\"",
       "Visit Haymarket late at night (between roughly 10:00 PM and 4:00 AM) and head to the left lift lobby. When active, the left elevator displays a \"Sorry, Out of Order\" sign with a single red balloon floating beside it—step into the adjacent working lift filled with red, purple, and gold balloons and press the button for the Roof. Carnival music plays as the balloons drop, then drift back up while fog fills the cabin and the lights flicker out before a bloodied clown with a machete lunges at you and vanishes.",
       "The clown cannot hurt you, and once the doors open at the top, look on the floor outside the elevator to find a pink \"Scared Shit\" Show Card / Carnival Ticket reading: \"One free pair clean underwear. Courtesy of the show Scared Shit with Benny 'Boo' Bedson.\" Checking Snapmatic on your phone afterward also reveals a prank clip posted by Benny Boo mocking your reaction (\"ZERO SURVIVAL INSTINCTS\" / \"THEY'RE SPOOKED BRO!\").",
-      "Completing this elevator scare before visiting Big House Storage Inc. in Southern Crosstown adds unique crossover dialogue from Benny's crew during that follow-up prank, referencing how they already got you with the clown elevator."
+      "Completing this elevator scare before attempting the <a href=\"#/easter-eggs/scared-shit-big-house-storage-prank\">Big House Storage 'Scared Shit' Prank</a> Easter Egg in Southern Crosstown adds unique crossover dialogue from Benny's crew, referencing how they already got you with the clown elevator."
     ],
     "author": "xGarbett",
     "date": "2026-11-23",
@@ -93,7 +93,7 @@
   {
     "id": "super-mario",
     "title": "Super Mario Invisible Block",
-    "description": "A hidden block in the woods of Lummox County drops red J and green L caps for Jason and Lucia, a nod to Mario and Luigi.",
+    "description": "A hidden block in the woods of Lummox County drops red J and green L caps for Jason and Lucia.",
     "content": [
       "Deep in the woods of Moreau in Lummox County, a ruined building at the Lawton Co. Paper Mill hides a secret block that rewards you with a pair of Mario and Luigi style caps.",
       "Head to the ruins by the river (at the Lawton Co. Paper Mill, near the Water Wheel Meditation spot), use the bong next to the graffiti wall and watch for the plume of smoke. A translucent question-block style cube then appears above you.",
@@ -117,7 +117,7 @@
   {
     "id": "arthur-morgans-cowboy-hat",
     "title": "Arthur Morgan's Cowboy Hat",
-    "description": "Find Arthur Morgan's worn 'Genuine Cowboy Hat' at a Port Gellhorn yard sale for $35—plus collectible black, pink, and alligator-skin variants across Leonida.",
+    "description": "Find Arthur Morgan's worn 'Genuine Cowboy Hat' at a Port Gellhorn yard sale.",
     "content": [
       "Once you progress to Chapter 2 and unlock Port Gellhorn, a dynamic yard sale event can spawn outside a light-blue house on Orchard Avenue, roughly two blocks south of Moses' auto shop and just north of the Gellhorn International Raceway. Look for floating balloons and 'Yard Sale!' signs along the roadside.",
       "Resting on a guitar case atop an outdoor sofa toward the back of the yard sale is a 'Genuine Cowboy Hat' in worn brown leather, complete with the exact twisted rope band worn by Arthur Morgan in Red Dead Redemption 2. The homeowner remarks that she has no idea where the old hat originally came from, and buying it for $35 automatically saves it to your wardrobe accessories.",
@@ -166,7 +166,7 @@
   {
     "id": "gary-the-gator",
     "title": "Gary the Gator",
-    "description": "Visit Ms. Sharleen's yard sale across from Jason's house in Key Lento during Chapter 1 to meet and pet Gary the Gator, a chill alligator wearing a tiny cowboy hat.",
+    "description": "Visit Ms. Sharleen's yard sale across from Jason's house in Key Lento during Chapter 1.",
     "content": [
       "Directly across the street from Jason Duval's starting safehouse in Key Lento, a missable Chapter 1 neighborhood yard sale takes place outside Ms. Sharleen's house, marked by roadside signs and balloons.",
       "Lounging right in front of her lawn chair is Gary the Gator, a docile alligator sporting a miniature cowboy hat. Locking onto him gives prompts to say 'Hey Gary', brush him off, or pet him—which refills Jason's Focus meter just like petting a dog or cat, while Ms. Sharleen jokes that Gary still thinks the round sunglasses on her table belong to him.",
@@ -190,7 +190,7 @@
   {
     "id": "dolores-the-snake",
     "title": "Dolores the Snake",
-    "description": "Jason's pet corn snake Dolores appears lost after Chapter 1, but returning to the old safehouse reveals her alive under the stairs.",
+    "description": "Jason's pet corn snake Dolores appears lost after Chapter 1, but returning to the old safehouse reveals her fate.",
     "content": [
       "Throughout Chapter 1, Jason keeps a red-and-white patterned corn snake named Dolores inside a glass terrarium beside the kitchen counter of his Key Lento stilt house. Interacting with the enclosure once a day to feed Dolores a mouse plays a short animation and grants Jason a Focus stat boost.",
       "During the climactic Chapter 1 finale 'Home Sweet Home', masked intruders attack Jason and Lucia, smashing the terrarium and setting the safehouse ablaze. Amid the chaos, Dolores can briefly be glimpsed slithering toward the door as the house burns down.",
@@ -244,7 +244,7 @@
   {
     "id": "haunted-marbelle-hotel",
     "title": "Haunted Marbelle Hotel",
-    "description": "Step through a self-opening stairwell door in Southern Crosstown's abandoned Marbelle Hotel to trigger glowing occult symbols and turn Vice City into Silent Hill.",
+    "description": "Step through a self-opening stairwell door in Southern Crosstown's abandoned Marbelle Hotel.",
     "content": [
       "Tucked away on NW 8th Street in Southern Crosstown—just off the interstate near the Nine1Nine nightclub and one block east of the Crosstown Pawn & Gun shop—stands the abandoned Marbelle Hotel. While the front entrance is boarded up behind a weathered \"For Sale\" sign, players can circle around to the back alley and slip through an unlocked rear door. Inside the ground floor sits a locked keypad safe, while the upper floors are littered with eerie mannequins, floor carvings warning intruders to \"Take your leave, be banished, cast out thy!\", the Death of Swallow: Purple Ratface collectible comic card, and a rusted lead pipe leaning beside a mannequin.",
       "Ascending to the top floor triggers a full-blown supernatural event when the stairwell door swings open on its own. Stepping through causes the lights to flicker and die as disembodied whispers fill the audio and glowing red occult symbols bleed across the walls and ceiling. Reaching the rooftop reveals that all of Vice City has been plunged into a dense, suffocating fog. On the roof floor lies an Old Note marked with the circled six-digit combination 955214; returning downstairs and entering that code into the ground-floor safe immediately lifts the fog over the city and rewards you with cash, the Crowex Ambassador \"Breakfast\" Collectible Watch, and \"The Truth Is Out There\" achievement.",
@@ -293,7 +293,7 @@
   {
     "id": "sex-robot-warehouse",
     "title": "Sex Robot Warehouse",
-    "description": "Crawl under a cracked garage shutter in Vice City's Decor District at night as Jason to stumble into a workshop of malfunctioning, hostile AI sex robots.",
+    "description": "Crawl under a garage shutter in Vice City's Decor District at night as Jason to stumble into hostile AI sex robots.",
     "content": [
       "Hidden along NE 17th Street in Vice City's Decor District—just around the corner from the Decor District car park and northeast of the Stockyard Speedshop—is an unassuming industrial garage that hides a bizarre slice of sci-fi horror. To trigger the encounter, you must visit the warehouse at night while playing as Jason (bringing Lucia along as a companion unlocks unique horrified dialogue once you escape). When the conditions are met, the metal garage shutter will be cracked open slightly with neon light spilling onto the pavement and distorted robotic voices echoing from within.",
       "Crawling beneath the shutter drops Jason into a dimly lit workshop filled with shipping crates and partially assembled, malfunctioning AI sex robots. Turning the corner triggers a chaotic jump-scare ambush as a legless male robot with oversized dildos for hands lunges onto Jason, calling him \"daddy\" and begging to be finished off while other wide-eyed androids crawl out of the shadows. You must rapidly mash the struggle button through multiple Quick-Time Events to hurl the hostile bots off and fight your way back out—failing the prompts results in a fatal ambush.",
@@ -316,7 +316,7 @@
   {
     "id": "mystery-box-alternate-dimension",
     "title": "Mystery Box / Alternate Dimension",
-    "description": "Eat from a mysterious eye-marked box inside an open orange shipping container near Lake Tallaloko to get trapped in an alternate dimension.",
+    "description": "Eat from a mysterious eye-marked box inside an open orange shipping container to get trapped in an alternate dimension.",
     "content": [
       "On the southeastern shore of Lake Tallaloko in Lummox County, right on the border of Millport near an M7 gang operation camp, sits a quiet excavation and construction site. Tucked inside an open orange shipping container on the grounds is a lantern-lit workbench holding a small takeaway tin painted with an all-seeing eye. Approaching the container as either Jason or Lucia reveals a cryptic \"???\" interaction prompt that causes your character to eat a psychedelic mushroom from the box.",
       "The moment the mushroom is consumed, the shipping container doors slam shut and reality dissolves into a surreal, \"Backrooms\"-inspired alternate dimension. You are thrust into an extended platforming and parkour puzzle through shifting corridors, a cavernous void of neon-lit floating shipping containers and suspended wooden logs, an underwater maze guided by bioluminescent jellyfish, and surreal walkways of fire and blooming flowers. At the climax of the obstacle course, you peer down into an open container to see a dancing doppelgänger of your character waving you down.",
@@ -340,7 +340,7 @@
   {
     "id": "pet-sematary-cemetery",
     "title": "Pet Sematary-Style Cemetery",
-    "description": "Track a vanishing black ghost cat across Grayson at night to unlock the occult Benson Rentals office (Zombie Deer tattoo), then follow the cat up the hill to light the final candle at the Pet Cemetery.",
+    "description": "Track a vanishing black ghost cat across Grayson at night and uncover the town's secret.",
     "content": [
       "In the rural town of Grayson in southwestern Lummox County, missing-pet flyers cover local walls while the abandoned Benson Rentals (Benson Real Estate) storefront along SR-45 sits locked behind occult graffiti. To begin the mystery, explore Grayson at night—listening for loud meowing around the Grayson Pay 'n' Spray, Marlin's Bait Shop, and the east Grayson shop strip near Ledford Motorcycles—and approach the black ghost cat at two of its three possible spawn spots until it vanishes (advance time or sleep between sightings if needed).",
       "After triggering two sightings, return to Grayson to find the black cat waiting outside the now-unlocked Benson Rentals office in the strip of shops north of the Pay 'n' Spray (once unlocked, you can enter day or night). Inside the candle-lit ritual room, examine the spiral notepad on the table and scan the Tattoo Magazine underneath the table with the WAiNK app to permanently unlock the 'Zombie Deer' tattoo style.",
@@ -382,7 +382,7 @@
   {
     "id": "merman-photoshoot",
     "title": "Merman Photoshoot",
-    "description": "Boat out to a secluded island beach in the Shoeless Keys to find a heavyset influencer in a sparkling turquoise mermaid tail livestreaming on a tripod.",
+    "description": "Boat out to a secluded island beach to find an influencer in a sparkling turquoise mermaid tail livestreaming.",
     "content": [
       "On a small, secluded island beach in the Shoeless Keys—located just northwest of Key Lento across Gambit Bay in Mariana County—players can stumble upon an eccentric content creator known as Merman Ray. Take a boat or jet-ski from Jason's safehouse dock on Key Lento toward the isolated sandy island and look for a bright pink beach sunshade and a camera mounted on a tripod along the shoreline to trigger this random encounter.",
       "Approaching the setup reveals a heavyset influencer lying in the surf wearing a seashell top and a sparkling turquoise mermaid tail while livestreaming to his subscribers. If you speak with him, he brags about feeling \"mythical,\" flirts with your character, and plugs his social media channels before quietly breaking character to ask that if you run into his wife, you tell her he is out \"bowling.\" He also complains that his tail is drying out and chafing in the sun, asking you to mist him down with a nearby water spray bottle. Helping him keep his tail wet for the camera earns his enthusiastic thanks, lets you snap selfies together, and rewards your character with a permanent Focus stat boost.",
@@ -406,7 +406,7 @@
   {
     "id": "influencer-and-python-encounter",
     "title": "Influencer and Python Encounter",
-    "description": "Venture along the muddy banks of the Pelican River in Mariana County to find a massive Burmese python halfway through swallowing a solo content creator whole.",
+    "description": "Venture along the Pelican River to find a Burmese python halfway through swallowing a solo content creator.",
     "content": [
       "Deep within the southern marshlands of Mariana County along the muddy banks of the Pelican River and Watson Bay, players exploring off the beaten path can discover a grim cautionary tale about Leonida's invasive wildlife. Tucked into the dense brush near the water's edge lies a massive dead Burmese python that has ambushed and is halfway through swallowing an outdoor influencer whole, with only her legs still protruding from the snake's jaws.",
       "Lying in the grass right beside the giant constrictor is the victim's dropped smartphone. Interacting with the phone plays her final recorded video clip: a cheerful vlog filmed moments before the attack where she talks about visiting the river with her dad to feed the ducks and record solo nature content. The dark sight gag satirizes clout-chasing social media culture colliding with the lethal reality of the Grassrivers ecosystem.",
@@ -460,7 +460,7 @@
   {
     "id": "circles-of-hell-encounter",
     "title": "Circles of Hell Encounter",
-    "description": "Hang out with two metalhead Satanists in an open Port Gellhorn garage after midnight and ride their van to a forest ritual.",
+    "description": "Hang out with two Satanists in a garage after midnight and ride their van to a ritual.",
     "content": [
       "Starting in Chapter 2, players can trigger a wild, DOOM-inspired supernatural encounter in northern Port Gellhorn, Kelly County. Visit the residential streets climbing north from Gellhorn Avenue overlooking Draper Bay between 12:00 AM and 4:00 AM and look for a corner house with \"Welcome to the Hellhole\" spray-painted on the facade. When the event is active, the garage door will be open, glowing with red light and blasting heavy metal music.",
       "Walk into the garage as either Jason or Lucia and speak with the two metalhead Satanists on the couch, Beelzebub and Dave. Choose positive dialogue prompts (\"Having Fun?\", \"It's Good\", and agreeing when asked if you are into Satanism) and share a drink with them until their friend Steve the Serpent pulls up outside in a custom-painted '79 Bravado Youga XL van. Climb into the back of the van to ride out to a ritual campsite in the woods outside Port Gellhorn, where cultists are chanting around a blazing bonfire. Approach the flames after taking their shroom offering and hold the \"Stare into the Fire\" prompt to pass out and awaken in Hell armed with a shotgun.",
@@ -486,7 +486,7 @@
   {
     "id": "no-flushers-conspiracy",
     "title": "No Flushers Conspiracy",
-    "description": "Scan a \"#NOFLUSHERS\" QR code poster inside a public restroom and reply \"TRUTH\" to meet conspiracy theorist Dr. Merle at Frank's Waffles in Vice City.",
+    "description": "Scan a \"#NOFLUSHERS\" QR code poster inside a public restroom and reply \"TRUTH\".",
     "content": [
       "The \"No Flushers\" conspiracy is a hidden Strangers & Freaks side mission titled \"The Final Flush\" that begins inside public restrooms scattered across Leonida. The easiest place to start is the public bathroom block at the northern tip of Corsair Key (just northeast of Key Lento), or inside the restroom stalls at Nine1Nine and Dynamix Fitness in Vice City. Look on the wall for a handmade flyer reading \"STOP! DON'T FLUSH / Scan to learn the truth #NOFLUSHERS\" and use your in-game phone's WAiNK app to scan its large QR code.",
       "Scanning the poster triggers an automated text message congratulating you on being in the top 1% of human thinkers. Reply with the prompt \"TRUTH\" to join the movement, and you will receive the secret passcode 00-00-02 along with instructions to meet their contact after dark at Frank's Waffles in the Tequesta district of Vice City. Inside the diner, approach an unhinged older conspiracy theorist named Dr. Merle muttering in a booth near the restrooms. After you give him the passcode, Merle explains his theory that tech moguls and government agents are harvesting citizens' DNA from public sewage to clone them—before swallowing a live GPS tracker and flushing it down the diner toilet.",
@@ -519,7 +519,7 @@
   {
     "id": "bikini-girl-from-trailer-1",
     "title": "Bikini Girl from Trailer 1",
-    "description": "Head to the back deck of the yacht during the Chapter 1 mission \"Day Release\" to meet the famous Bikini Girl from Trailer 1 as Lucia.",
+    "description": "During the Chapter 1 mission \"Day Release\", meet the famous Bikini Girl from Trailer 1.",
     "content": [
       "For nearly three years following the release of Grand Theft Auto VI's debut trailer in December 2023, one of the community's biggest obsessions was the identity of the \"Bikini Girl\" posing on a rooftop at the 0:38 mark. Fans spent countless hours conducting frame-by-frame mole comparisons and facial analyses, debating whether the woman in the white-and-gold bikini and pink-tinted aviator sunglasses was actually protagonist Lucia Caminos in a different hairstyle and outfit.",
       "Rockstar Games officially put the theory to rest early in Chapter 1 during \"Day Release,\" the first major story mission where you play as Lucia alongside Jason. While attending the yacht party and searching the vessel for Mattia, you can take a detour toward the stern (back deck) of the yacht before completing the main objective. Standing near the railing with a blue smartphone is the exact same woman from Trailer 1, wearing her signature patterned white bikini and tinted aviators, proving once and for all that she and Lucia are two completely separate people.",
@@ -543,7 +543,7 @@
   {
     "id": "cool-dog-and-dog-island",
     "title": "Cool Dog and Dog Island",
-    "description": "Strand yourself in the open waters of Gambit Bay and a German Shepherd in goggles will pull up on a jet-ski to rescue you.",
+    "description": "Strand yourself in open waters and a German Shepherd in goggles will rescue you.",
     "content": [
       "If you ever find yourself stranded far out at sea in the Leonida Keys, one of Grand Theft Auto VI's most charming random encounters will come to your rescue. To trigger the event, pilot a boat out from Key Lento into the open waters of Gambit Bay, jump overboard, and swim away from your vessel until you are completely isolated from land and other boat traffic. After treading water for a minute or two, you will hear frantic barking in the distance before a German Shepherd wearing doggles and a life vest pulls up beside you at the handlebars of a jet-ski.",
       "By entering Focus Mode, praising the canine—affectionately named \"Cool Dog\"—and climbing onto the back seat, you can let the four-legged captain chauffeur you across the waves. Rather than dropping you off at the nearest mainland pier, staying on the jet-ski allows Cool Dog to ferry you to an uncharted offshore sandbar dubbed \"Dog Island.\" There, a pack of five other friendly dogs greets you on the beach, where you can pet them and play fetch with a ball.",
@@ -567,7 +567,7 @@
   {
     "id": "wades-podcast-appearance",
     "title": "Wade's Podcast Appearance",
-    "description": "Open the radio's On Demand menu and play Episode 1 (\"I Was in a Titty Bar\") of the \"Final Act\" true-crime podcast to hear Wade Hebert interviewed from prison after taking the fall for Floyd and Debra's murders.",
+    "description": "Open the radio's On Demand menu and play Episode 1 (\"I Was in a Titty Bar\") of the \"Final Act\" true-crime podcast.",
     "content": [
       "Grand Theft Auto VI bridges the thirteen-year gap since Grand Theft Auto V through its on-demand radio podcasts—most notably the four-part true-crime series \"Final Act.\" To listen while driving (or on foot with earbuds/headphones), hold Left on the D-Pad to open the radio wheel, push Down on the Right Stick to switch to the On Demand menu, select \"Final Act,\" and start with Episode 1: \"I Was in a Titty Bar\" (named after Wade's infamous courtroom alibi; subsequent episodes—\"Juggling with Dog Turds,\" \"Sucked Into a Girl-Pool,\" and \"Meltdown\"—unlock as you progress). Hosted by Reagan Carter (with appearances from Franklin's cousin J.B. Bradshaw), the series digs into the 2013 Los Santos crime wave and reveals the grim fate of Trevor Philips' loyal juggalo sidekick, Wade Hebert.",
       "As new episodes unlock across the campaign, listeners learn that Wade was arrested in 2014, pinned with the grisly murders of his cousin Floyd Hebert and Floyd's fiancée Debra in their Vespucci Beach condo, and sentenced to 50 years in a maximum-security penitentiary. During a prison interview on the podcast, Matthew Maher reprises his role as Wade, who remains fiercely protective of his old crew even behind bars. When shown a photograph of Michael De Santa, Franklin Clinton, and Trevor, Wade refuses to name his \"BFF,\" describes Michael as a clever family man, and calls Franklin a \"street rascal.\"",
@@ -620,7 +620,7 @@
     "content": [
       "To begin the hidden alien storyline in Leonida, first complete Chapter 1 and optionally meet Bud—an eccentric UFO hunter who spawns at night on secluded Kelly County beaches and dirt roads standing atop his parked car shouting at the sky and rambling about Area 69—or head straight out alone as either Jason or Lucia along the dirt roads northwest of the Starlet Motel in Kelly County at night. When your car radio cuts out, follow a stranded vehicle's flashing headlights and a trail of scattered clothes toward an eerie blue glow in the woods, where a UFO is abducting a local woman. After the saucer drops her and you walk back to retrieve her car, the UFO returns to abduct your character—unlocking \"The Truth Is Out There\" trophy—before leaving you in a field at dawn.",
       "Once back in free roam, sleep repeatedly at a safehouse as the abducted character until a playable dream sequence places you back aboard the alien spacecraft. Sneak past the alien eggs, interact with the Earth orb, and count the illuminated tally lines above the keypad door from left to right to learn your save file's unique four-digit code (such as 2134 or 2314). Inside the control room, align the four-button blue light puzzle, grab the jug of milk from the left chamber, and insert it into the machine on the right to end the dream and reveal the location of a secret terrestrial facility.",
-      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and rewards your character with a permanent boost to maximum Health, Stamina, and Focus.",
+      "Travel to the fenced government research compound at South Point Airfield (south of Hamlet) and enter the main building via the roof hatch or front double doors. Take the downstairs keypad-locked elevator into the underground bunker using the four-digit code from your dream, then repeat the four-button control panel sequence and the milk machine puzzle. Carrying the freed alien back up to the surface summons a UFO that beams the creature to safety, wipes out the pursuing soldiers, and flashes <b>\"THANK YOU\"</b> in International Morse code (<code>- .... .- -. -.- / -.-- --- ..-</code>) from the beacon atop the saucer—decoded in <a href=\"https://www.youtube.com/watch?v=q1INoieF104\" target=\"_blank\" rel=\"noopener noreferrer\">Morse Code Translator's breakdown</a> and <a href=\"https://www.youtube.com/watch?v=o70uJn_jK1c\" target=\"_blank\" rel=\"noopener noreferrer\">edepot's walkthrough</a>—before departing and rewarding your character with a permanent boost to maximum Health, Stamina, and Focus.",
       "Speedrunners and players like <a href=\"https://x.com/IffW/status/2126285983620481278\" target=\"_blank\" rel=\"noopener noreferrer\">IffW</a> have also found a five-minute shortcut: you can head straight to South Point Airfield in free roam and brute-force the 24 permutations of the digits 1, 2, 3, and 4 on the elevator keypad to claim the alien rescue and permanent stat boosts without waiting for the UFO abduction and dream."
     ],
     "author": "RileyRalmuto",
@@ -637,12 +637,12 @@
       [
         -5446,
         4755,
-        "Part 1: Kelly County Abduction Road (NW of Starlet Motel) — Drive solo at night to get abducted"
+        "Part 1: Kelly County Abduction Road — Drive solo at night to get abducted"
       ],
       [
         -2645,
         -4182,
-        "Part 3: Southpoint Airfield Compound (South of Hamlet) — Enter dream 4-digit keypad code & rescue the alien"
+        "Part 3: Southpoint Airfield Compound — Enter dream 4-digit keypad code & rescue the alien"
       ]
     ]
   },
@@ -691,7 +691,7 @@
   {
     "id": "creepy-candle-lit-room",
     "title": "Creepy Candle-Lit Room",
-    "description": "Open the side doors along the hotel hallway as a drunk Lucia during the \"Day Release\" mission to stumble upon a pitch-dark room ringed with candles.",
+    "description": "Open the side doors along the hotel hallway during the \"Day Release\" mission.",
     "content": [
       "This missable horror encounter takes place during the Chapter 1 story mission \"Day Release\" in Vice City's Ocean Beach district. After the nightclub sequence moves to the hotel, play until an intoxicated Lucia steps out of the hotel bathroom into a long corridor to look for Jason and the rest of the group.",
       "Before walking to the objective marker at the end of the hall, approach the row of brown side doors lining either side of the corridor and interact with them. While most doors open onto comedic party antics that reshuffle as you close and reopen them, one door (frequently triggered at Room 305 or the final unlockable side door) reveals a pitch-black room lit only by a circle of burning candles on the floor.",
@@ -714,7 +714,7 @@
   {
     "id": "area-69-incident",
     "title": "Area 69 Incident",
-    "description": "Inspect the rear bumpers of countryside traffic and walls around the Thrillbilly Mud Club to spot a sticker reading \"Introvert but willing to talk about the 1992 Area 69 incident.\"",
+    "description": "Inspect the rear bumpers of countryside traffic and walls around the Thrillbilly Mud Club.",
     "content": [
       "While exploring the backroads of Leonida, particularly around Port Gellhorn, Mount Kalaga National Park, and the countryside of Kelly County, players can spot conspiracy-themed bumper stickers plastered on the rear bumpers of local traffic vehicles. Several of these stickers are also stuck to walls, trailers, and props around the Thrillbilly Mud Club off-road park in Frogswater.",
       "The bumper sticker bears the logo of the Lil' Probe'Inn—the iconic flying-saucer-shaped roadside tavern from Grand Theft Auto: San Andreas—and reads: \"Introvert but willing to talk about the 1992 Area 69 incident.\"",
@@ -736,8 +736,8 @@
   },
   {
     "id": "assman-licence-plate",
-    "title": "Assman Licence Plate (Seinfeld)",
-    "description": "Steal the Imponte Phoenix from the Hamlet police impound and check its rear bumper to find a Leonida vanity plate reading \"ASS MAN.\"",
+    "title": "Assman Licence Plate",
+    "description": "Steal the Imponte Phoenix from the Hamlet police impound and check its rear bumper.",
     "content": [
       "Early in Chapter 1, during the mission \"Unwanted Attention,\" Jason is sent to sneak into the Hamlet police impound yard in the Leonida Keys to recover a bright red Imponte Phoenix muscle car decorated with flame decals. Looking closely at the rear bumper reveals a custom Leonida flamingo license plate that reads \"ASSMAN\" (spaced as \"ASS MAN\").",
       "The plate remains clearly visible as you drive the Phoenix out of the impound lot and take it to be resprayed to shake off police attention, and it can also occasionally be spotted on a classic convertible parked outside a medical clinic strip mall in Downtown Vice City.",
@@ -761,7 +761,7 @@
   {
     "id": "tenebrae-lux-video-game",
     "title": "Tenebrae Lux Video Game",
-    "description": "Play the black-and-white first-person puzzle game Tenebrae Lux on the JoyStation console in Jason's safehouse.",
+    "description": "Play the puzzle game on the JoyStation console in the safehouse.",
     "content": [
       "During the Chapter 1 mission 'Feng Shui', Cal Hampton hooks up a JoyStation console in the living room of Jason's Key Lento safehouse, unlocking a fully playable game-within-a-game titled Tenebrae Lux. First teased on a bedroom poster in Rockstar's Extended Look trailer, its Latin title ('Darkness Light') led fans to link it to Clair Obscur: Expedition 33.",
       "Created in-universe by fictional pretentious indie auteur Johannes Zuch (a direct parody of The Witness creator Jonathan Blow), Tenebrae Lux places you on a monochromatic island with a lighthouse inspired by Robert Eggers' The Lighthouse. Players solve four stages of cerebral puzzles: 3D grid-sliding boards on the beach, a looping bunker phone code derived from calendar date anomalies, a symbol-matching bridge crossing, and a final set of lighthouse doors.",
@@ -784,7 +784,7 @@
   {
     "id": "red-dead-redemption-liberty-city-books",
     "title": "Red Dead Redemption / Liberty City Books",
-    "description": "Flip through readable books at Jacob's Tavern in Millport, Brian's Marina, and Jason's safehouse to find direct lore connections to Red Dead Redemption and Liberty City.",
+    "description": "Flip through readable books at Jacob's Tavern in Millport, Brian's Marina, and Jason's safehouse.",
     "content": [
       "Grand Theft Auto VI features 27 readable books, magazines, and comics scattered across Leonida, several of which explicitly bridge the universes of Red Dead Redemption and Grand Theft Auto. Inside Jacob's Tavern in Millport (Lummox County) and at Brian Heder's marina office in Key Lento, players can pick up and read Elijah G. Rubens' pulp Western novel, The Cowboy's Prayer Is to Die Young.",
       "The novel follows bounty hunter Rust McCreary across iconic Red Dead locations including New Austin, Armadillo, Blackwater, Chuparosa, and Ambarino. In one chapter shared by @GameRoll_, McCreary visits a snowbound cabin at Cairn Lake and discovers outlaw Flaco Hernández dead with a bullet hole in his forehead—the exact aftermath of Arthur Morgan's duel with Hernández in Red Dead Redemption 2.",
@@ -809,7 +809,7 @@
   {
     "id": "brian-oconners-eclipse",
     "title": "Brian O'Conner's Eclipse (Fast & Furious)",
-    "description": "Break into a locked villa garage on Vespucci Island to steal a green Maibatsu Penumbra FF with a 'HAD YOU' plate from The Fast and the Furious.",
+    "description": "Break into a locked villa garage on Vespucci Island to steal the famous car.",
     "content": [
       "Near the center of Vespucci Island (part of the Rialto Islands between mainland Vice City and Vice Beach), players can find a modern white residential villa across from a house under construction. Locked inside its attached garage sits a custom 1997 Maibatsu Penumbra FF finished in bright green with racing decals, a carbon hood, and a tall rear wing.",
       "The car is a 1:1 tribute to the iconic 1995 Mitsubishi Eclipse driven by Paul Walker's character, Brian O'Conner, in the opening street race of 2001's The Fast and the Furious. Its rear Leonida license plate reads 'HAD YOU', referencing Brian's famous line to Dominic Toretto ('Dude, I almost had you!'), while popping open the trunk unleashes a lunging snake in a playful nod to Woody's 'There's a snake in my boot!' from Toy Story.",
@@ -834,7 +834,7 @@
   {
     "id": "collateral-tom-cruise-encounter",
     "title": "Collateral / Tom Cruise-Style Encounter",
-    "description": "A silver-haired hitman in a dark suit and sunglasses hijacks your car at gunpoint and forces you to chauffeur him to Harborside Park in Vice Beach.",
+    "description": "A hitman in a dark suit and sunglasses hijacks your car at gunpoint and forces you to chauffeur him.",
     "content": [
       "While driving through Vice City and Vice Beach, players can trigger a 'Forced Driver' random encounter that pays direct homage to Michael Mann's 2004 neo-noir thriller Collateral, starring Tom Cruise and Jamie Foxx. When you idle alone near the curb in a 4- or 5-door vehicle with the radio turned off, a calm, gray-haired man wearing a tailored suit and dark sunglasses climbs into your back seat and holds you at gunpoint (works as either Jason or Lucia, as long as you are solo).",
       "Channeling Tom Cruise's contract killer Vincent, the passenger tells Jason or Lucia he needs to 'borrow' them, barks 'You drive when I say drive, you stop when I say stop,' forces you to run a red light so traffic cameras log your face, and orders you to keep the radio off and ignore your phone if anyone calls during the ride to Harborside Park in Vice Beach.",
@@ -858,7 +858,7 @@
   {
     "id": "dexter-morgans-apartment",
     "title": "Dexter Morgan's Apartment",
-    "description": "Visit the waterfront Trinity Apartments on Washington Island in Vice Beach to find a recreation of Dexter Morgan's Miami condo.",
+    "description": "Visit the waterfront Trinity Apartments on Washington Island.",
     "content": [
       "On the northern waterfront of Washington Island in Vice Beach—tucked right between the Pay 'n' Spray and the Top Fun Drones shop—stands a pale-blue, two-story courtyard condo complex named Trinity Apartments. The building is a faithful 1:1 recreation of the real-life Bay Harbor Club in Miami Beach that served as Dexter Morgan's home in Showtime's hit series Dexter, while its in-game name nods to Season 4 villain Arthur Mitchell, the Trinity Killer.",
       "Climbing the southern spiral staircase and walking down the second-floor exterior balcony leads to Dexter's corner unit overlooking the water. Although the blue front door is locked, players can spot the exact window air-conditioning unit where Dexter hid his wooden box of trophies, and climbing the rear ladder to the roof reveals his signature kill kit laid out: M99 syringes, a butcher knife, rope, duct tape, gloves, and a duffel bag, along with a collectible card (plus cash and a Knife) tucked inside the yellow toolbox on the roof.",
@@ -882,7 +882,7 @@
   {
     "id": "dexter-morgans-kill-room",
     "title": "Dexter Morgan's Kill Room",
-    "description": "Lift the garage door of a coastal house on Surfside Drive in South Key Lento to discover Dexter's kill room.",
+    "description": "Lift the garage door of a coastal house on Surfside Drive in South Key Lento.",
     "content": [
       "While Dexter Morgan's condo on Washington Island keeps its front door locked, Rockstar hid a second, enterable Dexter homage down in Leonida Keys. Along Surfside Drive in South Key Lento—not far from Jason's starting safehouse—players can find an unassuming coastal house with an attached white garage door and a beach ball resting in the yard.",
       "Approaching the garage allows Jason or Lucia to lift the door and step inside a chilling recreation of a classic Bay Harbor Butcher kill room. Heavy translucent plastic sheeting is taped from floor to ceiling around a central metal surgical table.",
@@ -906,7 +906,7 @@
   {
     "id": "fabien-larouche-magazine-feature",
     "title": "Fabien LaRouche Magazine Feature",
-    "description": "Read Issue 79 of Body Copy magazine on Jason's back deck in Key Lento to learn that GTA V yoga instructor Fabien LaRouche now teaches tantric yoga to wealthy seniors in Waning Sands.",
+    "description": "Read Issue 79 of Body Copy magazine on Jason's back deck in Key Lento.",
     "content": [
       "Resting on a table beside the outdoor workout equipment on the back deck of Jason's house in Key Lento during Chapter 1 is a readable collectible fitness magazine titled Body Copy: America's Fittest Bodybuilding Magazine (Issue 79). Be sure to flip through it before the end of Chapter 1, as the safehouse copy becomes missable later in the story.",
       "Turning to the feature article titled 'Twilight Tantra' reveals the post-2013 fate of Fabien LaRouche, Amanda De Santa's pretentious French yoga instructor from Grand Theft Auto V ('Did Somebody Say Yoga?'). According to the interview, Fabien fled the 'karmic decay of Los Santos' in the early 2010s to tour ashrams, five-star resorts, and plastic-surgery retreats.",
@@ -932,7 +932,7 @@
   {
     "id": "giant-enemy-crab-meme",
     "title": "Giant Enemy Crab Meme",
-    "description": "Log into the terminal at the abandoned crab research site north of Key Lento with the password 'CLEAVES' and a giant mutant crab drops from the rafters.",
+    "description": "Log into the terminal at the abandoned crab research site north of Key Lento.",
     "content": [
       "In the Pelican Valley marshes of Gullet Marsh just north of Key Lento sits an abandoned marine research compound complete with broken aquariums, dead crabs, and a locked pier boathouse. Flip the high-voltage breaker box on the exterior wall of the main building to restore power, then head inside and log into the research terminal using the password CLEAVES (scratched into the bedroom floorboards).",
       "After you read the scientist's logs about mutated 'Leonida Blue' specimens and exit the computer screen, a monstrous glowing-eyed crab drops from the ceiling rafters and pins your character to the floor in a surprise jump-scare cutscene. Mashing the prompt kicks the creature off before it scuttles away into the swamp, paying homage to Sony's famous E3 2006 'Giant Enemy Crab' presentation meme.",
@@ -957,7 +957,7 @@
   {
     "id": "michael-de-santas-boat",
     "title": "Michael De Santa's Boat",
-    "description": "Climb onto the blue Marquis sailboat parked in Jason's front yard in Key Lento and zoom in on its dashboard GPS: it still shows the map of Los Santos, linking it to Michael's stolen yacht from GTA V.",
+    "description": "Climb onto the blue Marquis sailboat parked in Jason's front yard in Key Lento and zoom in on its GPS.",
     "content": [
       "Right from the opening scene of Chapter 1 in Key Lento, a white-and-blue Marquis sailboat sits propped up on blocks in the front yard outside Jason Duval's safehouse. The vessel is the exact same model and colorway as Michael De Santa's beloved yacht in Grand Theft Auto V, which was stolen on the freeway during the mission 'Father/Son' after Jimmy tried to sell it.",
       "If you climb onto the stern of the boat, stand behind the helm, and zoom in on the dashboard's GPS screen using binoculars, the navigation radar does not display the waters of Leonida. Instead, it still displays the southern coastline and Port of Los Santos from GTA V.",
@@ -981,7 +981,7 @@
   {
     "id": "rad-dads-redemption-tour-flyer",
     "title": "Rad Dads Redemption Tour Flyer",
-    "description": "Check the community noticeboard outside Three Sheets Liquor in Key Lento to spot a skull-adorned concert poster for the 'Rad Dads Redemption Tour', a pun on Red Dead Redemption.",
+    "description": "Check the community noticeboard outside Three Sheets Liquor in Key Lento to spot the concert poster.",
     "content": [
       "While visiting Three Sheets Liquor in Key Lento during Chapter 1 (where Jason picks up rum for Shirley and can also discover a talking parrot guarding hidden cash out back), inspect the community bulletin board mounted on the exterior wall beside the entrance.",
       "Pinned among local classifieds for boat rentals and bandmates is a weathered concert flyer featuring a skull illustration that advertises free entry for a local dad-rock band's 'Rad Dads Live Music Redemption Tour'.",
@@ -4859,7 +4859,7 @@
   {
     "id": "i297-singing-road-gta3-pager",
     "title": "Singing Road (GTA III Pager Jingle)",
-    "description": "Drive at 70 mph over the grooved rumble strips on Interstate 297 near Millport to hear the GTA III pager jingle in either direction.",
+    "description": "Drive at 70 mph over the grooved rumble strips on Interstate 297 near Millport.",
     "content": [
       "Along westbound Interstate 297 (I-297) in Leonard County—between Millport and North Leonard County, just south of Millport near Exit 1 and the \"WE GOT IT!\" billboard—a stretch of grooved rumble strips along the inside lane / left shoulder doubles as a functional musical road.",
       "Mute or turn off your car radio and align your left tires cleanly over the carved grooves at roughly the 70 mph (~110 km/h) highway speed limit (a quiet electric car or golf cart makes the notes especially clear). Instead of coming from your speakers, tire friction against the pavement plays a chiptune rendition of the iconic Grand Theft Auto III pager jingle (originally adapted from the original 1997 GTA 1 theme).",

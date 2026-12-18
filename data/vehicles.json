@@ -2587,7 +2587,7 @@
     "title": "Grotti 1010 Cheetah",
     "description": "View 1010's Snapmatic post in Chapter 3, photograph all 5 murals across Vice City, then claim the 1010 Cheetah at Southside Storage in Salton.",
     "content": [
-      "Unlocked inside Southside Storage Garage (South Salton, north of Slator Towing; keypad code 1010) after completing the Chapter 3 @1010 Snapmatic mural quest (linked to <a href=\"#/easter-eggs/snapmatic-1010-grotti-cheetah\">@1010 Murals &amp; '95 Grotti Cheetah</a>).",
+      "Unlocked inside Southside Storage Garage (South Salton, north of Slator Towing; keypad code 1010) after completing the Chapter 3 @1010 Snapmatic mural quest (linked to <a href=\"#/easter-eggs/1010-cheetah-collab\">1010 Cheetah Collab</a>).",
       "Driving the two-seat '95 Cheetah out of Southside Storage auto-registers it for free (WAiNK quotes $32,750 registration; base sell is $15,250, or up to $22,950 on storage scan).",
       "One-time quest reward (and the Chapter 3 @1010 mural trigger is missable if you advance too far)—do not abandon or sell it unregistered."
     ],
@@ -4585,8 +4585,8 @@
     "title": "Benefactor Lagoon Schafter",
     "description": "Locked inside a yellow SCOOP shipping container next to the Ocean Beach baseball field.",
     "content": [
-      "Locked inside a yellow SCOOP shipping container next to the Ocean Beach baseball field (a custom Street Racer build based on the Mercedes-AMG C 63 (W205) · Mercedes-Benz C-Class (W205)).",
-      "Sealed inside a locked SCOOP shipping container—bring the Chapter 3 Cut-Off Tool to slice the lock open. On the road it posts 7.6 Speed and 7.5 Acceleration and pairs nicely with upgrades from Vice Auto Customs. Keep it permanently for $12,150 registration, or flip it for $3,300.",
+      "A custom Street Racer build locked inside a yellow SCOOP shipping container next to the Ocean Beach baseball field. Bring the Chapter 3 Cut-Off Tool to slice the lock open. ",
+      "On the road it posts 7.6 Speed and 7.5 Acceleration and pairs nicely with upgrades from Vice Auto Customs. Keep it permanently for $12,150 registration, or flip it for $3,300.",
       "Until you register it as a personal vehicle, it continues respawning here."
     ],
     "class": "Sedans",
@@ -4606,7 +4606,8 @@
     "tags": [
       "Vice Beach",
       "Sedans",
-      "Street Racer"
+      "Street Racer",
+      "Clear Lights"
     ],
     "addedBy": "AdamStark",
     "pos": [
@@ -4971,8 +4972,7 @@
     "description": "Unlocked after completing Randy's list and the Millport delivery.",
     "content": [
       "Raul Bautista's custom Pegassi Tempesta, received for free with an additional garage from Randy after completing his list and delivering the last 2 rides to the docks in Millport.",
-      "WAiNK scans show $11,600 registration and ~$27,150 sell value in good condition.",
-      "Store it safely once acquired."
+      "WAiNK scans show $11,600 registration and ~$27,150 sell value in good condition. Store it safely once acquired."
     ],
     "class": "Supercars",
     "standoutSet": "Ultra Luxe",
@@ -5000,7 +5000,7 @@
     ],
     "image": "images/vehicles/pegassi-rauls-tempesta.jpg",
     "tracker": "None",
-    "registerNote": "$11,600 (Free/owned on mission)"
+    "registerNote": "$11,600"
   },
   {
     "id": "pegassi-mojito-tempesta",
@@ -10251,7 +10251,7 @@
   },
   {
     "id": "pfister-comet-s2-hardtop",
-    "title": "Pfister Comet S2 (Hardtop)",
+    "title": "Pfister Hardtop Comet",
     "description": "Rare retractable painted-hardtop Pfister Comet S2 (and #29 / #120 race-paddock specs) found at Gellhorn International Raceway.",
     "content": [
       "Standard street-spawned Pfister Comet S2s are all black soft-top convertibles (and mod shops cannot add the hardtop), making the body-colored retractable hardtop and race-liveried #29 yellow / #120 dark-charcoal specs exclusive finds at Gellhorn International Raceway south of Port Gellhorn.",
