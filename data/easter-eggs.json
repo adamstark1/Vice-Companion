@@ -5781,5 +5781,86 @@
         "Alt Spawn 2: Southern Edge of Buckskin Swamp (North of Highway)"
       ]
     ]
+  },
+  {
+    "id": "makenzi-the-orca",
+    "title": "Makenzi the Orca",
+    "description": "Visit Makenzi the killer whale at Vice City Oceanarium—a tribute to Miami's real-life captive orca Lolita—and join activist Rosebud's nighttime rescue.",
+    "content": [
+      "On the northeast side of <b>Catalan Key</b> along Barentine Drive sits the golden-domed <b>Vice City Oceanarium</b>, a direct satire of the Miami Seaquarium. Its star attraction—a captive killer whale named <b>Makenzi</b> advertised on billboards declaring <i>\"We saved Makenzi from the ocean\"</i>—pays poignant homage to <b>Lolita (Tokitae)</b>, who lived in captivity in Miami for 53 years until 2023. You can view Makenzi from the underwater galleries or slip into the upper outdoor pool at night to swim beside her before security intervenes.",
+      "Passing the Oceanarium entrance sign at night also triggers the <b>Dodos Rising</b> protest, introducing green-haired activist <b>Rosebud</b> as she photographs a protester in an orca suit glued to the sign. Exchange numbers and wait for her text to begin <b>Sisters of the Sea</b>: infiltrate the park after dark, dive into the manatee tank for Rosebud's healing crystal, hijack the transport truck, and haul Makenzi to Corsair Key for a darkly satirical Rockstar ending."
+    ],
+    "author": "Trophy Tom",
+    "date": "2026-12-17",
+    "tags": [
+      "Vice City",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=iuG7R82dsPc",
+    "embed": "https://www.youtube.com/watch?v=iuG7R82dsPc",
+    "addedBy": "AdamStark",
+    "pos": [
+      73,
+      -1744
+    ]
+  },
+  {
+    "id": "bobcat-bight-paramotor-turnt-nipper",
+    "title": "Missing Paraglider & Turnt Nipper .38",
+    "description": "Match a missing-person poster at Capri's LTD Food Mart to a crashed paramotor in the pines at northern Bobcat Bight to claim the unique Turnt Nipper .38 pistol.",
+    "content": [
+      "Inside the backroom of the LTD Food Mart in Capri (Mariana County), players can read a Missing Person poster featuring a photo of an injured paraglider's front wheel. Matching that craft leads down the coast to the northern tip of <b>Bobcat Bight</b> (northwest corner of Bobcat Key), where the wrecked paramotor hangs tangled high in the coastal pine trees.",
+      "Shoot the suspension lines holding the harness aloft to drop the wreckage onto the sand, then search the pilot's seat to claim the unique <b>Turnt Nipper .38</b>—an energy-drink-themed pink-and-lime compact pistol with an 8-round magazine and pre-equipped reflex sight (available from Chapter 1 for both Jason and Lucia)."
+    ],
+    "author": "GatorKeys_",
+    "date": "2026-12-17",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Weapon",
+      "Reference"
+    ],
+    "source": "https://x.com/GatorKeys_/status/2133708999656939848",
+    "embed": "https://x.com/GatorKeys_/status/2133708999656939848",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6650,
+        150,
+        "Step 1: LTD Food Mart (Capri) — Inspect Missing Paraglider poster in the backroom"
+      ],
+      [
+        -7200,
+        -1080,
+        "Step 2: Northern Bobcat Bight (Bobcat Key) — Shoot crashed paramotor ropes in pine trees for Turnt Nipper .38"
+      ]
+    ]
+  },
+  {
+    "id": "arthur-morgan-howdy-caracara-livery",
+    "title": "Arthur Morgan 'Howdy!' Skeleton Livery (Caracara 4x4)",
+    "description": "Equip the 'Howdy!' curated livery at Wasteland Off-Road in Port Gellhorn to plaster your Vapid Caracara 4x4 with a skeleton wearing Arthur Morgan's hat.",
+    "content": [
+      "Red Dead Redemption 2 fans can deck out any registered <b>Vapid Caracara 4x4</b> (such as the <a href=\"#/vehicles/vapid-smuggler-caracara\">Vapid Smuggler Caracara</a> or June Warehouse pickup) with a subtle Arthur Morgan tribute.",
+      "Drive your registered Caracara 4x4 to the <b>Wasteland Off-Road</b> mod shop in northern Port Gellhorn, navigate to <b>Cosmetics > Curated Liveries</b>, and purchase the second option—titled <b>\"Howdy!\"</b> ($4,200)—which paints a cowboy skeleton wearing Arthur Morgan's signature weathered leather Gambler's hat with twisted rope band across the truck."
+    ],
+    "author": "SynthPotato",
+    "date": "2026-12-17",
+    "tags": [
+      "Port Gellhorn",
+      "Kelly County",
+      "RDR2",
+      "Red Dead",
+      "Vehicle",
+      "Reference"
+    ],
+    "source": "https://x.com/SynthPotato/status/2133609753096188017",
+    "embed": "https://x.com/SynthPotato/status/2133609753096188017",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6450,
+      3490
+    ]
   }
 ]
