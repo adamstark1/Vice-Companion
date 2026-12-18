@@ -5694,5 +5694,92 @@
         "Saint Attaway Underwater Ravine (~148 ft) — Wrecked shark cage & Shark Knife"
       ]
     ]
+  },
+  {
+    "id": "beeping-bed",
+    "title": "Beeping Bed",
+    "description": "Break into the locked Hoffman Observatory dome on the Kelly County / Mount Kalaga border to find collectibles and the mysterious 'Beeping Bed' trigger.",
+    "content": [
+      "Perched on a remote hilltop east of Manifest Canyon along the North Kelly County and Mount Kalaga border, the abandoned <b>Hoffman Observatory</b> hides a curious community-tracked secret. Climb onto the rusted pickup truck beside the exterior wall, vault onto the catwalk, and slip inside through the open upper dome window.",
+      "Grab the <b>Nine1Nine Dancers Card — Braelynn (Deep Red)</b> from the broken wooden upper platform before dropping down to the ground floor, where you can scan the <b>Tower &amp; High Priestess Tarot</b> magazine on the mattress with <b>WAiNK</b> (and scan the exterior dome as Landmark #21). Community guides report sitting in the floor chair, standing back up, and approaching the mattress to trigger a prompt and mysterious beeping cue—though exact conditions appear inconsistent across current builds."
+    ],
+    "author": "Postmode",
+    "date": "2026-12-01",
+    "tags": [
+      "Kelly County",
+      "Lummox County",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
+    "embed": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
+    "addedBy": "AdamStark",
+    "pos": [
+      -4426,
+      5357
+    ]
+  },
+  {
+    "id": "jurassic-park-explorer",
+    "title": "Jurassic Park Explorer",
+    "description": "Steal the custom 'RAW-WRR' Vapid Montagne XL tribute to the 1993 Jurassic Park tour SUV from a residential lawn in Millport.",
+    "content": [
+      "Alongside the <a href=\"#/easter-eggs/manifest-canyon-nancy-cell-tower\">Canis Nancy's Crawler</a> Jeep homage, players can track down a locked <b>Vapid Montagne XL</b> (a second-gen Ford Explorer parody) painted in the unmistakable yellow, green, and red livery of the 1993 <i>Jurassic Park</i> tour SUVs—complete with bull bar, twin-spotlight roof rack, yellow wheels, and a custom <b>RAW-WRR</b> vanity plate.",
+      "Look for it parked on the lawn of a screened-porch home with a front paddling pool and side greenhouse along the dirt road off US-628 in <b>Millport</b> (eastern Lummox County). Slim Jim the door and lose any witnesses to claim it, and store it unregistered in a safehouse garage—registering it at a Pay 'n' Spray overwrites the <b>RAW-WRR</b> plate."
+    ],
+    "author": "TheGamingRevolution",
+    "date": "2026-11-28",
+    "tags": [
+      "Lummox County",
+      "Movie",
+      "Vehicle",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=zYjU1j_REgo",
+    "embed": "https://www.youtube.com/watch?v=zYjU1j_REgo",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1110,
+      6394
+    ]
+  },
+  {
+    "id": "iguana-shooting-challenge",
+    "title": "Iguana Shooting Challenge",
+    "description": "Outshoot three armed members of the Leonida Ecological Society east of Port Gellhorn in a timed iguana hunt to earn cash, a Duke 556, and a permanent Max Focus boost.",
+    "content": [
+      "Available during the daytime from <b>Chapter 2</b> onward, an unmarked random encounter in the woods east of <b>Port Gellhorn</b> (Kelly County) pairs dark conservation satire with one of Leonida's permanent stat upgrades. Drive past the <b>Gellhorn Roadhouse</b> along the highway roadworks and pull into the wooded clearing just south of the construction zone—using Focus or listening for gunfire—to meet three armed members of the <b>Leonida Ecological Society</b>.",
+      "Defuse the encounter, grab the red <b>Duke 556</b> off the barrel behind them, and finish the 30-second target warm-up before placing a wager ($100–$1,000; make a manual save first and smoke a cigarette to top off Focus). Trigger <b>Focus</b> when the wire cage opens to outshoot the trio on the scattering iguanas within ~45 seconds—taking care never to fire near the ecologists' feet—to double your wager, keep the rifle, and earn a <b>permanent Max Focus upgrade</b> (~+3.6%)."
+    ],
+    "author": "MetaForge",
+    "date": "2026-12-12",
+    "tags": [
+      "Port Gellhorn",
+      "Kelly County",
+      "Boost",
+      "Weapon",
+      "Money",
+      "Reference"
+    ],
+    "source": "https://youtu.be/nUtAx7IWBKo",
+    "embed": "https://youtu.be/nUtAx7IWBKo",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6026,
+        3787,
+        "Primary Spawn: Woods SE of Gellhorn Roadhouse (Port Gellhorn roadworks clearing)"
+      ],
+      [
+        -5647,
+        4072,
+        "Alt Spawn 1: Northeast Port Gellhorn Woods (Kelly County)"
+      ],
+      [
+        -4971,
+        4599,
+        "Alt Spawn 2: Southern Edge of Buckskin Swamp (North of Highway)"
+      ]
+    ]
   }
 ]
