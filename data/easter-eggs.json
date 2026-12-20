@@ -6083,5 +6083,36 @@
         "Bonus: Sunken C0-B8 Crew Capsule '06' (Okchiloha Bay Seabed — Not required for cheat)"
       ]
     ]
+  },
+  {
+    "id": "leonida-master-conspiracy-pinboards",
+    "title": "Leonida Master Conspiracy Pinboards (Poppers & Grassrivers)",
+    "description": "Inspect two hidden red-string conspiracy pinboards in Watson Bay's Poppers back office and Grassrivers tying President Russo, Hollow Earth, The Cistern, Area 69, and Birds Aren't Real together.",
+    "content": [
+      "Leonida's biggest seemingly separate secrets are explicitly linked in-game on two hidden red-string investigation corkboards uncovered by conspiracy hunters.",
+      "In <b>Watson Bay</b>, slip through the 'Employees Only' door into Marcus Fielding's back office at <b>Poppers Convenience Store</b> (also used in the <a href=\"#/easter-eggs/four-horses-mystery\">Four Horses Mystery</a>) to find a pinboard connecting <b>'The Hollow Truth'</b>, <b>'Don't Trust the Birds'</b>, creature X-rays, and a <b>'President Russo Killed'</b> clipping. A second backroom pinboard in <b>Grassrivers</b> goes even deeper—taping <b>'FUCK THE CISTERN / #NOFLUSHERS'</b>, <b>'ANDREW NODE HAS RUSSO DNA'</b>, <b>'AREA 69 — WE KNOW THE TRUTH'</b>, and <b>'THE HOLLOW TRUTH'</b> onto one master web."
+    ],
+    "author": "btwomey_",
+    "date": "2026-12-20",
+    "tags": [
+      "Grassrivers",
+      "Watson Bay",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://www.tiktok.com/@btwomey_/video/7715562318851050774",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -4921,
+        -3426,
+        "1. Poppers Convenience Store Back Office (Watson Bay) — Red-string board linking Russo, Hollow Truth & Birds"
+      ],
+      [
+        -2600,
+        -4120,
+        "2. Grassrivers Backroom Pinboard — Links '#NOFLUSHERS', 'Andrew Node Has Russo DNA', 'Area 69' & 'Hollow Truth'"
+      ]
+    ]
   }
 ]
