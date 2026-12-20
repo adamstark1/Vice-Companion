@@ -2946,8 +2946,9 @@
     "title": "Albany DriveShaft Devanity",
     "description": "Find the DriveShaft Devanity parked at widow Butter Collins's farmhouse in North Leonard County.",
     "content": [
-      "Find the DriveShaft Devanity parked at widow Butter Collins's farmhouse in North Leonard County.",
-      "The garage door opens freely—no keypad or key cloner is needed here. You can register this DriveShaft Famous ride for $21,750 or cash it out for $5,900.",
+      "Find the DriveShaft Devanity parked inside a detached wooden barn garage at widow Butter Collins's farmhouse in North Leonard County—a direct homage to <b>Christine</b>, the possessed 1958 Plymouth Fury from Stephen King's novel and John Carpenter's 1983 film.",
+      "Finished in bright cherry red with a pale roof, tailfins, and <b>blood-red glowing headlights at night</b>, it spawns carrying the vanity plate <b>P05 ESD</b> (phonetically spelling <i>'Possessed'</i>). Keep in mind that registering the car swaps out the unique plate.",
+      "The garage door opens freely—no keypad or key cloner is needed here (pick up the <b>Great Uncle Sam</b> collectible card on the workbench opposite the driver's door). You can register this DriveShaft Famous ride for <b>$21,750</b> or cash it out for <b>$5,900</b>.",
       "World Standout spawns like this reappear every 1–2 in-game days as long as you haven't claimed or sold them."
     ],
     "class": "Muscle",
@@ -2975,7 +2976,8 @@
       5867
     ],
     "image": "images/vehicles/albany-driveshaft-devanity.jpg",
-    "tracker": "None"
+    "tracker": "None",
+    "linkedId": "christine-driveshaft-devanity"
   },
   {
     "id": "vapid-murica-dominator",
