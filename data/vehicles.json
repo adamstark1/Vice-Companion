@@ -10324,5 +10324,64 @@
       6528
     ],
     "image": "images/vehicles/declasse-felipes-80-impaler.jpg"
+  },
+  {
+    "id": "pegassi-morohoshis-infernus",
+    "title": "Pegassi Morohoshi's '96 Infernus",
+    "linkedId": "morohoshi-lamborghini-diablo-infernus",
+    "description": "Pre-built metallic pink-purple '96 Pegassi Infernus with blue neon underglow and gold rims—claimable from Chapter 3 car meets via the Stash Bag / 'You Drive' glitch.",
+    "content": [
+      "Normally unstealable display/racer spawn at <b>Chapter 3+</b> informal and <b>Hit 'N' Run VC</b> street racing meets—referencing Tokyo supercar tuner Shinichi Morohoshi's neon-lit Lamborghini Diablo SV. Use the <b>Stash Bag + \"You Drive\" glitch</b> to unlock and keep the exact pre-built car permanently:",
+      "1. Travel to a Chapter 3+ car meet (such as the <b>Vice Beach / Ocean Beach</b> multi-story garage meet or <b>La Perle / Salton</b>) with both <b>Jason and Lucia</b> together, bringing a personal truck/SUV, a <b>Stash Bag</b>, and a <b>Sticky Bomb</b>.",
+      "2. Identify a pink-purple <b>'96 Infernus</b> that has an active NPC driver nearby (driverless static display cars remain permanently locked), then trigger a panic and pin it against a wall until the owner flees on foot.",
+      "3. Open the abandoned Infernus's front trunk and stow your <b>Stash Bag</b> inside so the game flags it as your active temporary vehicle.",
+      "4. Step back and destroy your own arrival vehicle with a <b>Sticky Bomb</b> so your partner does not default back to it (you can recover yours later via Scooter Bros).",
+      "5. Stand beside the Infernus driver's door, open the partner command menu, select <b>\"You Drive\"</b>, and immediately switch characters to your partner as they unlock and climb behind the wheel.",
+      "6. Without exiting the car, lose any wanted stars, drive straight to a <b>Pay 'n' Spray</b> to select <b>Register</b> (<b>$34,750</b>), then make a manual save inside the car and reload to lock it in permanently.",
+      "<b>Note:</b> Tested on <b>Update 1.003.001</b>. Because the car-meet spawn carries <b>no Advanced Tracker</b>, registering it right away saves it cleanly (sell value <b>$15,600</b>). Alternatively, steal a stock purple '96 Infernus from <b>Crosstown Police Station Level 7</b> (code <b>5270</b>) and customize it at <b>Euroform Automotive</b> + <b>Vice Auto Customs</b>."
+    ],
+    "class": "Supercars",
+    "sellPrice": 15600,
+    "registerCost": 34750,
+    "tracker": "None",
+    "respawns": "Yes (Car Meets)",
+    "seats": 2,
+    "stats": {
+      "speed": 8.3,
+      "acceleration": 8,
+      "asphalt": 6.6,
+      "offroad": 3.6,
+      "strength": 3
+    },
+    "date": "2026-12-20",
+    "tags": [
+      "Vice City",
+      "Vice Beach",
+      "Supercars"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        1430,
+        1325,
+        "Ocean Beach: Hit 'N' Run VC Car Meet / Parking Garage"
+      ],
+      [
+        -40,
+        28,
+        "Vice Dock (Downtown): Nighttime Informal Car Meet"
+      ],
+      [
+        -634,
+        1946,
+        "La Perle: Hit 'N' Run VC Car Meet"
+      ],
+      [
+        -1242,
+        -520,
+        "Salton: Hit 'N' Run VC Car Meet"
+      ]
+    ],
+    "image": "images/vehicles/pegassi-morohoshis-infernus.jpg"
   }
 ]

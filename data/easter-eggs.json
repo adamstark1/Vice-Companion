@@ -26,11 +26,11 @@
   {
     "id": "morohoshi-lamborghini-diablo-infernus",
     "title": "Morohoshi-san's Neon Diablo (Infernus '96)",
-    "description": "Spot the pink-chrome, blue-underglow '96 Pegassi Infernus homage to Tokyo car icon Shinichi Morohoshi at Vice City car meets—or build one at Euroform Automotive.",
+    "description": "Spot the pink-chrome, blue-underglow '96 Pegassi Infernus homage to Tokyo car icon Shinichi Morohoshi.",
     "content": [
       "During street-race scenes in Rockstar's Extended Look trailer and at informal Vice City car meets once unlocked in Chapter 3, eagle-eyed car fans can spot a metallic pink-purple '96 Pegassi Infernus glowing with vivid blue underglow, racing door numbers, windshield banner, and gold wheels—a direct nod to infamous Japanese bosozoku/supercar tuner Shinichi Morohoshi's neon-lit Lamborghini Diablo SV.",
       "Unlike fixed Standout vehicles, this Morohoshi-style build appears dynamically at Chapter 3 Hit 'N' Run VC meets and informal car meets (including the Ocean Beach parking garage, Vice Dock at night, La Perle, and Salton) as well as Yago Jiménez's 'Bumper to Bumper' street-racing storyline.",
-      "To own an identical tribute build permanently, grab a guaranteed purple '96 Infernus from Level 7 of the Crosstown Police Station garage (stairwell keypad code 5270, requires Key Cloner) and customize it at Euroform Automotive with Hot Pink / Bright Purple metallic paint, the VBLVD Racer livery ($1,440), blue neon underglow, gold Track Wheel Kit rims, and a rear spoiler."
+      "You have two ways to own one permanently: grab a guaranteed purple '96 Infernus from Level 7 of the Crosstown Police Station garage (stairwell keypad code 5270, requires Key Cloner) and build it at Euroform Automotive (Hot Pink / Bright Purple, VBLVD Racer livery $1,440, gold Track Wheel Kit, rear wing) plus Vice Auto Customs (blue neon underglow)—or capture the actual car-meet spawn directly via the Stash Bag / 'You Drive' glitch detailed in <a href=\"#/vehicles/pegassi-morohoshis-infernus\">Pegassi Morohoshi's '96 Infernus</a>."
     ],
     "author": "greddyv1",
     "date": "2026-11-25",
@@ -46,24 +46,25 @@
       [
         1430,
         1325,
-        "Ocean Beach — Hit 'N' Run VC Car Meet / Parking Garage"
+        "Ocean Beach: Hit 'N' Run VC Car Meet / Parking Garage"
       ],
       [
         -40,
         28,
-        "Vice Dock (Downtown) — Nighttime Informal Car Meet"
+        "Vice Dock (Downtown): Nighttime Informal Car Meet"
       ],
       [
         -634,
         1946,
-        "La Perle — Hit 'N' Run VC Car Meet"
+        "La Perle: Hit 'N' Run VC Car Meet"
       ],
       [
         -1242,
         -520,
-        "Salton — Hit 'N' Run VC Car Meet"
+        "Salton: Hit 'N' Run VC Car Meet"
       ]
-    ]
+    ],
+    "linkedId": "pegassi-morohoshis-infernus"
   },
   {
     "id": "haymarket-killer-clown",
