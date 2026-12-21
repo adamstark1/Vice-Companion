@@ -70,7 +70,9 @@ let dayTileLayer = null, nightTileLayer = null, activeTileLayer = null;
 let mapThemeTimer = 0, mapThemeRevealTimer = 0, mapThemeLoadTarget = null, mapThemeLoadHandler = null, mapThemeListening = false;
 const mapThemeMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 const mapReducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
-let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '';
+let fbAuth = null, fbDb = null, currentUser = loadCachedUser(), authMsg = '', authResolved = false;
+let saveGarageCache = Object.create(null);
+let sgCopyTimer = null;
 let activeThreadId = '';
 let activeThreadCat = '';
 const foundSet = loadFoundSet();
@@ -203,7 +205,9 @@ const isTrackableCat = k => TRACKABLE_CATS.includes(k);
 const ID_ALIASES = {
   'lucia-topless-glitch-npc-reactions': 'lucia-topless-glitch',
   'lucia-bottomless-glitch-npc-reactions': 'lucia-bottomless-glitch',
-  'waning-sands-scam-call-center': 'scam-call-center'
+  'waning-sands-scam-call-center': 'scam-call-center',
+  'snapmatic-1010-grotti-cheetah': '1010-cheetah-collab',
+  'back-to-the-future-flx-pwrd-blista': 'back-to-the-future-blista'
 };
 const resolveAliasId = id => (typeof id === 'string' && ID_ALIASES[id]) ? ID_ALIASES[id] : id;
 
@@ -627,17 +631,24 @@ function toggleSubFound(id, idx, isChecked) {
 }
 
 function initFirebase() {
-  if (!isFirebaseConfigured()) return;
+  if (!isFirebaseConfigured()) {
+    authResolved = true;
+    syncVehicleSaveGarageBox();
+    return;
+  }
   try {
     if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
     fbAuth = firebase.auth();
     fbDb = firebase.firestore();
     fbDb.enablePersistence({ synchronizeTabs: true }).catch(() => {});
     fbAuth.onAuthStateChanged(async user => {
+      authResolved = true;
       currentUser = user || null;
       saveCachedUser(currentUser);
       authMsg = '';
+      if (!currentUser) saveGarageCache = Object.create(null);
       updateNavProfile();
+      syncVehicleSaveGarageBox();
       if (currentUser && fbDb) {
         try {
           const snap = await fbDb.collection('users').doc(currentUser.uid).get();
@@ -682,13 +693,18 @@ function initFirebase() {
       }
       refreshFoundUI();
     });
-  } catch {}
+  } catch {
+    authResolved = true;
+    syncVehicleSaveGarageBox();
+  }
 }
 
 async function signInWithGoogle() {
   if (!isFirebaseConfigured() || !fbAuth) {
     authMsg = 'Firebase config is not filled in yet. Add your Firebase project keys to FIREBASE_CONFIG in app.js.';
+    console.error('[Auth]', authMsg);
     renderProfile();
+    syncVehicleSaveGarageBox();
     return;
   }
   try {
@@ -696,16 +712,20 @@ async function signInWithGoogle() {
     const provider = new firebase.auth.GoogleAuthProvider();
     await fbAuth.signInWithPopup(provider);
   } catch (err) {
+    console.error('[Auth] Google Sign-In failed:', err);
     authMsg = err?.message || 'Could not complete Google Sign-In.';
     renderProfile();
+    syncVehicleSaveGarageBox();
   }
 }
 
 async function signOutUser() {
   if (!fbAuth) return;
   try {
+    saveGarageCache = Object.create(null);
     saveCachedUser(null);
     await fbAuth.signOut();
+    syncVehicleSaveGarageBox();
   } catch {}
 }
 
@@ -787,7 +807,6 @@ document.addEventListener('click', e => {
   if (e.target.closest('a[href="#/easter-eggs"]:not(.back)')) state.returnId = '';
   if (e.target.closest('a[href="#/vehicles"]:not(.back)')) state.vehReturnId = '';
 });
-
 const first = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '')[0].toUpperCase();
 
 function ago(d) {
@@ -1751,6 +1770,197 @@ function buildVehPerfStats(v) {
   </div>`;
 }
 
+const COPY_ICON_SVG = '<svg class="sg-ico-copy" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+const CHECK_ICON_SVG = '<svg class="sg-ico-done" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l5 5L19 7"/></svg>';
+
+async function copyTextToClipboard(text) {
+  if (!text) return false;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {}
+  }
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    ta.remove();
+    return Boolean(ok);
+  } catch {
+    return false;
+  }
+}
+
+async function loadSaveGarageCode(id) {
+  if (!id || !VALID_ID_RE.test(id)) return;
+  if (!fbAuth || !fbAuth.currentUser || !fbDb) {
+    delete saveGarageCache[id];
+    syncVehicleSaveGarageBox();
+    return;
+  }
+  const existing = saveGarageCache[id];
+  if (existing && (existing.status === 'loading' || existing.status === 'ready')) return;
+  saveGarageCache[id] = { status: 'loading', code: '', msg: '' };
+  syncVehicleSaveGarageBox();
+  try {
+    const snap = await fbDb.collection('saveGarageBuilds').doc(id).get({ source: 'server' });
+    if (!fbAuth || !fbAuth.currentUser) {
+      delete saveGarageCache[id];
+      syncVehicleSaveGarageBox();
+      return;
+    }
+    const raw = snap.exists ? snap.data() || {} : {};
+    const code = typeof raw.importCode === 'string'
+      ? raw.importCode.trim()
+      : (typeof raw.code === 'string' ? raw.code.trim() : '');
+    saveGarageCache[id] = code
+      ? { status: 'ready', code, msg: '' }
+      : { status: 'missing', code: '', msg: '' };
+  } catch (err) {
+    console.error('[SaveGarage] Failed to fetch import code:', err);
+    if (!fbAuth || !fbAuth.currentUser) {
+      delete saveGarageCache[id];
+    } else {
+      saveGarageCache[id] = { status: 'error', code: '', msg: '' };
+    }
+  }
+  syncVehicleSaveGarageBox();
+}
+
+function renderSaveGarageBox(box, v) {
+  if (!box || !v || !v.saveGarageImport) return;
+  const authed = Boolean(fbAuth && fbAuth.currentUser);
+  if (!authed) {
+    box.hidden = false;
+    if (isFirebaseConfigured() && currentUser && !authResolved) {
+      box.className = 'save-garage-box';
+      box.innerHTML = `<div class="save-garage-head">
+          <span class="save-garage-title">Save Garage Import Code</span>
+          <span class="save-garage-status">Verifying...</span>
+        </div>
+        <div class="save-garage-inner">
+          <p class="save-garage-note">Verifying your Google session...</p>
+        </div>`;
+      return;
+    }
+    box.className = 'save-garage-box is-locked';
+    box.innerHTML = `<div class="save-garage-head">
+        <span class="save-garage-title">Save Garage Import Code</span>
+        <span class="save-garage-status locked">Locked · Sign In Required</span>
+      </div>
+      <div class="save-garage-inner">
+        <p class="save-garage-note"><button class="save-garage-link" id="sg-signin-btn" type="button">Sign in with Google</button> to unlock and copy the <strong>Save Garage</strong> import code for this build.</p>
+      </div>`;
+    const signInBtn = $('#sg-signin-btn');
+    if (signInBtn) signInBtn.onclick = signInWithGoogle;
+    return;
+  }
+
+  const entry = saveGarageCache[v.id];
+  if (!entry) {
+    loadSaveGarageCode(v.id);
+    return;
+  }
+
+  if (entry.status === 'loading') {
+    box.hidden = false;
+    box.className = 'save-garage-box is-loading';
+    box.innerHTML = `<div class="save-garage-head">
+        <span class="save-garage-title">Save Garage Import Code</span>
+        <span class="save-garage-status">Loading...</span>
+      </div>
+      <div class="save-garage-inner">
+        <p class="save-garage-note">Fetching import code from server...</p>
+      </div>`;
+    return;
+  }
+
+  if (entry.status === 'ready') {
+    box.hidden = false;
+    box.className = 'save-garage-box is-unlocked';
+    box.innerHTML = `<div class="save-garage-head">
+        <span class="save-garage-title">Save Garage Import Code</span>
+        <button class="save-garage-copy" id="sg-copy-btn" type="button" aria-label="Copy Import Code">
+          <span class="sg-copy-ico" aria-hidden="true">${COPY_ICON_SVG}${CHECK_ICON_SVG}</span>
+          <span class="sg-copy-txt"><span class="sg-lbl-copy">Copy</span><span class="sg-lbl-done">Copied!</span></span>
+        </button>
+      </div>
+      <div class="save-garage-inner">
+        <code class="save-garage-code" id="sg-code-text" tabindex="0"></code>
+      </div>`;
+    const codeEl = $('#sg-code-text');
+    if (codeEl) codeEl.textContent = entry.code;
+    const copyBtn = $('#sg-copy-btn');
+    if (copyBtn) {
+      const txt = copyBtn.querySelector('.sg-copy-txt');
+      if (txt) {
+        txt.addEventListener('transitionend', e => {
+          if (e.target === txt && e.propertyName === 'width' && !copyBtn.classList.contains('is-copied')) {
+            txt.style.width = '';
+          }
+        });
+      }
+      const setCopiedVisual = copied => {
+        const wasCopied = copyBtn.classList.contains('is-copied');
+        if (txt && wasCopied !== copied) {
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            txt.style.width = '';
+          } else {
+            const startW = txt.getBoundingClientRect().width;
+            const nextSpan = txt.querySelector(copied ? '.sg-lbl-done' : '.sg-lbl-copy');
+            const endW = nextSpan ? nextSpan.getBoundingClientRect().width : startW;
+            txt.style.width = `${startW}px`;
+            txt.offsetWidth;
+            txt.style.width = `${endW}px`;
+          }
+        }
+        copyBtn.classList.toggle('is-copied', copied);
+      };
+      copyBtn.onclick = async () => {
+        const ok = await copyTextToClipboard(entry.code);
+        if (!ok) return;
+        setCopiedVisual(true);
+        clearTimeout(sgCopyTimer);
+        sgCopyTimer = setTimeout(() => setCopiedVisual(false), 2000);
+      };
+    }
+    return;
+  }
+
+  if (entry.status === 'missing') {
+    box.hidden = false;
+    box.className = 'save-garage-box is-soon';
+    box.innerHTML = `<div class="save-garage-head">
+        <span class="save-garage-title">Save Garage Import Code</span>
+        <span class="save-garage-status soon">Coming Soon</span>
+      </div>
+      <div class="save-garage-inner">
+        <p class="save-garage-note">The Save Garage import code for this build has not been uploaded yet — check back soon.</p>
+      </div>`;
+    return;
+  }
+
+  box.hidden = true;
+  box.innerHTML = '';
+}
+
+function syncVehicleSaveGarageBox() {
+  if (activeThreadCat !== 'vehicles' || !activeThreadId) return;
+  const thread = $('#veh-thread');
+  if (!thread || thread.hidden) return;
+  const box = $('#save-garage-box');
+  if (!box) return;
+  const v = getItemById(activeThreadId, 'vehicles');
+  if (!v || !v.saveGarageImport) return;
+  renderSaveGarageBox(box, v);
+}
+
 function showVehicleThread(id) {
   const list = data.vehicles;
   if (!list) return false;
@@ -1778,6 +1988,7 @@ function showVehicleThread(id) {
   threadEl.innerHTML = `<a class="back" href="#/vehicles">← All Vehicles</a>
     <h2>${v.title}</h2><div id="thread-tags">${tags(v)}</div>${meta(v)}
     <div class="body">${paras}</div>
+    ${v.saveGarageImport ? '<section class="save-garage-box" id="save-garage-box"></section>' : ''}
     ${buildSubStepsChecklist(v, pts, 'vehicles')}
     ${(buildVehSpecs(v) || buildVehPerfStats(v)) ? `<section class="veh-data-box">${buildVehSpecs(v)}${buildVehPerfStats(v)}</section>` : ''}
     <div class="acts-row">
@@ -1807,6 +2018,12 @@ function showVehicleThread(id) {
         row.hidden = Boolean(q && !(row.dataset.search || '').includes(q));
       });
     };
+  }
+  if (v.saveGarageImport) {
+    if (saveGarageCache[v.id] && saveGarageCache[v.id].status !== 'ready' && saveGarageCache[v.id].status !== 'loading') {
+      delete saveGarageCache[v.id];
+    }
+    syncVehicleSaveGarageBox();
   }
   return false;
 }
