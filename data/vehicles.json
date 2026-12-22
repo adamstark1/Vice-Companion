@@ -10383,5 +10383,38 @@
       ]
     ],
     "image": "images/vehicles/pegassi-morohoshis-infernus.jpg"
+  },
+  {
+    "id": "pegassi-redfox-tempesta",
+    "title": "Pegassi RedFox Tempesta",
+    "description": "Custom REDFOX build for the Pegassi Tempesta.",
+    "content": [
+      "Custom <b>REDFOX</b> build for the <b>Pegassi Tempesta</b>, finished in Pure White gloss paint with a wingless rear decklid, white aero splitter and side skirt winglets, an ice-blue interior, polished chrome split-Y multi-spoke wheels, and Liberty City plates.",
+      "To apply this build in <b>Save Garage</b>, first install the required <a href=\"https://mega.nz/file/2wQkEQqa#r8hcLIPjzvFmoMXfaBeHL6ZHDk2XXna4ZUD8D6Ztb4E\" target=\"_blank\" rel=\"noopener noreferrer\">HD Texture Pack</a> from MEGA, then sign in with Google below to unlock and copy the import code."
+    ],
+    "class": "Supercars",
+    "sellPrice": 19400,
+    "seats": 2,
+    "stats": {
+      "speed": 8.6,
+      "acceleration": 9,
+      "asphalt": 6.9,
+      "offroad": 3.8,
+      "strength": 3
+    },
+    "date": "2026-12-21",
+    "tags": [
+      "Vice City",
+      "Supercars",
+      "REDFOX",
+      "Save Garage"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      1620,
+      -1510
+    ],
+    "image": "images/vehicles/pegassi-redfox-tempesta.jpg",
+    "saveGarageImport": true
   }
 ]
