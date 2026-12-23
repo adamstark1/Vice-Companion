@@ -804,9 +804,17 @@ Promise.all(Object.keys(CATS).map(k =>
 });
 addEventListener('hashchange', route);
 document.addEventListener('click', e => {
+  const vidTrig = e.target.closest('[data-video-modal]');
+  if (vidTrig) {
+    e.preventDefault();
+    openVideoModal(vidTrig.dataset.videoModal, vidTrig.dataset.videoTitle, vidTrig);
+    return;
+  }
   if (e.target.closest('a[href="#/easter-eggs"]:not(.back)')) state.returnId = '';
   if (e.target.closest('a[href="#/vehicles"]:not(.back)')) state.vehReturnId = '';
 });
+document.addEventListener('keydown', handleVideoModalKey, true);
+
 const first = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '')[0].toUpperCase();
 
 function ago(d) {
@@ -1477,6 +1485,201 @@ function renderProfile() {
   }
 }
 
+let vidModalLastTrigger = null;
+function ensureVideoModal() {
+  let modal = $('#vid-modal');
+  if (modal) return modal;
+  modal = document.createElement('div');
+  modal.id = 'vid-modal';
+  modal.className = 'vid-modal';
+  modal.hidden = true;
+  modal.setAttribute('role', 'dialog');
+  modal.setAttribute('aria-modal', 'true');
+  modal.setAttribute('aria-labelledby', 'vid-modal-title');
+  modal.innerHTML = `<div class="vid-modal-box" tabindex="-1">
+    <div class="vid-modal-head">
+      <div class="vid-modal-meta">
+        <span class="vid-modal-badge"><i>Showcase</i></span>
+        <span class="vid-modal-title" id="vid-modal-title"></span>
+      </div>
+      <button class="vid-modal-close" type="button" aria-label="Close video">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="vid-modal-stage is-loading">
+      <div class="vid-modal-spin" aria-hidden="true"></div>
+      <video class="vid-modal-player" controls playsinline preload="metadata"></video>
+      <div class="vid-modal-err" hidden>Could not load video.</div>
+    </div>
+  </div>`;
+  document.body.appendChild(modal);
+  modal.addEventListener('click', e => {
+    if (e.target === modal || e.target.closest('.vid-modal-close')) closeVideoModal();
+  });
+  const video = modal.querySelector('video');
+  const stage = modal.querySelector('.vid-modal-stage');
+  const errEl = modal.querySelector('.vid-modal-err');
+  video.addEventListener('loadedmetadata', () => stage.classList.remove('is-loading'));
+  video.addEventListener('loadeddata', () => stage.classList.remove('is-loading'));
+  video.addEventListener('canplay', () => stage.classList.remove('is-loading'));
+  video.addEventListener('error', () => {
+    const fb = video.dataset.fallbackSrc;
+    if (fb && video.getAttribute('src') !== fb) {
+      video.dataset.fallbackSrc = '';
+      video.src = fb;
+      video.load();
+      video.play().catch(() => {});
+      return;
+    }
+    stage.classList.remove('is-loading');
+    if (errEl) errEl.hidden = false;
+  });
+  return modal;
+}
+
+function openVideoModal(rawSrc, title, triggerEl = null) {
+  if (!rawSrc) return;
+  const modal = ensureVideoModal();
+  const video = modal.querySelector('video');
+  const stage = modal.querySelector('.vid-modal-stage');
+  const errEl = modal.querySelector('.vid-modal-err');
+  const titleEl = modal.querySelector('#vid-modal-title');
+  vidModalLastTrigger = triggerEl || document.activeElement;
+  const cleanSrc = String(rawSrc).replace(/^\/+/, '');
+  const resolvedSrc = resolveAssetUrl(cleanSrc);
+  video.dataset.fallbackSrc = resolvedSrc !== cleanSrc ? cleanSrc : '';
+  if (titleEl) titleEl.textContent = title || 'Video Showcase';
+  if (errEl) errEl.hidden = true;
+  stage.classList.add('is-loading');
+  video.src = resolvedSrc;
+  modal.hidden = false;
+  document.body.classList.add('has-vid-modal');
+  const box = modal.querySelector('.vid-modal-box');
+  if (box) box.focus({ preventScroll: true });
+  video.play().catch(() => {});
+}
+
+function handleVideoModalKey(e) {
+  const modal = $('#vid-modal');
+  if (!modal || modal.hidden) return false;
+  if (e.ctrlKey || e.metaKey || e.altKey) return false;
+  const video = modal.querySelector('video');
+  const closeBtn = modal.querySelector('.vid-modal-close');
+  if (e.key === 'Escape') {
+    e.preventDefault();
+    closeVideoModal();
+    return true;
+  }
+  if (e.target === closeBtn && (e.key === 'Enter' || e.key === ' ')) return false;
+  if (!video) return false;
+  const k = e.key.toLowerCase();
+  const dur = Number.isFinite(video.duration) ? video.duration : 0;
+  if (e.key === ' ' || k === 'k') {
+    e.preventDefault();
+    e.stopPropagation();
+    if (video.paused || video.ended) video.play().catch(() => {});
+    else video.pause();
+    return true;
+  }
+  if (e.key === 'ArrowLeft') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = Math.max(0, video.currentTime - 5);
+    return true;
+  }
+  if (e.key === 'ArrowRight') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = dur ? Math.min(dur, video.currentTime + 5) : video.currentTime + 5;
+    return true;
+  }
+  if (k === 'j') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = Math.max(0, video.currentTime - 10);
+    return true;
+  }
+  if (k === 'l') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = dur ? Math.min(dur, video.currentTime + 10) : video.currentTime + 10;
+    return true;
+  }
+  if (e.key === 'ArrowUp') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.muted = false;
+    video.volume = Math.min(1, +(video.volume + 0.1).toFixed(2));
+    return true;
+  }
+  if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.volume = Math.max(0, +(video.volume - 0.1).toFixed(2));
+    return true;
+  }
+  if (k === 'm') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.muted = !video.muted;
+    return true;
+  }
+  if (k === 'f') {
+    e.preventDefault();
+    e.stopPropagation();
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    else if (video.requestFullscreen) video.requestFullscreen().catch(() => {});
+    else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+    return true;
+  }
+  if (e.key === 'Home' || e.key === '0') {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = 0;
+    return true;
+  }
+  if (e.key === 'End' && dur) {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = dur;
+    return true;
+  }
+  if (/^[1-9]$/.test(e.key) && dur) {
+    e.preventDefault();
+    e.stopPropagation();
+    video.currentTime = (Number(e.key) / 10) * dur;
+    return true;
+  }
+  if ((e.key === ',' || e.key === '.') && video.paused) {
+    e.preventDefault();
+    e.stopPropagation();
+    const step = e.key === ',' ? -(1 / 30) : (1 / 30);
+    video.currentTime = Math.max(0, dur ? Math.min(dur, video.currentTime + step) : video.currentTime + step);
+    return true;
+  }
+  return false;
+}
+
+function closeVideoModal() {
+  const modal = $('#vid-modal');
+  if (!modal || modal.hidden) return;
+  const video = modal.querySelector('video');
+  const stage = modal.querySelector('.vid-modal-stage');
+  if (video) {
+    video.pause();
+    video.dataset.fallbackSrc = '';
+    video.removeAttribute('src');
+    video.load();
+  }
+  if (stage) stage.classList.remove('is-loading');
+  modal.hidden = true;
+  document.body.classList.remove('has-vid-modal');
+  if (vidModalLastTrigger && typeof vidModalLastTrigger.focus === 'function') {
+    vidModalLastTrigger.focus();
+  }
+  vidModalLastTrigger = null;
+}
+
 function embed(u) {
   const yt = (u || '').match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
   if (yt) {
@@ -2071,6 +2274,7 @@ function card(k, i, extraClass = '', delay = 0) {
 }
 
 function route() {
+  closeVideoModal();
   const [p, arg] = location.hash.slice(2).split('/');
   const page = PAGES.includes(p) ? p : 'home';
   document.querySelectorAll('.page').forEach(s => {

@@ -5439,11 +5439,12 @@
   },
   {
     "id": "party-hard-megamundo-die-hard-homage",
-    "title": "Megamundo Tower ‘Die Hard’ Homage (‘Party Hard’)",
-    "description": "Play through Chapter 4’s ‘Party Hard’ siege at Megamundo Network HQ in Downtown Vice City for an extended Die Hard (1988) tribute.",
+    "title": "Megamundo Tower ‘Die Hard’ Homage",
+    "description": "Play through Chapter 4’s ‘Party Hard’ mission for a Die Hard tribute.",
     "content": [
       "In Chapter 4’s main story mission \"Party Hard\" (Work Personal Security), Jason and Lucia escort Andrés de León to the grand opening of the Megamundo skyscraper along Catalan Blvd in Downtown Vice City (modeled after Miami’s One Biscayne Tower)—only for armed revolutionaries to storm the building and take the 24th-floor party hostage in an extended tribute to Die Hard (1988).",
-      "Playing out like Nakatomi Plaza, Lucia loses her shoes and crawls barefoot through the air vents with a lighter, Jason lifts a gunman’s radio and rigs an explosive trap in the elevator shaft, dialogue echoes John McClane’s \"Come out to the coast, we’ll get together, have a few laughs\", and the sequence finishes with a rooftop helicopter rescue showdown on the Megamundo helipad."
+      "Playing out like Nakatomi Plaza, Lucia loses her shoes and crawls barefoot through the air vents with a lighter, Jason lifts a gunman’s radio and rigs an explosive trap in the elevator shaft, dialogue echoes John McClane’s \"Come out to the coast, we’ll get together, have a few laughs\", and the sequence finishes with a rooftop helicopter rescue showdown on the Megamundo helipad.",
+      "<b>Free-Roam Glitch</b>: While Megamundo Tower's upper floors are normally sealed off outside of the mission, I was able to figure out a way to enter the building again using a <a href=\"#\" role=\"button\" class=\"vid-trigger\" data-video-modal=\"videos/megamundo-glitch-redfox.mp4\" data-video-title=\"Free-Roam Glitch Showcase\"><svg class=\"vid-trig-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><polygon points=\"10,8 16,12 10,16\" fill=\"currentColor\" stroke=\"none\"/></svg>wall-breach glitch</a> on <span class=\"text-accent\">Update 1.003.001</span>. This allows you to explore Megamundo's otherwise story-locked floors, including the 24th-floor lounge."
     ],
     "author": "Gamer Case Files",
     "date": "2026-11-27",
@@ -5457,8 +5458,8 @@
     "embed": "https://www.youtube.com/shorts/9H04PqbYDMM",
     "addedBy": "AdamStark",
     "pos": [
-      -470,
-      -303
+      -470.5,
+      -302
     ]
   },
   {
