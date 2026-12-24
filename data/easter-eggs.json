@@ -6531,5 +6531,95 @@
       144,
       158
     ]
+  },
+  {
+    "id": "schlott-construction-robot-graveyard",
+    "title": "Hidden Robot Graveyard (Schlott Construction)",
+    "description": "Use a bulldozer at Schlott Construction by Buckskin Swamp to push aside an orange shipping container and uncover a pit of discarded robots.",
+    "content": [
+      "Head to the <b>Schlott Construction</b> site along the riverbank bordering <b>Buckskin Swamp</b> in West Vice-Dale County—situated immediately north of the West Vice-Dale Pay ’n’ Spray and east of the local 247 Gas station.",
+      "Look for an <b>orange shipping container</b> resting directly over a dirt pit and hop into a nearby yellow bulldozer to shove it aside. Beneath lies a secret graveyard filled with discarded humanoid robots, one of which briefly flickers back to life to deliver a crude final line before shutting down permanently."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135576315411726398",
+    "embed": "https://x.com/xGarbett/status/2135576315411726398",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3450,
+      1280
+    ]
+  },
+  {
+    "id": "panos-plaza-consume-they-live",
+    "title": "Panos Plaza ‘CONSUME’ Neon Signs (‘They Live’)",
+    "description": "Visit Panos Plaza in Bayside at night to catch seven faulty storefront neon letters flickering in sequence to spell 'CONSUME.'",
+    "content": [
+      "Visit the row of seven corporate storefronts near <b>Panos Plaza</b> in <b>Bayside</b> after dark (around 2:00 AM is easiest to spot), first flagged online by GTA6Plus/luciapudding and broken down by xGarbett.",
+      "While they look like ordinary parody signs in daylight, each marquee has one faulty letter flickering at night that reads left-to-right across the block as <b>C-O-N-S-U-M-E</b> (from <i><b>C</b>orporate Machine</i>, <i>L<b>o</b>sewood</i>, <i>E<b>n</b>slave</i>, <i>We <b>S</b>ell Lies</i>, <i>Xero F***s</i> [<b>U</b>], <i>Ar<b>m</b> the Nation</i>, and <i>Fat B<b>e</b>rg</i>)—a sharp nod to John Carpenter’s 1988 anti-consumerist sci-fi classic <b>They Live</b>."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135520431717429353",
+    "embed": "https://x.com/xGarbett/status/2135520431717429353",
+    "addedBy": "AdamStark",
+    "pos": [
+      -422,
+      845
+    ]
+  },
+  {
+    "id": "the-sniper-of-la-perle-secret-radio",
+    "title": "The Sniper of La Perle (Kodak Black Secret Radio)",
+    "description": "Scan four promotional posters across La Perle and Jack of Hearts with WAiNK to unlock Kodak Black & Michaël Brun's 22-track secret radio station.",
+    "content": [
+      "Alongside <a href=\"#/easter-eggs/the-vault-secret-radio-station\">The Vault Radio</a>, GTA 6 hides a second unlockable <b>Unique Playlist</b> required for 100% completion: <b>The Sniper of La Perle</b>, hosted by <b>Kodak Black</b> (appearing as himself) and presented by Haitian DJ/producer <b>Michaël Brun</b> (~40 minutes, 22 kompa and hip-hop tracks).",
+      "To unlock it on your radio dial, pull out your phone’s <b>WAiNK</b> app and scan all four hidden promotional fliers (three are reachable early in La Perle, while the fourth inside Jack of Hearts unlocks in Chapter 3 during <i>Welcome to Vice City</i>):",
+      "1. <b>Aunt Zola’s Soul Food (Southeast La Perle):</b> Inside the restaurant on the noticeboard near the ATM and cashier.",
+      "2. <b>TWA Ponya Tattoo (La Perle):</b> Inside the tattoo shop on the coffee table right beside the front entrance.",
+      "3. <b>Drip Drops (Central La Perle):</b> Inside the clothing store on the counter next to the register.",
+      "4. <b>Jack of Hearts (Northern Crosstown — Ch. 3+):</b> Upstairs inside the strip club’s Only Raw Records studio area."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135730153565098477",
+    "embed": "https://x.com/xGarbett/status/2135730153565098477",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -745,
+        1340,
+        "Poster 1/4: Aunt Zola's Soul Food (SE La Perle) — Noticeboard near ATM/cashier"
+      ],
+      [
+        -960,
+        1520,
+        "Poster 2/4: TWA Ponya Tattoo (La Perle) — Coffee table by entrance"
+      ],
+      [
+        -840,
+        1590,
+        "Poster 3/4: Drip Drops (Central La Perle) — Counter beside register"
+      ],
+      [
+        -765,
+        920,
+        "Poster 4/4: Jack of Hearts (N Crosstown, Ch. 3+) — Upstairs studio area"
+      ]
+    ]
   }
 ]
