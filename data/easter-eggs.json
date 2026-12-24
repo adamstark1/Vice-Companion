@@ -6162,5 +6162,97 @@
       -640,
       1390
     ]
+  },
+  {
+    "id": "carcer-city-signpost",
+    "title": "Carcer City & Rockstar Cities Signpost",
+    "description": "Venture behind the rotting Desert Island Piano on a Shoeless Keys mangrove islet to spot a wooden signpost pointing to Carcer City, Liberty City, and San Andreas.",
+    "content": [
+      "West of Key Lento across Gambit Bay, a small mangrove island in the <b>Shoeless Keys</b> (the same sandy beach hiding the rotting <b>Desert Island Piano</b>) conceals a classic Rockstar Games geography nod tucked deep inside the trees behind the shoreline.",
+      "Standing among the mangroves is a weathered wooden fingerpost pointing in different directions toward <b>Carcer City</b> (the setting of Rockstar’s 2003 thriller <b>Manhunt</b>), <b>Liberty City</b>, <b>Los Santos</b>, <b>San Fierro</b>, and <b>Las Venturas</b>.",
+      "Scan the signpost with the in-game <b>WAiNK</b> app to log it as a Curiosity."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Key Lento",
+      "Leonida Keys",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/shorts/_HZWrC2CEYk",
+    "embed": "https://www.youtube.com/shorts/_HZWrC2CEYk",
+    "addedBy": "AdamStark",
+    "pos": [
+      -3945,
+      -5490
+    ]
+  },
+  {
+    "id": "manhunt-leg-tattoo",
+    "title": "Manhunt Leg Tattoo (The Inked Mermaid)",
+    "description": "Unlock Jason's $990 'Manhunt' right-leg tattoo at The Inked Mermaid in Key Lento featuring Piggsy, Smileys, and Babyfaces masks.",
+    "content": [
+      "Inside <b>The Inked Mermaid</b> tattoo parlor in <b>Key Lento</b> (right beside the gun shop off the main highway), players can browse a nostalgic <b>Mementos</b> tattoo category starting as early as Chapter 1.",
+      "Exclusive to <b>Jason</b> under <b>Right Leg &gt; Mementos</b> for <b>$990</b>, the piece titled <b>\"Manhunt\"</b> wraps his leg in artwork depicting the hunter gangs from Rockstar’s 2003 cult classic <b>Manhunt</b>—including <b>Piggsy’s</b> severed pig mask at the top, a blood-spattered yellow <b>Smiley</b> mask, and a cracked <b>Babyfaces</b> doll mask."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Key Lento",
+      "Leonida Keys",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=O6mx4QXDcN0",
+    "embed": "https://www.youtube.com/watch?v=O6mx4QXDcN0",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2370,
+      -5845
+    ]
+  },
+  {
+    "id": "sunken-wizards-ruin-arcade",
+    "title": "Sunken ‘The Wizard’s Ruin’ Arcade Cabinet",
+    "description": "Scuba dive southeast of Gloriana Key near the sunken kraken-airplane wreck to find a submerged 'The Wizard's Ruin' arcade cabinet from GTA Online.",
+    "content": [
+      "Head out by boat to the ocean waters southeast of <b>Gloriana Key</b> in Catalan Bay and stop near the green marker buoy with scuba gear equipped.",
+      "Diving down to the seabed slightly southwest of the giant sunken Kraken-and-plane sculpture reveals an intact, coral-dusted arcade cabinet for <b>The Wizard’s Ruin</b>—a callback to the <i>Golden Axe</i>-inspired playable arcade game introduced in <i>GTA Online</i> (the same title also appears in GTA 6 on the JS8 console dashboard and as a little-library book in Watson Bay)."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://showgamer.com/en/guides/10011-gde-nayti-avtomat-the-wizard-s-ruin-v-gta-6-pashalka-gta-online",
+    "addedBy": "AdamStark",
+    "pos": [
+      950,
+      -1650
+    ]
+  },
+  {
+    "id": "mr-raspberry-jam-teddy-bear",
+    "title": "Mr. Raspberry Jam Teddy Bear (GTA V)",
+    "description": "Spot Trevor Philips' infamous stuffed teddy bear from GTA V tucked inside Key Lento souvenir shelves and apartment interiors.",
+    "content": [
+      "Trevor Philips’ infamous stuffed teddy bear <b>Mr. Raspberry Jam</b>—originally rescued from Debra and Floyd Hebert’s apartment before spending most of <i>Grand Theft Auto V</i> strapped to the bullbar of Trevor’s Canis Bodhi—makes a cheeky cameo in Leonida.",
+      "Look closely at souvenir shop displays and cluttered apartment shelves around <b>Key Lento</b> to spot the battered, ribbon-wearing bear sitting quietly on display alongside other Vice City novelties."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Key Lento",
+      "GTA V",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/shorts/iDN5mJhPp7s",
+    "embed": "https://www.youtube.com/shorts/iDN5mJhPp7s",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2365,
+      -5880
+    ]
   }
 ]
