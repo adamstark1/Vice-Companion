@@ -1,1 +1,234 @@
-[]
+[
+  {
+    "id": "captains-hat-uniform",
+    "title": "Captain’s Hat",
+    "category": "Headwear",
+    "character": "Both",
+    "description": "Nautical white-and-navy Captain's Hat found aboard the sunken Gabriella wreck or pinched from the Ocean View Poolside Bar rooftop dancer at night.",
+    "content": [
+      "Claim a crisp white-and-navy naval <b>Captain's Hat</b> from two separate spots in Leonida.",
+      "After completing Chapter 3's Strangers &amp; Freaks mission <b>Maritime Disputes</b>, swim back out to the half-sunken cargo ship <i>Gabriella</i> in Gambit Bay to pick up the hat sitting inside the wreck. Alternatively, head to the <b>Ocean View Poolside Bar</b> in Ocean Beach at night to steal a matching Captain's Hat off the rooftop dancer."
+    ],
+    "obtain": "Loot aboard the sunken Gabriella wreck (post-Maritime Disputes) or steal from the Ocean View Poolside Bar rooftop dancer at night",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Headwear",
+      "Key Lento",
+      "Vice Beach"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2779,
+        -5237,
+        "Gabriella Wreck (Gambit Bay) — Captain's Hat & safe 0521 after Maritime Disputes"
+      ],
+      [
+        1980,
+        640,
+        "Ocean View Poolside Bar (Ocean Beach) — Nighttime rooftop dancer wears a Captain's Hat"
+      ]
+    ]
+  },
+  {
+    "id": "bancrofts-gold-bracelet",
+    "title": "Bancroft’s Gold Bracelet",
+    "category": "Accessories",
+    "character": "Jason",
+    "description": "Exclusive gold wrist bracelet locked inside the Gabriella's bridge safe (code 0521) for Jason after completing Maritime Disputes.",
+    "content": [
+      "Return to the grounded wreckage of the <i>Gabriella</i> in Gambit Bay after completing <b>Maritime Disputes</b> in Chapter 3 and climb up to the ship's flooded bridge.",
+      "Crack the wall safe with combination <b>0521</b> as <b>Jason</b> to unlock <b>Bancroft's Gold Bracelet</b> for your wardrobe accessories."
+    ],
+    "obtain": "Open Gabriella bridge safe (0521) as Jason after Maritime Disputes",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Accessories",
+      "Jason",
+      "Key Lento"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -2779,
+      -5237
+    ]
+  },
+  {
+    "id": "clip-and-fade-rectangle-specs",
+    "title": "Clip & Fade Rectangle Specs",
+    "category": "Eyewear",
+    "character": "Both",
+    "description": "Clean rectangular eyewear picked up inside the Clip & Fade barbershop/salon in Stockyard—bring it home to save permanently to your wardrobe.",
+    "content": [
+      "Drop into the <b>Clip &amp; Fade</b> salon in Stockyard to grab a sharp pair of off-the-shelf <b>Rectangle Specs</b> not sold in standard clothing racks.",
+      "Keep wearing them back to any safehouse <b>wardrobe</b> so the glasses save permanently to your collection."
+    ],
+    "obtain": "Pick up at Clip & Fade salon (Stockyard) and save at a safehouse wardrobe",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Eyewear",
+      "Vice City",
+      "Stockyard"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -680,
+      1560
+    ]
+  },
+  {
+    "id": "fast-cash-neon-rainbow-ski-mask",
+    "title": "Neon Rainbow Ski Mask",
+    "category": "Masks",
+    "character": "Both",
+    "description": "Secret neon rainbow balaclava hidden at Little Cuba's Fast Cash pawn shop—visit at night in a bikini during the ceiling-drop robbery event.",
+    "content": [
+      "Visit the <b>Fast Cash</b> pawn shop in <b>Little Cuba</b> late at night while dressed in a <b>bikini</b> to trigger a bizarre hidden robbery cutscene where a burglar crashes through the ceiling.",
+      "Survive or clear the encounter to claim the loud <b>Neon Rainbow Ski Mask</b> for your mask stash."
+    ],
+    "obtain": "Visit Fast Cash (Little Cuba) at night in a bikini to trigger the ceiling robbery",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Masks",
+      "Little Cuba",
+      "Vice City"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -1650,
+      -350
+    ]
+  },
+  {
+    "id": "capri-respirator-mask",
+    "title": "Capri Respirator Mask",
+    "category": "Masks",
+    "character": "Lucia",
+    "description": "Dual-cartridge industrial respirator mask found behind the rainbow-painted house on Capri—exclusively wearable by Lucia.",
+    "content": [
+      "Head behind the brightly painted <b>rainbow house</b> on <b>Capri</b> in the Leonida Keys and check the rear patio workbench.",
+      "Only <b>Lucia</b> can equip and permanently unlock this rugged dual-filter <b>Respirator Mask</b>."
+    ],
+    "obtain": "Pick up on the back patio of the rainbow-painted house in Capri (Lucia only)",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Masks",
+      "Lucia",
+      "Capri"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -6950,
+      260
+    ]
+  },
+  {
+    "id": "capri-surgical-mask",
+    "title": "Capri Surgical Mask",
+    "category": "Masks",
+    "character": "Both",
+    "description": "Disposable blue surgical face mask tucked inside the bathroom of a northern Capri warehouse.",
+    "content": [
+      "Explore the industrial warehouse along the northern edge of <b>Capri</b> and step inside its interior restroom.",
+      "Grab the <b>Surgical Mask</b> off the counter to unlock it for both Jason and Lucia."
+    ],
+    "obtain": "Loot inside the northern Capri warehouse bathroom",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Masks",
+      "Capri"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -6680,
+      620
+    ]
+  },
+  {
+    "id": "scared-shit-red-overalls",
+    "title": "Scared Shit Red Coveralls",
+    "category": "Outfits",
+    "character": "Both",
+    "description": "Secret bright-red jumpsuit unlocked by drinking the drugged purple cup solo inside Big House Storage Inc. in Crosstown and surviving the skyfall.",
+    "content": [
+      "Enter <b>Big House Storage Inc.</b> in Southern Crosstown completely <b>solo</b>, locate the shuttered unit marked with a red <i>\"Scared Shit\"</i> sticker, crouch inside, and drink the mysterious purple cup.",
+      "You wake up mid-freefall high above Vice City wearing these bright-red <b>Scared Shit Coveralls</b>—pull your parachute and land safely to keep the full outfit permanently."
+    ],
+    "obtain": "Complete the Big House Storage 'Scared Shit' prank solo and survive the skyfall",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Outfits",
+      "Vice City",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -630,
+      722
+    ]
+  },
+  {
+    "id": "ark-royal-ashore-watch",
+    "title": "B&G Ark Royal Ashore Watch",
+    "category": "Watches",
+    "character": "Jason",
+    "description": "Collector B&G wristwatch hidden inside safe 731997 aboard Belpoint Island's overturned yacht—counts toward Leonida's 34 watch milestones.",
+    "content": [
+      "Boat across Capri Sound to <b>Belpoint Island</b>, climb aboard the capsized cocaine yacht, and slide aside the tilted cabin painting.",
+      "Unlock the hidden safe with combination <b>731997</b> to claim the <b>B&amp;G Ark Royal Ashore</b> watch for Jason, counting toward the 10-watch and 20-watch time-of-day control unlocks."
+    ],
+    "obtain": "Open Belpoint Island yacht safe (731997) behind the salon painting",
+    "price": "Free",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Watches",
+      "Jason",
+      "Capri"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -8250,
+      220
+    ]
+  },
+  {
+    "id": "secret-hairstyles-and-makeup",
+    "title": "15 Secret Hairstyles & Salon Looks",
+    "category": "Appearance",
+    "character": "Both",
+    "description": "Hidden salon cuts, colorways, and makeup styles unlocked exclusively at specific neighborhood barbershops and story milestones across Leonida.",
+    "content": [
+      "Beyond standard salon menus, <b>15 hidden hairstyles and makeup options</b> only appear at specific regional salons such as <b>Clip &amp; Fade</b> in Stockyard or after completing select side quests and neighborhood favors.",
+      "Check distinct barbershops across Vice City, Vice Beach, and Port Gellhorn with both Jason and Lucia as new chapters open."
+    ],
+    "obtain": "Visit regional salons (including Clip & Fade) and unlock side-story favors across chapters",
+    "price": "Varies",
+    "missable": false,
+    "date": "2026-12-24",
+    "tags": [
+      "Appearance",
+      "Vice City",
+      "Stockyard"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -680,
+      1560
+    ]
+  }
+]
