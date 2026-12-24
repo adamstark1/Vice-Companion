@@ -6690,5 +6690,93 @@
       -1580,
       -5650
     ]
+  },
+  {
+    "id": "buckskin-swamp-water-reflection-puzzle",
+    "title": "Buckskin Swamp Water Reflection Sign & Duke Mustang",
+    "description": "Read a weathered red swamp sign in northern Buckskin Swamp upside-down in the water reflection to follow a compass cipher to a sunken contraband chest and free Duke Mustang .357.",
+    "content": [
+      "Deep in the murky cypress waters of northern <b>Buckskin Swamp</b> in Kelly County stands a half-submerged wooden signboard painted with a cryptic red compass sequence: <b>11 NE, 13 NW, 18 N, 8 W</b>.",
+      "Following the coordinates as printed leads nowhere—because the sign is meant to be read <b>upside-down in its water reflection</b>. Reversing the sequence (<b>8 W, 18 S, 13 SW, 11 SE</b>) past cypress trunks carved with faint red <b>X</b> markers leads straight to a submerged wooden contraband chest holding a free <b>Duke Mustang .357</b> revolver and roughly <b>$1,200</b> in cash."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Kelly County",
+      "Weapon",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -4480,
+      1960
+    ]
+  },
+  {
+    "id": "candy-suxxx-bikini-and-bat",
+    "title": "Candy Suxxx’s Framed Bikini & Autographed Bat",
+    "description": "Find Vice City icon Candy Suxxx's framed stars-and-stripes bikini in Gil Reynolds' office during Safe Word, then grab her autographed baseball bat behind the Tsunami Zorrusso.",
+    "content": [
+      "Inside adult-film mogul <b>Gil Reynolds'</b> mansion in <b>Peacock Estates</b>, GTA VI pays tribute to <i>Grand Theft Auto: Vice City</i> icon <b>Candy Suxxx</b> with two collectibles.",
+      "During the Chapter 3 story mission <b>Safe Word</b>, inspect the glass display case inside Gil's private office to see Candy Suxxx's framed stars-and-stripes Vice City bikini—preserved as studio memorabilia.",
+      "After completing <b>Safe Word</b>, revisit the property's left double garage (the same bay housing the <a href=\"#/vehicles/granforma-tsunami-zorrusso\">Granforma Tsunami Zorrusso</a>) and check behind the parked supercar to spot an <b>autographed Candy Suxxx baseball bat</b> listing five of her classic Vice City film titles along the barrel."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Peacock Estates",
+      "Weapon",
+      "Reference",
+      "GTA VC",
+      "Missable"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -1050,
+      -2668
+    ]
+  },
+  {
+    "id": "belpoint-island-yacht-mystery",
+    "title": "Belpoint Island Yacht Safe (731997) & Ark Royal Watch",
+    "description": "Explore the overturned cocaine-yacht wreck on Belpoint Island west of Capri, crack safe 731997 for the Ark Royal Ashore watch, and loot a hidden meteorite under the pier.",
+    "content": [
+      "Across Capri Sound just west of Capri lies <b>Belpoint Island</b>, anchored by a grounded, half-capsized luxury yacht surrounded by pink plastic lawn flamingos packed with cocaine.",
+      "Search the shore and wrecked hull to piece together a grisly cartel mystery: a nearby beached kayak holds a phone with a murder recording, while a locked forward cabin bears the scrawled note <i>\"Max Manhours Bro.\"</i> Inside the main salon, slide open the tilted painting to uncover a wall safe—dial code <b>731997</b> to claim the unique <b>B&amp;G Ark Royal Ashore</b> wristwatch (one of Leonida's 34 collectible watches that unlock time-of-day control milestones at 10 and 20 found).",
+      "Before leaving the island, dive beneath the wooden wharf beside the wreck to collect a glowing underwater <b>meteorite</b> fragment."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Capri",
+      "Secret Quest",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -8250,
+      220
+    ]
+  },
+  {
+    "id": "camilo-king-of-trunk-streamer",
+    "title": "Camilo (@KingOfTrunk) Ocean Beach Trunk Challenge",
+    "description": "Steal IRL livestreamer Camilo's white sedan in Ocean Beach to trigger his live @KingOfTrunk Kick-parody challenge—or drive straight into the ocean to end his stream.",
+    "content": [
+      "Cruising along Ocean Drive in <b>Ocean Beach</b>, you can encounter <b>Camilo (<code>@KingOfTrunk</code>)</b>—an obnoxious IRL livestreamer parodying real-world Kick personalities like N3on.",
+      "Hijacking his parked white sedan immediately pops the rear trunk open while Camilo broadcasts live from inside, with chat spamming <code>KING OF TRUNK!!!</code> and angry viewers calling VCPD on your plates. Play along in a high-speed police chase for extra streamer rage, get busted if you refuse his stunts, or simply drive his car straight off the boardwalk into the Atlantic Ocean to abruptly cut his stream."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice Beach",
+      "Random Encounter",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      1715,
+      760
+    ]
   }
 ]
