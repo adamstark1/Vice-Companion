@@ -6439,5 +6439,97 @@
       166,
       146
     ]
+  },
+  {
+    "id": "capital-offense-trophy-gta3",
+    "title": "‘Capital Offense’ Trophy (GTA III Banshee Showroom)",
+    "description": "Smash the blue Bravado Banshee straight through Sunrise Premium Autos' showroom window in Southside/Salton to recreate GTA III's opening car theft.",
+    "content": [
+      "After completing Randy’s Chapter 3 mission <b>\"Clonin’ Keys, Makin’ Gs\"</b> to unlock the smartphone <b>Key Cloner</b> app, head during the day to <b>Sunrise Premium Autos</b> on El Joven Boulevard at the northern edge of Southside (just southwest of Salton’s Pay ’n’ Spray).",
+      "Walk up to the blue, white-striped <b>Bravado Banshee</b> parked behind the front glass, clone its key, and floor it straight out through the showroom window onto the street—recreating <i>Grand Theft Auto III’s</i> iconic Capital Auto Sales escape with 8-Ball and unlocking the <b>Capital Offense</b> trophy/achievement."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Vice-Dale County",
+      "Vehicle",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=tsWwtBxLY5g",
+    "embed": "https://www.youtube.com/watch?v=tsWwtBxLY5g",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1560,
+      -1550
+    ]
+  },
+  {
+    "id": "in-the-beginning-trophy-vice-city",
+    "title": "‘In The Beginning…’ Trophy (Ocean View Hotel)",
+    "description": "Take the side elevator up to Ocean View Hotel's rooftop bar and sip a cocktail overlooking Ocean Beach to honor Vice City's first save file.",
+    "content": [
+      "Pay a visit to the historic <b>Ocean View Hotel</b> on Ocean Drive in Ocean Beach—Tommy Vercetti’s very first safehouse in 2002’s <i>Grand Theft Auto: Vice City</i>.",
+      "Because the front lobby doors are locked, take the side entrance by the pool/rooftop access door up to the <b>Ocean View Rooftop Bar</b>, buy a cocktail (such as a $10 Apple Martini), sit by the railing overlooking Ocean Beach, and drink it to unlock the <b>\"In The Beginning…\"</b> trophy—named after the title of the very first save slot created at the Ocean View in original <i>Vice City</i>."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice Beach",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=dtyMTdma2J8",
+    "embed": "https://www.youtube.com/watch?v=dtyMTdma2J8",
+    "addedBy": "AdamStark",
+    "pos": [
+      1980,
+      640
+    ]
+  },
+  {
+    "id": "lee-everett-gravestone-walking-dead",
+    "title": "Lee Everett Gravestone (‘The Walking Dead’)",
+    "description": "Search the right side of Deep Roots Memorial Sanctuary in Bluegrass to find a tombstone reading 'LEE — Looking for Zombitches.'",
+    "content": [
+      "Located in <b>Deep Roots Memorial Sanctuary</b> in <b>Bluegrass</b> (South Vice-Dale County, northeast of Hamlet and south of Vice City International Airport—the same cemetery hiding Wilson’s <i>Cast Away</i> grave and the Max Payne tribute), walk toward the right side of the grounds.",
+      "Tucked among the rows sits a headstone reading <b>\"LEE\"</b> with the cheeky zombie inscription <b>\"Looking for Zombitches\"</b> beneath it—a direct homage to <b>Lee Everett</b> from Telltale’s <i>The Walking Dead</i>, alongside player sightings of a wandering orange cat named <b>Clementine</b>."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice-Dale County",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135942383401623961",
+    "embed": "https://x.com/xGarbett/status/2135942383401623961",
+    "addedBy": "AdamStark",
+    "pos": [
+      -2250,
+      -2220
+    ]
+  },
+  {
+    "id": "madd-dogg-og-loc-robbery-dialogue",
+    "title": "Madd Dogg & OG Loc Store Robbery Dialogue",
+    "description": "Hold up a convenience store with a Zhang Wu Type 9 and hand it to a gun-enthusiast cashier to trigger Madd Dogg and OG Loc quotes.",
+    "content": [
+      "Grab a <b>Zhang Wu Type 9</b> machine pistol ($1,100 at Ammu-Nation / Iron &amp; Oak, or via free pickups like the Conspiracist Type 9) and initiate a convenience store or gas station holdup.",
+      "When a firearms-enthusiast cashier asks to inspect your weapon, select <b>GIVE GUN</b> instead of refusing. Rather than turning the gun on you, he admires the Type 9 and drops a direct <i>GTA: San Andreas</i> rap tribute: <i>\"You a fan of ’90s rap? Nothing to be ashamed of; I’m a fan. I got that <b>Madd Dogg</b> energy, you know! <b>OG Loc</b> up in here. That was the golden era, man\"</i>—before handing back both the weapon and the register cash."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "GTA SA",
+      "Weapon",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135933462825582676",
+    "embed": "https://x.com/xGarbett/status/2135933462825582676",
+    "addedBy": "AdamStark",
+    "pos": [
+      144,
+      158
+    ]
   }
 ]
