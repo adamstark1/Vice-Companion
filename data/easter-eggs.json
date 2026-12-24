@@ -6117,5 +6117,50 @@
         "2. Grassrivers Backroom Pinboard — Links '#NOFLUSHERS', 'Andrew Node Has Russo DNA', 'Area 69' & 'Hollow Truth'"
       ]
     ]
+  },
+  {
+    "id": "the-vault-stairs-hidden-message",
+    "title": "The Vault Stairs Hidden Message",
+    "description": "Read the first and last letters of the words along the glowing stairs inside The Vault nightclub to uncover a two-part hidden message.",
+    "content": [
+      "Inside <b>The Vault</b> nightclub on NW 7th Street in Downtown Vice City—the same underground venue that hides <a href=\"#/easter-eggs/the-vault-secret-radio-station\">The Vault Secret Radio Station</a>—words painted along the glowing entrance staircase conceal a clever acrostic puzzle spotted by xGarbett.",
+      "Reading the <b>first letters</b> of each word along the left side of the stairs spells out: <b>\"THIS IS THE END OF EVERYTHING\"</b>.",
+      "Reading the <b>last letters</b> of each word on the right side reveals the matching response: <b>\"THERE IS NO MORE TURNING BACK\"</b>."
+    ],
+    "author": "xGarbett",
+    "date": "2026-12-22",
+    "tags": [
+      "Vice City",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2135170203084538363",
+    "embed": "https://x.com/xGarbett/status/2135170203084538363",
+    "addedBy": "AdamStark",
+    "pos": [
+      -780,
+      472
+    ]
+  },
+  {
+    "id": "status-auto-gauntlet-classic-custom-photo",
+    "title": "Cut Gauntlet Classic Custom Photo (Status Auto Imports)",
+    "description": "Inspect the interior wall photo at Status Auto Imports in Bayside to spot the cut GTA Online-style Gauntlet Classic Custom nose cone.",
+    "content": [
+      "Inside the <b>Status Auto Imports</b> dealership on Caledonia Boulevard in western <b>Bayside</b> (just east of La Perle), a framed promotional car photo hanging on the wall depicts a <b>Bravado Gauntlet Classic Custom</b> sporting its signature aerodynamic nose cone from GTA Online and GTA 6's early trailers.",
+      "Spotted by CaptainGlack, this specific nose-cone modification was cut before launch and does not appear as a purchasable custom option in the final game—making the dealership wall print a neat bit of preserved pre-release vehicle history."
+    ],
+    "author": "CaptainGlack",
+    "date": "2026-12-22",
+    "tags": [
+      "Vice City",
+      "Reference"
+    ],
+    "source": "https://x.com/CaptainGlack/status/2135288109491163453",
+    "embed": "https://x.com/CaptainGlack/status/2135288109491163453",
+    "addedBy": "AdamStark",
+    "pos": [
+      -640,
+      1390
+    ]
   }
 ]
