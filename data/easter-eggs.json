@@ -279,7 +279,11 @@
     "author": "xGarbett",
     "date": "2026-11-22",
     "tags": [
+      "Downtown Vice City",
+      "Little Cuba",
+      "Leonard County",
       "Grassrivers",
+      "Secret Quest",
       "Reference",
       "Weapon"
     ],
@@ -287,8 +291,26 @@
     "embed": "https://x.com/xGarbett/status/2124135949282009197",
     "addedBy": "AdamStark",
     "pos": [
-      -4950,
-      -1850
+      [
+        -366,
+        -85,
+        "Step 1: IAA's Friends of Freedom Memorial (Catalan Blvd, Downtown Vice City) — Speak to José Bermúdez during the daytime (Ch. 3+)"
+      ],
+      [
+        -1160,
+        -216,
+        "Step 2: José Bermúdez's Apartment (NW 4th Ave, Little Cuba) — Inspect blueprints, tape & Sharktooth Island photo (code 010317)"
+      ],
+      [
+        132,
+        5297,
+        "Step 3: Sharktooth Island Bunker (Leonard County) — Keypad 010317, red desk phone, safe 2975 (Russo's 1922 & 'OBSESS' / 085355 photo)"
+      ],
+      [
+        -4950,
+        -1850,
+        "Step 4: IAA Black Site Bunker (Big Pine Woods, Mariana County) — Tree keypad 085355 for Cold War 556 & Hauners Ridgway tank"
+      ]
     ]
   },
   {
@@ -5560,266 +5582,79 @@
     ]
   },
   {
-    "id": "bully-references",
-    "title": "Bully References",
-    "description": "Discover the Bullworth Longhair cat breed, Bully-style icons outside Kenton's shack, a Hopkins jersey NPC, and dorm-style props in Belville.",
+    "id": "vice-beach-ashely-shark-attack",
+    "title": "Vice Beach Influencer Shark Attack ('Ashely')",
+    "description": "Help an influencer named Ashely apply whale-gland body oil for a daytime Vice Beach photoshoot, triggering a seagull swarm and fatal shark attack.",
     "content": [
-      "Rockstar slipped several callbacks to <b>Bully</b> across Leonida—including a subtle geographical hint about Bullworth Academy's location. Under <b>Progress &gt; Animals &gt; Cats &amp; Dogs</b>, the <b>Bullworth Longhair</b> breed entry describes <i>\"the Bullworth coon\"</i> as an unusually large, shaggy domestic cat (commonly spotted around Crosstown), parodying the Maine Coon and implying Bullworth sits in Maine.",
-      "Down in northeastern <b>Key Lento</b> outside <b>Island Dreams Boat Charters</b> (Kenton Rees's yellow dockside shop off Dolphin Drive), inspect the walls of the adjacent shed to find stickers closely resembling <i>Bully</i>'s spray-can graffiti icon and green thumbs-up respect icon.",
-      "Players on <a href=\"https://www.reddit.com/r/bully/comments/1y3gf2f/bully_easter_eggs_references_in_gta_vi_thread/\" target=\"_blank\" rel=\"noopener noreferrer\">r/bully</a> have also documented a passing NPC wearing a <b>Hopkins jersey</b>, national park signage using <i>Bully</i>'s font, a bike track echoing the <i>Preps</i> theme, and items inside the <a href=\"#/easter-eggs/san-andreas-house-reference\">Belville Simulation House</a>—a blue mountain bike, trophy, globe, teddy bear, and garden gnome—reminiscent of Jimmy Hopkins's dorm trophies."
+      "While walking slowly along the Washington Beach shoreline in Vice Beach during the daytime as Jason—specifically on the sand east of the Y Vice City Hotel—listen for a couple arguing near a beach towel. After Ashely's boyfriend storms off over taking photos, approach and speak with her to start this unmarked random event.",
+      "Ashely asks Jason to rub banned whale-gland tanning oil onto her back and snap Snapmatic photos while refusing to let him wash his hands. After several shots, the scent lures a massive flock of seagulls that chases her screaming into the surf—straight into the jaws of a waiting shark. Return to the shoreline a few hours later to spot Ashely's twitching severed arm washed up on the sand."
     ],
-    "author": "TheNathanNS",
-    "date": "2026-11-23",
-    "tags": [
-      "Vice City",
-      "Key Lento",
-      "Belville",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=XnjthjukTkA",
-    "embed": "https://www.youtube.com/watch?v=XnjthjukTkA",
-    "addedBy": "AdamStark",
-    "stepLinks": {
-      "2": "san-andreas-house-reference"
-    },
-    "pos": [
-      [
-        -735,
-        899,
-        "NW 3rd Ave / Crosstown (Vice City) — Bullworth Longhair cat spawn area"
-      ],
-      [
-        -2006,
-        -5710,
-        "Island Dreams / Kenton's Shack (Key Lento) — Bully-style spray & thumbs-up stickers"
-      ],
-      [
-        -1503,
-        2990,
-        "Belville Simulation House (Grace Ave) — Unconfirmed Jimmy Hopkins dorm-style props"
-      ]
-    ]
-  },
-  {
-    "id": "hotline-miami",
-    "title": "Hotline Miami References",
-    "description": "Interrupt a rooster-mask torture room in Hamlet Storage for the Marabunta Grande Hobo shotgun and spot a Biker lookalike racing at Gellhorn Raceway.",
-    "content": [
-      "Leonida's neon underworld pays tribute to Dennaton Games' cult classic <b>Hotline Miami</b> with nods to both <b>Jacket</b> and <b>Biker</b>. Cruise along <b>Penny Bun Street</b> behind Hamlet Pawn in <b>Hamlet</b> until you spot an abandoned yellow <b>'78 Tulip M-100</b> with an open trunk and hear screams from the alley.",
-      "Following the blood trail behind <b>Hamlet Industrial Storage</b> leads into a purple-lit room blasting electronic music, where two M7 gang members—one wearing a stolen <b>Cluckin' Bell rooster mask</b> with a bat—are torturing a tied-up manager and forcing him to cluck. Take them out quietly, untie the hostage, grab ~$500+ in cash, and loot the engraved <b>Marabunta Grande Hobo</b> sawed-off shotgun from the open weapon case (the mask itself cannot be equipped, and the gun only spawns during this event).",
-      "Over in Port Gellhorn, enter the <b>Gellhorn Raceway: Superbikes</b> races to spot rival rider <b>Dominick Jewel</b> leading the pack in a bright <b>pink jacket and cyan helmet</b>—directly mirroring Biker's signature outfit."
-    ],
-    "author": "Vice Relapse",
-    "date": "2026-11-23",
-    "tags": [
-      "Hamlet",
-      "Port Gellhorn",
-      "Weapon",
-      "Money",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=qBbMicbce_c",
-    "embed": "https://www.youtube.com/watch?v=qBbMicbce_c",
-    "addedBy": "AdamStark",
-    "pos": [
-      [
-        -2506,
-        -3630,
-        "Hamlet Industrial Storage (Penny Bun St) — ChickenHead event & Marabunta Grande Hobo shotgun"
-      ],
-      [
-        -6733,
-        2325,
-        "Gellhorn International Raceway (Port Gellhorn) — Dominick Jewel ('Biker' outfit)"
-      ]
-    ]
-  },
-  {
-    "id": "big-smoke-references",
-    "title": "Big Smoke References",
-    "description": "Spot Big Smoke Cigar Co. in Ocean Beach, explore Hamlet's Grove Street lookalike Bush Court, and watch the Macca & Friends bat-ambush parody on Weazel TV.",
-    "content": [
-      "Alongside the <a href=\"#/easter-eggs/get-on-the-damn-train-lucia-gta-sa\">\"Get on the Damn Train, Lucia!\"</a> dialogue callback in Chapter 3, Rockstar tucked three more nods to Melvin \"Big Smoke\" Harris and <i>Grand Theft Auto: San Andreas</i> across Leonida. On <b>Cabeça Street</b> in Ocean Beach stands the <b>Big Smoke Cigar Co.</b> storefront, matched by branded delivery vans occasionally rolling through Vice Beach traffic.",
-      "Over in <b>Hamlet</b> just east of Boone Speedway (right beside the <a href=\"#/easter-eggs/breaking-bad-heisenberg-abandoned-house\">Breaking Bad Heisenberg House</a>), <b>Bush Court</b> forms a dead-end cul-de-sac ringed by single-story houses, parked lowriders, a weathered home with a green front door and awnings, and passing BMX riders—a deliberate modern mirror of Grove Street.",
-      "Tune any safehouse television to <b>Weazel</b>—available right from <b>Chapter 1</b> with no story lock, starting at Jason's house in Key Lento—to catch the animated cartoon <b>Macca &amp; Friends</b>. In one episode, Macca the pink alligator waits inside his doorway wielding a baseball bat to ambush his landlord Pinch the crab, directly recreating Big Smoke's famous <i>\"You picked the wrong house, fool!\"</i> entrance."
-    ],
-    "author": "GTA Sleeper",
-    "date": "2026-12-14",
+    "author": "xGarbett",
+    "date": "2026-12-19",
     "tags": [
       "Vice Beach",
+      "Reference"
+    ],
+    "source": "https://x.com/xGarbett/status/2134090666053378333",
+    "embed": "https://x.com/xGarbett/status/2134090666053378333",
+    "addedBy": "AdamStark",
+    "pos": [
+      2035,
+      1595
+    ]
+  },
+  {
+    "id": "tortoise-head-mutant-animals",
+    "title": "Tortoise Head Mutated Wildlife (4 Species)",
+    "description": "Use binoculars in the polluted cooling canals just west of Tortoise Head Power Plant to log four mutated wildlife species in your Journal.",
+    "content": [
+      "Just east/southeast of Hamlet in Vice-Dale County—along the shallow industrial cooling canals immediately west of Tortoise Head Power Plant (as well as Vibrant Pond in Grassrivers)—toxic runoff has visibly deformed four local animal species.",
+      "Equip your binoculars to inspect and log all four variants separately under the 'Other' category of your Wildlife Journal (23 total entries): the multi-eyed <b>Mutated Eastern Brown Pelican</b>, the <b>Mutated American Herring Gull</b> (blending into regular flocks), the deformed <b>Mutated Mottled Duck</b>, and the extra-limbed <b>Mutated American Crocodile</b>."
+    ],
+    "author": "lilyaily1200",
+    "date": "2026-12-18",
+    "tags": [
       "Hamlet",
-      "Key Lento",
-      "GTA SA",
+      "Vice-Dale County",
       "Reference"
     ],
-    "source": "https://www.youtube.com/shorts/cPgCncY4CK0",
-    "embed": "https://www.youtube.com/shorts/cPgCncY4CK0",
+    "source": "https://x.com/lilyaily1200/status/2133933202037473344",
+    "embed": "https://x.com/lilyaily1200/status/2133933202037473344",
     "addedBy": "AdamStark",
     "pos": [
-      [
-        1686,
-        1216,
-        "Big Smoke Cigar Co. (Cabeça St, Ocean Beach) — Storefront & branded delivery vans"
-      ],
-      [
-        -2900,
-        -3350,
-        "Bush Court (Hamlet, E of Boone Speedway) — Grove Street-style cul-de-sac & lowriders"
-      ],
-      [
-        -2351,
-        -5529,
-        "Jason's House (Calypso Ave, Key Lento) — Watch 'Macca & Friends' on Weazel TV (Ch. 1+)"
-      ]
+      -1740,
+      -3650
     ]
   },
   {
-    "id": "jaws-homage",
-    "title": "Jaws Homage",
-    "description": "Recreate the finale of Jaws during Maritime Disputes to unlock 'This Was No Boat Accident', then dive north of the Saint Attaway Islands for a wrecked shark cage and the Shark Knife.",
+    "id": "donatello-lambrini-dicaprio-parody",
+    "title": "Donatello Lambrini (Leonardo DiCaprio Parody)",
+    "description": "Spot Rockstar's parody of Leonardo DiCaprio—movie star Donatello Lambrini—across Chapter 4's clubs and in-game TMI Media posts mocking his age-gap dating.",
     "content": [
-      "<i>Grand Theft Auto VI</i> honors Steven Spielberg's 1975 classic <b>Jaws</b> in both a story mission and an underwater discovery. In Chapter 3, after completing <b>Island Dreams</b> and three of Kenton Rees's dive sites, check in at his Key Lento charter shop to trigger the Strangers &amp; Freaks mission <b>Maritime Disputes</b>. After rescuing Kenton from Cargo Bay D aboard the sinking <i>Gabriella</i>, the pair paddle back toward shore atop floating wreckage ringed by yellow barrels—recreating Brody and Hooper's finale escape and unlocking the <b>\"This Was No Boat Accident\"</b> trophy/achievement (revisit the Gambit Bay wreck afterward for a Captain's Hat, rocket launcher, and bridge safe code <b>0521</b>—which holds <b>Bancroft's Gold Bracelet</b> exclusively for Jason; Lucia can steal a matching Captain's Hat at night from the rooftop dancer at the Ocean View Poolside Bar).",
-      "Away from missions, grab scuba gear from Jason's dock boat, Kenton's charter, or the Bonanza pier and dive roughly 148 feet into the deep ravine north of the <b>Saint Attaway Islands</b>. Following a trail of glowing <b>meteorites</b> along the seabed leads to a crushed steel shark cage holding a dead diver with a shark wedged inside, alongside the unique <b>Shark Knife</b> melee weapon embedded in the ocean floor."
+      "During Chapter 4 in Vice City and Washington Beach, Vinewood heartthrob Donatello Lambrini serves as a biting satire of actor Leonardo DiCaprio—reversing his initials (D.L. / L.D.), swapping 'Leonardo' for another Renaissance Ninja Turtle name, and hiding beneath a low-pulled baseball cap in clubs like <b>The Vault</b> ('Adventures in Babysitting') and <b>Club VYB</b> ('Headliners', where he boasts 60.8M Snapmatic followers and pays $0 upfront).",
+      "Checking the in-game <b>TMI Media</b> gossip feed and Snapmatic comments turns up a headline about Donatello being spotted with his newest 18-year-old girlfriend—where he calls himself 'spiritually Gen-Z' who bonds over 'social media and vaping'—alongside club NPCs gossiping about him keeping headphones on in bed and dialogue winking at What's Eating Gilbert Grape and The Revenant."
     ],
-    "author": "Postmode",
-    "date": "2026-11-23",
-    "tags": [
-      "Lummox County",
-      "Key Lento",
-      "Mariana County",
-      "Movie",
-      "Weapon",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=poALNG7XUmQ",
-    "embed": "https://www.youtube.com/watch?v=poALNG7XUmQ",
-    "addedBy": "AdamStark",
-    "pos": [
-      [
-        -2006,
-        -5710,
-        "Island Dreams Boat Charters (Key Lento) — Kenton's shop to trigger Maritime Disputes"
-      ],
-      [
-        -2779,
-        -5237,
-        "Gambit Bay Wreckage — Jaws finale & post-mission cargo ship safe (0521)"
-      ],
-      [
-        -3321,
-        9173,
-        "Saint Attaway Underwater Ravine (~148 ft) — Wrecked shark cage & Shark Knife"
-      ]
-    ]
-  },
-  {
-    "id": "beeping-bed",
-    "title": "Beeping Bed",
-    "description": "Break into the locked Hoffman Observatory dome on the Kelly County / Mount Kalaga border to find collectibles and the mysterious 'Beeping Bed' trigger.",
-    "content": [
-      "Perched on a remote hilltop east of Manifest Canyon along the North Kelly County and Mount Kalaga border, the abandoned <b>Hoffman Observatory</b> hides a curious community-tracked secret. Climb onto the rusted pickup truck beside the exterior wall, vault onto the catwalk, and slip inside through the open upper dome window.",
-      "Grab the <b>Nine1Nine Dancers Card — Braelynn (Deep Red)</b> from the broken wooden upper platform before dropping down to the ground floor, where you can scan the <b>Tower &amp; High Priestess Tarot</b> magazine on the mattress with <b>WAiNK</b> (and scan the exterior dome as Landmark #21). Community guides report sitting in the floor chair, standing back up, and approaching the mattress to trigger a prompt and mysterious beeping cue—though exact conditions appear inconsistent across current builds."
-    ],
-    "author": "Postmode",
-    "date": "2026-12-01",
-    "tags": [
-      "Kelly County",
-      "Lummox County",
-      "Secret Quest",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
-    "embed": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
-    "addedBy": "AdamStark",
-    "pos": [
-      -4426,
-      5357
-    ]
-  },
-  {
-    "id": "jurassic-park-explorer",
-    "title": "Jurassic Park Explorer",
-    "description": "Steal the custom 'RAW-WRR' Vapid Montagne XL tribute to the 1993 Jurassic Park tour SUV from a residential lawn in Millport.",
-    "content": [
-      "Alongside the <a href=\"#/easter-eggs/manifest-canyon-nancy-cell-tower\">Canis Nancy's Crawler</a> Jeep homage, players can track down a locked <b>Vapid Montagne XL</b> (a second-gen Ford Explorer parody) painted in the unmistakable yellow, green, and red livery of the 1993 <i>Jurassic Park</i> tour SUVs—complete with bull bar, twin-spotlight roof rack, yellow wheels, and a custom <b>RAW-WRR</b> vanity plate.",
-      "Look for it parked on the lawn of a screened-porch home with a front paddling pool and side greenhouse along the dirt road off US-628 in <b>Millport</b> (eastern Lummox County). Slim Jim the door and lose any witnesses to claim it, and store it unregistered in a safehouse garage—registering it at a Pay 'n' Spray overwrites the <b>RAW-WRR</b> plate."
-    ],
-    "author": "TheGamingRevolution",
-    "date": "2026-11-28",
-    "tags": [
-      "Lummox County",
-      "Movie",
-      "Vehicle",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=zYjU1j_REgo",
-    "embed": "https://www.youtube.com/watch?v=zYjU1j_REgo",
-    "addedBy": "AdamStark",
-    "pos": [
-      -1110,
-      6394
-    ]
-  },
-  {
-    "id": "iguana-shooting-challenge",
-    "title": "Iguana Shooting Challenge",
-    "description": "Outshoot three armed members of the Leonida Ecological Society east of Port Gellhorn in a timed iguana hunt to earn cash, a Duke 556, and a permanent Max Focus boost.",
-    "content": [
-      "Available during the daytime from <b>Chapter 2</b> onward, an unmarked random encounter in the woods east of <b>Port Gellhorn</b> (Kelly County) pairs dark conservation satire with one of Leonida's permanent stat upgrades. Drive past the <b>Gellhorn Roadhouse</b> along the highway roadworks and pull into the wooded clearing just south of the construction zone—using Focus or listening for gunfire—to meet three armed members of the <b>Leonida Ecological Society</b>.",
-      "Defuse the encounter, grab the red <b>Duke 556</b> off the barrel behind them, and finish the 30-second target warm-up before placing a wager ($100–$1,000; make a manual save first and smoke a cigarette to top off Focus). Trigger <b>Focus</b> when the wire cage opens to outshoot the trio on the scattering iguanas within ~45 seconds—taking care never to fire near the ecologists' feet—to double your wager, keep the rifle, and earn a <b>permanent Max Focus upgrade</b> (~+3.6%)."
-    ],
-    "author": "MetaForge",
-    "date": "2026-12-12",
-    "tags": [
-      "Port Gellhorn",
-      "Kelly County",
-      "Boost",
-      "Weapon",
-      "Money",
-      "Reference"
-    ],
-    "source": "https://youtu.be/nUtAx7IWBKo",
-    "embed": "https://youtu.be/nUtAx7IWBKo",
-    "addedBy": "AdamStark",
-    "pos": [
-      [
-        -6026,
-        3787,
-        "Primary Spawn: Woods SE of Gellhorn Roadhouse (Port Gellhorn roadworks clearing)"
-      ],
-      [
-        -5647,
-        4072,
-        "Alt Spawn 1: Northeast Port Gellhorn Woods (Kelly County)"
-      ],
-      [
-        -4971,
-        4599,
-        "Alt Spawn 2: Southern Edge of Buckskin Swamp (North of Highway)"
-      ]
-    ]
-  },
-  {
-    "id": "makenzi-the-orca",
-    "title": "Makenzi the Orca",
-    "description": "Visit Makenzi the killer whale at Vice City Oceanarium—a tribute to Miami's real-life captive orca Lolita—and join activist Rosebud's nighttime rescue.",
-    "content": [
-      "On the northeast side of <b>Catalan Key</b> along Barentine Drive sits the golden-domed <b>Vice City Oceanarium</b>, a direct satire of the Miami Seaquarium. Its star attraction—a captive killer whale named <b>Makenzi</b> advertised on billboards declaring <i>\"We saved Makenzi from the ocean\"</i>—pays poignant homage to <b>Lolita (Tokitae)</b>, who lived in captivity in Miami for 53 years until 2023. You can view Makenzi from the underwater galleries or slip into the upper outdoor pool at night to swim beside her before security intervenes.",
-      "Passing the Oceanarium entrance sign at night also triggers the <b>Dodos Rising</b> protest, introducing green-haired activist <b>Rosebud</b> as she photographs a protester in an orca suit glued to the sign. Exchange numbers and wait for her text to begin <b>Sisters of the Sea</b>: infiltrate the park after dark, dive into the manatee tank for Rosebud's healing crystal, hijack the transport truck, and haul Makenzi to Corsair Key for a darkly satirical Rockstar ending."
-    ],
-    "author": "Trophy Tom",
-    "date": "2026-12-17",
+    "author": "GameRoll_",
+    "date": "2026-12-18",
     "tags": [
       "Vice City",
-      "Secret Quest",
+      "Vice Beach",
       "Reference"
     ],
-    "source": "https://www.youtube.com/watch?v=iuG7R82dsPc",
-    "embed": "https://www.youtube.com/watch?v=iuG7R82dsPc",
+    "source": "https://x.com/GameRoll_/status/2133992530299818402",
+    "embed": "https://x.com/GameRoll_/status/2133992530299818402",
     "addedBy": "AdamStark",
     "pos": [
-      73,
-      -1744
+      [
+        -774,
+        462,
+        "The Vault Nightclub (Downtown Vice City) — Donatello Lambrini upstairs VIP cameo"
+      ],
+      [
+        1880,
+        1560,
+        "Washington Beach (Club VYB area) — Chapter 4 'Headliners' & TMI Media social post"
+      ]
     ]
   },
   {
@@ -5878,106 +5713,6 @@
     "pos": [
       -6450,
       3490
-    ]
-  },
-  {
-    "id": "tortoise-head-mutant-animals",
-    "title": "Tortoise Head Mutated Wildlife (4 Species)",
-    "description": "Use binoculars in the polluted cooling canals just west of Tortoise Head Power Plant to log four mutated wildlife species in your Journal.",
-    "content": [
-      "Just east/southeast of Hamlet in Vice-Dale County—along the shallow industrial cooling canals immediately west of Tortoise Head Power Plant (as well as Vibrant Pond in Grassrivers)—toxic runoff has visibly deformed four local animal species.",
-      "Equip your binoculars to inspect and log all four variants separately under the 'Other' category of your Wildlife Journal (23 total entries): the multi-eyed <b>Mutated Eastern Brown Pelican</b>, the <b>Mutated American Herring Gull</b> (blending into regular flocks), the deformed <b>Mutated Mottled Duck</b>, and the extra-limbed <b>Mutated American Crocodile</b>."
-    ],
-    "author": "lilyaily1200",
-    "date": "2026-12-18",
-    "tags": [
-      "Hamlet",
-      "Vice-Dale County",
-      "Reference"
-    ],
-    "source": "https://x.com/lilyaily1200/status/2133933202037473344",
-    "embed": "https://x.com/lilyaily1200/status/2133933202037473344",
-    "addedBy": "AdamStark",
-    "pos": [
-      -1740,
-      -3650
-    ]
-  },
-  {
-    "id": "donatello-lambrini-dicaprio-parody",
-    "title": "Donatello Lambrini (Leonardo DiCaprio Parody)",
-    "description": "Spot Rockstar's parody of Leonardo DiCaprio—movie star Donatello Lambrini—across Chapter 4's clubs and in-game TMI Media posts mocking his age-gap dating.",
-    "content": [
-      "During Chapter 4 in Vice City and Washington Beach, Vinewood heartthrob Donatello Lambrini serves as a biting satire of actor Leonardo DiCaprio—reversing his initials (D.L. / L.D.), swapping 'Leonardo' for another Renaissance Ninja Turtle name, and hiding beneath a low-pulled baseball cap in clubs like <b>The Vault</b> ('Adventures in Babysitting') and <b>Club VYB</b> ('Headliners', where he boasts 60.8M Snapmatic followers and pays $0 upfront).",
-      "Checking the in-game <b>TMI Media</b> gossip feed and Snapmatic comments turns up a headline about Donatello being spotted with his newest 18-year-old girlfriend—where he calls himself 'spiritually Gen-Z' who bonds over 'social media and vaping'—alongside club NPCs gossiping about him keeping headphones on in bed and dialogue winking at What's Eating Gilbert Grape and The Revenant."
-    ],
-    "author": "GameRoll_",
-    "date": "2026-12-18",
-    "tags": [
-      "Vice City",
-      "Vice Beach",
-      "Reference"
-    ],
-    "source": "https://x.com/GameRoll_/status/2133992530299818402",
-    "embed": "https://x.com/GameRoll_/status/2133992530299818402",
-    "addedBy": "AdamStark",
-    "pos": [
-      [
-        -774,
-        462,
-        "The Vault Nightclub (Downtown Vice City) — Donatello Lambrini upstairs VIP cameo"
-      ],
-      [
-        1880,
-        1560,
-        "Washington Beach (Club VYB area) — Chapter 4 'Headliners' & TMI Media social post"
-      ]
-    ]
-  },
-  {
-    "id": "vice-beach-ashely-shark-attack",
-    "title": "Vice Beach Influencer Shark Attack ('Ashely')",
-    "description": "Help an influencer named Ashely apply whale-gland body oil for a daytime Vice Beach photoshoot, triggering a seagull swarm and fatal shark attack.",
-    "content": [
-      "While walking slowly along the Washington Beach shoreline in Vice Beach during the daytime as Jason—specifically on the sand east of the Y Vice City Hotel—listen for a couple arguing near a beach towel. After Ashely's boyfriend storms off over taking photos, approach and speak with her to start this unmarked random event.",
-      "Ashely asks Jason to rub banned whale-gland tanning oil onto her back and snap Snapmatic photos while refusing to let him wash his hands. After several shots, the scent lures a massive flock of seagulls that chases her screaming into the surf—straight into the jaws of a waiting shark. Return to the shoreline a few hours later to spot Ashely's twitching severed arm washed up on the sand."
-    ],
-    "author": "xGarbett",
-    "date": "2026-12-19",
-    "tags": [
-      "Vice Beach",
-      "Reference"
-    ],
-    "source": "https://x.com/xGarbett/status/2134090666053378333",
-    "embed": "https://x.com/xGarbett/status/2134090666053378333",
-    "addedBy": "AdamStark",
-    "pos": [
-      2035,
-      1595
-    ]
-  },
-  {
-    "id": "fountain-of-youth",
-    "title": "Fountain of Youth",
-    "description": "Drink from the stone water tap in southern Capri for a temporary Health, Stamina, and Focus surge—then return between 1:00 AM and 5:00 AM to see what locals pour inside.",
-    "content": [
-      "Modeled on a real-life public water column in Punta Gorda, Florida, a modest stone tap beneath a park gazebo roughly 70 meters northwest of the <b>Woodhatch</b> gun store on South Cunningham Drive in southern <b>Capri</b> hides a hilarious twist on Ponce de León's <b>Fountain of Youth</b>. Pressing <b>Triangle / Y</b> to drink briefly blurs your vision while surging <b>Health, Stamina, and Focus</b> to a temporary maximum for a couple of in-game days, while the brass plaque behind it dubs it <i>\"Fuente de la Eterna Juventud\"</i> and disclaims liability for mania, nausea, or <i>\"obsession with so-called EDM.\"</i>",
-      "Return to the gazebo between <b>1:00 AM and 5:00 AM</b> and shine a flashlight beside the pedestal: a metal floor hatch that stays shut all day swings open at night, revealing an open water-supply pipe surrounded by spilled white powder, empty baggies, and discarded <b>Junk</b>, <b>Black Dragon</b>, and <b>Berserk</b> energy drink cans."
-    ],
-    "author": "Strange Man",
-    "date": "2026-12-19",
-    "tags": [
-      "Capri",
-      "Mariana County",
-      "Boost",
-      "Reference"
-    ],
-    "source": "https://www.youtube.com/watch?v=oPq8s-GJBnk",
-    "embed": "https://www.youtube.com/watch?v=oPq8s-GJBnk",
-    "addedBy": "AdamStark",
-    "pos": [
-      -6839,
-      -63
     ]
   },
   {
@@ -6062,6 +5797,300 @@
     ]
   },
   {
+    "id": "leonida-master-conspiracy-pinboards",
+    "title": "Leonida Master Conspiracy Pinboards (Poppers & Grassrivers)",
+    "description": "Inspect two hidden red-string conspiracy pinboards in Watson Bay's Poppers back office and Grassrivers tying President Russo, Hollow Earth, The Cistern, Area 69, and Birds Aren't Real together.",
+    "content": [
+      "Leonida's biggest seemingly separate secrets are explicitly linked in-game on two hidden red-string investigation corkboards uncovered by conspiracy hunters.",
+      "In <b>Watson Bay</b>, slip through the 'Employees Only' door into Marcus Fielding's back office at <b>Poppers Convenience Store</b> (also used in the <a href=\"#/easter-eggs/four-horses-mystery\">Four Horses Mystery</a>) to find a pinboard connecting <b>'The Hollow Truth'</b>, <b>'Don't Trust the Birds'</b>, creature X-rays, and a <b>'President Russo Killed'</b> clipping. A second backroom pinboard in <b>Grassrivers</b> goes even deeper—taping <b>'FUCK THE CISTERN / #NOFLUSHERS'</b>, <b>'ANDREW NODE HAS RUSSO DNA'</b>, <b>'AREA 69 — WE KNOW THE TRUTH'</b>, and <b>'THE HOLLOW TRUTH'</b> onto one master web."
+    ],
+    "author": "btwomey_",
+    "date": "2026-12-20",
+    "tags": [
+      "Grassrivers",
+      "Watson Bay",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://www.tiktok.com/@btwomey_/video/7715562318851050774",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -4921,
+        -3426,
+        "1. Poppers Convenience Store Back Office (Watson Bay) — Red-string board linking Russo, Hollow Truth & Birds"
+      ],
+      [
+        -2600,
+        -4120,
+        "2. Grassrivers Backroom Pinboard — Links '#NOFLUSHERS', 'Andrew Node Has Russo DNA', 'Area 69' & 'Hollow Truth'"
+      ]
+    ]
+  },
+  {
+    "id": "big-smoke-references",
+    "title": "Big Smoke References",
+    "description": "Spot Big Smoke Cigar Co. in Ocean Beach, explore Hamlet's Grove Street lookalike Bush Court, and watch the Macca & Friends bat-ambush parody on Weazel TV.",
+    "content": [
+      "Alongside the <a href=\"#/easter-eggs/get-on-the-damn-train-lucia-gta-sa\">\"Get on the Damn Train, Lucia!\"</a> dialogue callback in Chapter 3, Rockstar tucked three more nods to Melvin \"Big Smoke\" Harris and <i>Grand Theft Auto: San Andreas</i> across Leonida. On <b>Cabeça Street</b> in Ocean Beach stands the <b>Big Smoke Cigar Co.</b> storefront, matched by branded delivery vans occasionally rolling through Vice Beach traffic.",
+      "Over in <b>Hamlet</b> just east of Boone Speedway (right beside the <a href=\"#/easter-eggs/breaking-bad-heisenberg-abandoned-house\">Breaking Bad Heisenberg House</a>), <b>Bush Court</b> forms a dead-end cul-de-sac ringed by single-story houses, parked lowriders, a weathered home with a green front door and awnings, and passing BMX riders—a deliberate modern mirror of Grove Street.",
+      "Tune any safehouse television to <b>Weazel</b>—available right from <b>Chapter 1</b> with no story lock, starting at Jason's house in Key Lento—to catch the animated cartoon <b>Macca &amp; Friends</b>. In one episode, Macca the pink alligator waits inside his doorway wielding a baseball bat to ambush his landlord Pinch the crab, directly recreating Big Smoke's famous <i>\"You picked the wrong house, fool!\"</i> entrance."
+    ],
+    "author": "GTA Sleeper",
+    "date": "2026-12-14",
+    "tags": [
+      "Vice Beach",
+      "Hamlet",
+      "Key Lento",
+      "GTA SA",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/shorts/cPgCncY4CK0",
+    "embed": "https://www.youtube.com/shorts/cPgCncY4CK0",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        1686,
+        1216,
+        "Big Smoke Cigar Co. (Cabeça St, Ocean Beach) — Storefront & branded delivery vans"
+      ],
+      [
+        -2900,
+        -3350,
+        "Bush Court (Hamlet, E of Boone Speedway) — Grove Street-style cul-de-sac & lowriders"
+      ],
+      [
+        -2351,
+        -5529,
+        "Jason's House (Calypso Ave, Key Lento) — Watch 'Macca & Friends' on Weazel TV (Ch. 1+)"
+      ]
+    ]
+  },
+  {
+    "id": "bully-references",
+    "title": "Bully References",
+    "description": "Discover the Bullworth Longhair cat breed, Bully-style icons outside Kenton's shack, a Hopkins jersey NPC, and dorm-style props in Belville.",
+    "content": [
+      "Rockstar slipped several callbacks to <b>Bully</b> across Leonida—including a subtle geographical hint about Bullworth Academy's location. Under <b>Progress &gt; Animals &gt; Cats &amp; Dogs</b>, the <b>Bullworth Longhair</b> breed entry describes <i>\"the Bullworth coon\"</i> as an unusually large, shaggy domestic cat (commonly spotted around Crosstown), parodying the Maine Coon and implying Bullworth sits in Maine.",
+      "Down in northeastern <b>Key Lento</b> outside <b>Island Dreams Boat Charters</b> (Kenton Rees's yellow dockside shop off Dolphin Drive), inspect the walls of the adjacent shed to find stickers closely resembling <i>Bully</i>'s spray-can graffiti icon and green thumbs-up respect icon.",
+      "Players on <a href=\"https://www.reddit.com/r/bully/comments/1y3gf2f/bully_easter_eggs_references_in_gta_vi_thread/\" target=\"_blank\" rel=\"noopener noreferrer\">r/bully</a> have also documented a passing NPC wearing a <b>Hopkins jersey</b>, national park signage using <i>Bully</i>'s font, a bike track echoing the <i>Preps</i> theme, and items inside the <a href=\"#/easter-eggs/san-andreas-house-reference\">Belville Simulation House</a>—a blue mountain bike, trophy, globe, teddy bear, and garden gnome—reminiscent of Jimmy Hopkins's dorm trophies."
+    ],
+    "author": "TheNathanNS",
+    "date": "2026-11-23",
+    "tags": [
+      "Vice City",
+      "Key Lento",
+      "Belville",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=XnjthjukTkA",
+    "embed": "https://www.youtube.com/watch?v=XnjthjukTkA",
+    "addedBy": "AdamStark",
+    "stepLinks": {
+      "2": "san-andreas-house-reference"
+    },
+    "pos": [
+      [
+        -735,
+        899,
+        "NW 3rd Ave / Crosstown (Vice City) — Bullworth Longhair cat spawn area"
+      ],
+      [
+        -2006,
+        -5710,
+        "Island Dreams / Kenton's Shack (Key Lento) — Bully-style spray & thumbs-up stickers"
+      ],
+      [
+        -1503,
+        2990,
+        "Belville Simulation House (Grace Ave) — Unconfirmed Jimmy Hopkins dorm-style props"
+      ]
+    ]
+  },
+  {
+    "id": "jaws-homage",
+    "title": "Jaws Homage",
+    "description": "Recreate the finale of Jaws during Maritime Disputes to unlock 'This Was No Boat Accident', then dive north of the Saint Attaway Islands for a wrecked shark cage and the Shark Knife.",
+    "content": [
+      "<i>Grand Theft Auto VI</i> honors Steven Spielberg's 1975 classic <b>Jaws</b> in both a story mission and an underwater discovery. In Chapter 3, after completing <b>Island Dreams</b> and three of Kenton Rees's dive sites, check in at his Key Lento charter shop to trigger the Strangers &amp; Freaks mission <b>Maritime Disputes</b>. After rescuing Kenton from Cargo Bay D aboard the sinking <i>Gabriella</i>, the pair paddle back toward shore atop floating wreckage ringed by yellow barrels—recreating Brody and Hooper's finale escape and unlocking the <b>\"This Was No Boat Accident\"</b> trophy/achievement (revisit the Gambit Bay wreck afterward for a Captain's Hat, rocket launcher, and bridge safe code <b>0521</b>—which holds <b>Bancroft's Gold Bracelet</b> exclusively for Jason; Lucia can steal a matching Captain's Hat at night from the rooftop dancer at the Ocean View Poolside Bar).",
+      "Away from missions, grab scuba gear from Jason's dock boat, Kenton's charter, or the Bonanza pier and dive roughly 148 feet into the deep ravine north of the <b>Saint Attaway Islands</b>. Following a trail of glowing <b>meteorites</b> along the seabed leads to a crushed steel shark cage holding a dead diver with a shark wedged inside, alongside the unique <b>Shark Knife</b> melee weapon embedded in the ocean floor."
+    ],
+    "author": "Postmode",
+    "date": "2026-11-23",
+    "tags": [
+      "Lummox County",
+      "Key Lento",
+      "Mariana County",
+      "Movie",
+      "Weapon",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=poALNG7XUmQ",
+    "embed": "https://www.youtube.com/watch?v=poALNG7XUmQ",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2006,
+        -5710,
+        "Island Dreams Boat Charters (Key Lento) — Kenton's shop to trigger Maritime Disputes"
+      ],
+      [
+        -2779,
+        -5237,
+        "Gambit Bay Wreckage — Jaws finale & post-mission cargo ship safe (0521)"
+      ],
+      [
+        -3321,
+        9173,
+        "Saint Attaway Underwater Ravine (~148 ft) — Wrecked shark cage & Shark Knife"
+      ]
+    ]
+  },
+  {
+    "id": "jurassic-park-explorer",
+    "title": "Jurassic Park Explorer",
+    "description": "Steal the custom 'RAW-WRR' Vapid Montagne XL tribute to the 1993 Jurassic Park tour SUV from a residential lawn in Millport.",
+    "content": [
+      "Alongside the <a href=\"#/easter-eggs/manifest-canyon-nancy-cell-tower\">Canis Nancy's Crawler</a> Jeep homage, players can track down a locked <b>Vapid Montagne XL</b> (a second-gen Ford Explorer parody) painted in the unmistakable yellow, green, and red livery of the 1993 <i>Jurassic Park</i> tour SUVs—complete with bull bar, twin-spotlight roof rack, yellow wheels, and a custom <b>RAW-WRR</b> vanity plate.",
+      "Look for it parked on the lawn of a screened-porch home with a front paddling pool and side greenhouse along the dirt road off US-628 in <b>Millport</b> (eastern Lummox County). Slim Jim the door and lose any witnesses to claim it, and store it unregistered in a safehouse garage—registering it at a Pay 'n' Spray overwrites the <b>RAW-WRR</b> plate."
+    ],
+    "author": "TheGamingRevolution",
+    "date": "2026-11-28",
+    "tags": [
+      "Lummox County",
+      "Movie",
+      "Vehicle",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=zYjU1j_REgo",
+    "embed": "https://www.youtube.com/watch?v=zYjU1j_REgo",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1110,
+      6394
+    ]
+  },
+  {
+    "id": "hotline-miami",
+    "title": "Hotline Miami References",
+    "description": "Interrupt a rooster-mask torture room in Hamlet Storage for the Marabunta Grande Hobo shotgun and spot a Biker lookalike racing at Gellhorn Raceway.",
+    "content": [
+      "Leonida's neon underworld pays tribute to Dennaton Games' cult classic <b>Hotline Miami</b> with nods to both <b>Jacket</b> and <b>Biker</b>. Cruise along <b>Penny Bun Street</b> behind Hamlet Pawn in <b>Hamlet</b> until you spot an abandoned yellow <b>'78 Tulip M-100</b> with an open trunk and hear screams from the alley.",
+      "Following the blood trail behind <b>Hamlet Industrial Storage</b> leads into a purple-lit room blasting electronic music, where two M7 gang members—one wearing a stolen <b>Cluckin' Bell rooster mask</b> with a bat—are torturing a tied-up manager and forcing him to cluck. Take them out quietly, untie the hostage, grab ~$500+ in cash, and loot the engraved <b>Marabunta Grande Hobo</b> sawed-off shotgun from the open weapon case (the mask itself cannot be equipped, and the gun only spawns during this event).",
+      "Over in Port Gellhorn, enter the <b>Gellhorn Raceway: Superbikes</b> races to spot rival rider <b>Dominick Jewel</b> leading the pack in a bright <b>pink jacket and cyan helmet</b>—directly mirroring Biker's signature outfit."
+    ],
+    "author": "Vice Relapse",
+    "date": "2026-11-23",
+    "tags": [
+      "Hamlet",
+      "Port Gellhorn",
+      "Weapon",
+      "Money",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=qBbMicbce_c",
+    "embed": "https://www.youtube.com/watch?v=qBbMicbce_c",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -2506,
+        -3630,
+        "Hamlet Industrial Storage (Penny Bun St) — ChickenHead event & Marabunta Grande Hobo shotgun"
+      ],
+      [
+        -6733,
+        2325,
+        "Gellhorn International Raceway (Port Gellhorn) — Dominick Jewel ('Biker' outfit)"
+      ]
+    ]
+  },
+  {
+    "id": "makenzi-the-orca",
+    "title": "Makenzi the Orca",
+    "description": "Visit Makenzi the killer whale at Vice City Oceanarium—a tribute to Miami's real-life captive orca Lolita—and join activist Rosebud's nighttime rescue.",
+    "content": [
+      "On the northeast side of <b>Catalan Key</b> along Barentine Drive sits the golden-domed <b>Vice City Oceanarium</b>, a direct satire of the Miami Seaquarium. Its star attraction—a captive killer whale named <b>Makenzi</b> advertised on billboards declaring <i>\"We saved Makenzi from the ocean\"</i>—pays poignant homage to <b>Lolita (Tokitae)</b>, who lived in captivity in Miami for 53 years until 2023. You can view Makenzi from the underwater galleries or slip into the upper outdoor pool at night to swim beside her before security intervenes.",
+      "Passing the Oceanarium entrance sign at night also triggers the <b>Dodos Rising</b> protest, introducing green-haired activist <b>Rosebud</b> as she photographs a protester in an orca suit glued to the sign. Exchange numbers and wait for her text to begin <b>Sisters of the Sea</b>: infiltrate the park after dark, dive into the manatee tank for Rosebud's healing crystal, hijack the transport truck, and haul Makenzi to Corsair Key for a darkly satirical Rockstar ending."
+    ],
+    "author": "Trophy Tom",
+    "date": "2026-12-17",
+    "tags": [
+      "Vice City",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=iuG7R82dsPc",
+    "embed": "https://www.youtube.com/watch?v=iuG7R82dsPc",
+    "addedBy": "AdamStark",
+    "pos": [
+      73,
+      -1744
+    ]
+  },
+  {
+    "id": "fountain-of-youth",
+    "title": "Fountain of Youth",
+    "description": "Drink from the stone water tap in southern Capri for a temporary Health, Stamina, and Focus surge—then return between 1:00 AM and 5:00 AM to see what locals pour inside.",
+    "content": [
+      "Modeled on a real-life public water column in Punta Gorda, Florida, a modest stone tap beneath a park gazebo roughly 70 meters northwest of the <b>Woodhatch</b> gun store on South Cunningham Drive in southern <b>Capri</b> hides a hilarious twist on Ponce de León's <b>Fountain of Youth</b>. Pressing <b>Triangle / Y</b> to drink briefly blurs your vision while surging <b>Health, Stamina, and Focus</b> to a temporary maximum for a couple of in-game days, while the brass plaque behind it dubs it <i>\"Fuente de la Eterna Juventud\"</i> and disclaims liability for mania, nausea, or <i>\"obsession with so-called EDM.\"</i>",
+      "Return to the gazebo between <b>1:00 AM and 5:00 AM</b> and shine a flashlight beside the pedestal: a metal floor hatch that stays shut all day swings open at night, revealing an open water-supply pipe surrounded by spilled white powder, empty baggies, and discarded <b>Junk</b>, <b>Black Dragon</b>, and <b>Berserk</b> energy drink cans."
+    ],
+    "author": "Strange Man",
+    "date": "2026-12-19",
+    "tags": [
+      "Capri",
+      "Mariana County",
+      "Boost",
+      "Reference"
+    ],
+    "source": "https://www.youtube.com/watch?v=oPq8s-GJBnk",
+    "embed": "https://www.youtube.com/watch?v=oPq8s-GJBnk",
+    "addedBy": "AdamStark",
+    "pos": [
+      -6839,
+      -63
+    ]
+  },
+  {
+    "id": "iguana-shooting-challenge",
+    "title": "Iguana Shooting Challenge",
+    "description": "Outshoot three armed members of the Leonida Ecological Society east of Port Gellhorn in a timed iguana hunt to earn cash, a Duke 556, and a permanent Max Focus boost.",
+    "content": [
+      "Available during the daytime from <b>Chapter 2</b> onward, an unmarked random encounter in the woods east of <b>Port Gellhorn</b> (Kelly County) pairs dark conservation satire with one of Leonida's permanent stat upgrades. Drive past the <b>Gellhorn Roadhouse</b> along the highway roadworks and pull into the wooded clearing just south of the construction zone—using Focus or listening for gunfire—to meet three armed members of the <b>Leonida Ecological Society</b>.",
+      "Defuse the encounter, grab the red <b>Duke 556</b> off the barrel behind them, and finish the 30-second target warm-up before placing a wager ($100–$1,000; make a manual save first and smoke a cigarette to top off Focus). Trigger <b>Focus</b> when the wire cage opens to outshoot the trio on the scattering iguanas within ~45 seconds—taking care never to fire near the ecologists' feet—to double your wager, keep the rifle, and earn a <b>permanent Max Focus upgrade</b> (~+3.6%)."
+    ],
+    "author": "MetaForge",
+    "date": "2026-12-12",
+    "tags": [
+      "Port Gellhorn",
+      "Kelly County",
+      "Boost",
+      "Weapon",
+      "Money",
+      "Reference"
+    ],
+    "source": "https://youtu.be/nUtAx7IWBKo",
+    "embed": "https://youtu.be/nUtAx7IWBKo",
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6026,
+        3787,
+        "Primary Spawn: Woods SE of Gellhorn Roadhouse (Port Gellhorn roadworks clearing)"
+      ],
+      [
+        -5647,
+        4072,
+        "Alt Spawn 1: Northeast Port Gellhorn Woods (Kelly County)"
+      ],
+      [
+        -4971,
+        4599,
+        "Alt Spawn 2: Southern Edge of Buckskin Swamp (North of Highway)"
+      ]
+    ]
+  },
+  {
     "id": "c0b8-space-debris",
     "title": "Flight C0-B8 Space Debris",
     "description": "Scan three crashed fragments of the doomed influencer rocket C0-B8 across Featherstone Islands and Moreau with WAiNK to unlock the 'Powdered Sugar' cheat.",
@@ -6103,34 +6132,27 @@
     ]
   },
   {
-    "id": "leonida-master-conspiracy-pinboards",
-    "title": "Leonida Master Conspiracy Pinboards (Poppers & Grassrivers)",
-    "description": "Inspect two hidden red-string conspiracy pinboards in Watson Bay's Poppers back office and Grassrivers tying President Russo, Hollow Earth, The Cistern, Area 69, and Birds Aren't Real together.",
+    "id": "beeping-bed",
+    "title": "Beeping Bed",
+    "description": "Break into the locked Hoffman Observatory dome on the Kelly County / Mount Kalaga border to find collectibles and the mysterious 'Beeping Bed' trigger.",
     "content": [
-      "Leonida's biggest seemingly separate secrets are explicitly linked in-game on two hidden red-string investigation corkboards uncovered by conspiracy hunters.",
-      "In <b>Watson Bay</b>, slip through the 'Employees Only' door into Marcus Fielding's back office at <b>Poppers Convenience Store</b> (also used in the <a href=\"#/easter-eggs/four-horses-mystery\">Four Horses Mystery</a>) to find a pinboard connecting <b>'The Hollow Truth'</b>, <b>'Don't Trust the Birds'</b>, creature X-rays, and a <b>'President Russo Killed'</b> clipping. A second backroom pinboard in <b>Grassrivers</b> goes even deeper—taping <b>'FUCK THE CISTERN / #NOFLUSHERS'</b>, <b>'ANDREW NODE HAS RUSSO DNA'</b>, <b>'AREA 69 — WE KNOW THE TRUTH'</b>, and <b>'THE HOLLOW TRUTH'</b> onto one master web."
+      "Perched on a remote hilltop east of Manifest Canyon along the North Kelly County and Mount Kalaga border, the abandoned <b>Hoffman Observatory</b> hides a curious community-tracked secret. Climb onto the rusted pickup truck beside the exterior wall, vault onto the catwalk, and slip inside through the open upper dome window.",
+      "Grab the <b>Nine1Nine Dancers Card — Braelynn (Deep Red)</b> from the broken wooden upper platform before dropping down to the ground floor, where you can scan the <b>Tower &amp; High Priestess Tarot</b> magazine on the mattress with <b>WAiNK</b> (and scan the exterior dome as Landmark #21). Community guides report sitting in the floor chair, standing back up, and approaching the mattress to trigger a prompt and mysterious beeping cue—though exact conditions appear inconsistent across current builds."
     ],
-    "author": "btwomey_",
-    "date": "2026-12-20",
+    "author": "Postmode",
+    "date": "2026-12-01",
     "tags": [
-      "Grassrivers",
-      "Watson Bay",
+      "Kelly County",
+      "Lummox County",
       "Secret Quest",
       "Reference"
     ],
-    "source": "https://www.tiktok.com/@btwomey_/video/7715562318851050774",
+    "source": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
+    "embed": "https://www.youtube.com/watch?v=Qkmv2xR2OYU",
     "addedBy": "AdamStark",
     "pos": [
-      [
-        -4921,
-        -3426,
-        "1. Poppers Convenience Store Back Office (Watson Bay) — Red-string board linking Russo, Hollow Truth & Birds"
-      ],
-      [
-        -2600,
-        -4120,
-        "2. Grassrivers Backroom Pinboard — Links '#NOFLUSHERS', 'Andrew Node Has Russo DNA', 'Area 69' & 'Hollow Truth'"
-      ]
+      -4426,
+      5357
     ]
   },
   {
