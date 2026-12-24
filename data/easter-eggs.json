@@ -1839,7 +1839,8 @@
     "content": [
       "Along Cedar Street on the western edge of Ambrosia in Kelly County stands a bizarre residence known locally as the Spaceship House. The property is immediately recognizable by the full-sized model space shuttle and flying saucer mounted atop its roof, tables covered in alien sketches out back, and a friendly French bulldog trotting around the yard in a green alien costume.",
       "While the house looks like a harmless roadside novelty during the day, returning after 2:00 AM in-game time reveals a hidden extraterrestrial encounter. Head into the backyard, climb the ladder propped against the rear wall to reach the rooftop, and walk past the model spacecraft to the single lawn chair sitting beside a small fire pit.",
-      "Press the prompt to sit down in the rooftop chair and tilt the camera up toward the night sky. Moments after you take a seat, every streetlight and house lamp across the entire Ambrosia neighborhood suddenly flickers and cuts out in a total blackout, followed by a deafening mechanical hum as a massive glowing UFO screams directly overhead before vanishing into the clouds."
+      "Press the prompt to sit down in the rooftop chair and tilt the camera up toward the night sky. Moments after you take a seat, every streetlight and house lamp across the entire Ambrosia neighborhood suddenly flickers and cuts out in a total blackout, followed by a deafening mechanical hum as a massive glowing UFO screams directly overhead before vanishing into the clouds.",
+      "<b>Mystery crossover (<a href=\"https://x.com/kamakamooo\" target=\"_blank\" rel=\"noopener noreferrer\">kamakamooo</a>):</b> Scanning the rooftop around the model craft reveals two scorched humanoid silhouette imprints—and a <b>REDACTED</b> entry in the WAiNK app—directly tying the Spaceship House to the <i>\"Printed in Ambrosia\"</i> logbook clue in <a href=\"#/easter-eggs/the-gliding-man-firewatch-mystery\">The Gliding Man Firewatch Tower Mystery</a>."
     ],
     "author": "xzniko",
     "date": "2026-11-24",
@@ -2750,7 +2751,9 @@
       "Hidden across four isolated firewatch towers in Lummox County—first pieced together by xGarbett and later featured in Kiminino72's roundup of GTA 6's darkest mysteries—lies an unsettling multi-part investigation into a cryptid known as 'The Gliding Man.'",
       "Start by climbing Switchback Tower in southern Lummox County to read an orange Watch Guard Logbook with a charcoal sketch and the note 'who is the gliding man,' then head north to Kalaga Tower on Mount Kalaga to find a green logbook referencing 'Area 69,' 'Smoke. Looks like Moreau,' and 'Crazy lights in the sky???'",
       "Next, travel to Stone Hills Tower, check the corkboard sticky note for keypad code 69185, and unlock the shed at the tower's base to inspect a blue logbook filled with a haunting drawing of The Gliding Man, a staring eye, and an atom symbol that triggers an eerie chime. Visit the burned-out Moreau Watchtower between 10:00 PM and 3:00 AM to trigger ominous radio static and protagonist dialogue.",
-      "As uncovered by <a href=\"https://x.com/GatorKeys_/status/2129587903114125622\" target=\"_blank\" rel=\"noopener noreferrer\">GatorKeys_</a>, an extra clue also sits atop the industrial concrete silo at Moreau Quarry just southeast of the burned tower: climb up to find a blue chair facing Moreau Watchtower, a walkie-talkie emitting static (which sparks debate over whether shooting it fits the trigger sequence), and an orange weapon case containing a Flare Gun."
+      "As uncovered by <a href=\"https://x.com/GatorKeys_/status/2129587903114125622\" target=\"_blank\" rel=\"noopener noreferrer\">GatorKeys_</a>, an extra clue also sits atop the industrial concrete silo at Moreau Quarry just southeast of the burned tower: climb up to find a blue chair facing Moreau Watchtower, a walkie-talkie emitting static (which sparks debate over whether shooting it fits the trigger sequence), and an orange weapon case containing a Flare Gun.",
+      "A major breakthrough documented by <a href=\"https://www.tiktok.com/@wantedgator/video/7718177714842242326\" target=\"_blank\" rel=\"noopener noreferrer\">wantedgator</a> ties the mystery to shared radio frequency <b>52.542</b> across Leonida: inside the northernmost <b>Kingfishers Stilt House</b> offshore northeast of Corsair Key (accessible by boat/helicopter, hiding four bodies, an 'ATOM' wall inscription, and a Focus-highlighted floorboard stash), a 52.542 desk radio loops a police dispatch recording ('Vehicle's gone, I repeat' / 'Moreau'). A padlocked yellow <b>SCOOP container</b> across from the Woodlands Store (requiring the Chapter 3 Cut-Off Tool) and Nancy's cell-tower shack also tune into 52.542—and bringing <b>both Jason and Lucia together at night (~3:00 AM)</b> wakes the otherwise dead Moreau Watchtower radio while adding a haunting 'smoke' transmission (and vanishing corpses) at the Corsair Key stilt house.",
+      "Additional community clues link the mystery even tighter: <a href=\"https://x.com/kamakamooo\" target=\"_blank\" rel=\"noopener noreferrer\">kamakamooo</a> spotted <i>\"Printed in Ambrosia\"</i> on the back of the logbooks—pointing directly to the <a href=\"#/easter-eggs/ambrosia-spaceship-house-ufo-chair\">Ambrosia Spaceship House</a>, where two scorched silhouette imprints matching The Gliding Man are burned onto the rooftop beside a <b>REDACTED</b> WAiNK scan entry. Meanwhile, <a href=\"https://x.com/btwomey_\" target=\"_blank\" rel=\"noopener noreferrer\">btwomey_</a> noted the blue-pen margin note <i>\"DC DEAD. -MH\"</i> (linked to <b>M. Herron</b>) inside the Stone Hills logbook, and <a href=\"https://www.tiktok.com/@wantedgator\" target=\"_blank\" rel=\"noopener noreferrer\">wantedgator</a> tied the staring eye symbol to <i>Tenebrae Lux</i> lighthouse lore."
     ],
     "author": "xGarbett",
     "date": "2026-11-25",
@@ -2787,6 +2790,16 @@
         -3496,
         7538,
         "Extra Clue: Moreau Quarry Industrial Silo (SE of Moreau Tower) — Blue chair facing Moreau, static walkie-talkie & Flare Gun case"
+      ],
+      [
+        -940,
+        -4060,
+        "52.542 Lead: Kingfishers Stilt House (NE of Corsair Key) — 'ATOM' wall, 4 bodies & 52.542 Moreau police radio loop"
+      ],
+      [
+        -3740,
+        6640,
+        "52.542 Lead: SCOOP Container (Across from Woodlands Store, Cut-Off Tool) — Hidden 52.542 listening room"
       ]
     ]
   },
@@ -5130,7 +5143,8 @@
     "description": "Visit Andrew’s Hollow Earth camp west of Emerald Springs in Chapter 1 before it collapses into a flooded sinkhole in Chapter 2+, then visit Hotel Sapphire for the Hollow Earth Cap.",
     "content": [
       "Follow \"The Earth Is Hollow!\" roadside signs through Buckskin (west of Emerald Springs and south of the Starlet Motel in Kelly County) to find a grassy campsite staffed by conspiracy theorist Andrew beside his globe and blue \"Research Hollow Earth\" trailer. In Chapter 1, talk to Andrew to buy his missable \"I Dig The Truth\" T-shirt ($40), check inside his trailer for a stash of crystal, or optionally bring him a stolen excavator from a nearby worksite.",
-      "Be careful: advancing to Chapter 2+ (or returning after delivering the excavator) causes the ground beneath Andrew’s camp to cave in into a massive flooded sinkhole—swallowing his billboard stall, giant globe, trailer, and Andrew himself. Regardless of the collapse, you can also visit the second Hollow Earth exhibition inside Hotel Sapphire’s lobby on Oldby Island (Nautilus, Vice Beach) to pick up the unique Hollow Earth Cap off the display globe."
+      "Be careful: advancing to Chapter 2+ (or returning after delivering the excavator) causes the ground beneath Andrew’s camp to cave in into a massive flooded sinkhole—swallowing his billboard stall, giant globe, trailer, and Andrew himself. Regardless of the collapse, you can also visit the second Hollow Earth exhibition inside Hotel Sapphire’s lobby on Oldby Island (Nautilus, Vice Beach) to pick up the unique Hollow Earth Cap off the display globe.",
+      "Follow-up sleuthing by <a href=\"https://x.com/btwomey_\" target=\"_blank\" rel=\"noopener noreferrer\">btwomey_</a> uncovered an extra paper trail inside the backroom of <b>Poppers</b> in Watson Bay: Corey Stuart's computer displays a <b>$289.99 BuckMe receipt</b> for a seismic velocity transducer probe alongside active <b>/Hollowearth</b> Rabbit forum posts tracking tremors right before the Buckskin collapse."
     ],
     "author": "Johnnys_wave",
     "date": "2026-12-14",
@@ -5663,7 +5677,7 @@
     "title": "Jaws Homage",
     "description": "Recreate the finale of Jaws during Maritime Disputes to unlock 'This Was No Boat Accident', then dive north of the Saint Attaway Islands for a wrecked shark cage and the Shark Knife.",
     "content": [
-      "<i>Grand Theft Auto VI</i> honors Steven Spielberg's 1975 classic <b>Jaws</b> in both a story mission and an underwater discovery. In Chapter 3, after completing <b>Island Dreams</b> and three of Kenton Rees's dive sites, check in at his Key Lento charter shop to trigger the Strangers &amp; Freaks mission <b>Maritime Disputes</b>. After rescuing Kenton from Cargo Bay D aboard the sinking <i>Gabriella</i>, the pair paddle back toward shore atop floating wreckage ringed by yellow barrels—recreating Brody and Hooper's finale escape and unlocking the <b>\"This Was No Boat Accident\"</b> trophy/achievement (revisit the Gambit Bay wreck afterward for a Captain's Hat, rocket launcher, and bridge safe code <b>0521</b>).",
+      "<i>Grand Theft Auto VI</i> honors Steven Spielberg's 1975 classic <b>Jaws</b> in both a story mission and an underwater discovery. In Chapter 3, after completing <b>Island Dreams</b> and three of Kenton Rees's dive sites, check in at his Key Lento charter shop to trigger the Strangers &amp; Freaks mission <b>Maritime Disputes</b>. After rescuing Kenton from Cargo Bay D aboard the sinking <i>Gabriella</i>, the pair paddle back toward shore atop floating wreckage ringed by yellow barrels—recreating Brody and Hooper's finale escape and unlocking the <b>\"This Was No Boat Accident\"</b> trophy/achievement (revisit the Gambit Bay wreck afterward for a Captain's Hat, rocket launcher, and bridge safe code <b>0521</b>—which holds <b>Bancroft's Gold Bracelet</b> exclusively for Jason; Lucia can steal a matching Captain's Hat at night from the rooftop dancer at the Ocean View Poolside Bar).",
       "Away from missions, grab scuba gear from Jason's dock boat, Kenton's charter, or the Bonanza pier and dive roughly 148 feet into the deep ravine north of the <b>Saint Attaway Islands</b>. Following a trail of glowing <b>meteorites</b> along the seabed leads to a crushed steel shark cage holding a dead diver with a shark wedged inside, alongside the unique <b>Shark Knife</b> melee weapon embedded in the ocean floor."
     ],
     "author": "Postmode",
