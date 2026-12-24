@@ -5158,12 +5158,13 @@
     ]
   },
   {
-    "id": "andres-de-leon-rafa-birthday-easter-egg",
-    "title": "Andrés de León & Rafa’s Real-Life Birthday",
-    "description": "Actor Eddie Martinez (Andrés de León) reveals Rockstar let him set his on-screen son Rafa’s birthday to his real-life son’s birthday—pinned by the private jet at VCIA’s Autograph Aviation terminal from 'Party Hard'.",
+    "id": "rafa-birthday",
+    "title": "Rafa’s Birthday",
+    "description": "Andrés reveals Rafa's date of birth, which matches actor J. Eddie Martinez’s real-life son's birthday.",
     "content": [
-      "During the Chapter 4 mission 'Party Hard' (Work Personal Security), Jason and Lucia head to the Autograph Aviation private terminal at Vice City International Airport (VCIA) off Sallow Springs Drive, meeting telenovela star Andrés de León and Elonzo right by Andrés’s private jet on the tarmac before escorting them to Megamundo Network HQ.",
-      "In a behind-the-scenes interview shared by veizau, actor Eddie Martinez (who portrays Andrés de León) revealed that Rockstar Games honored a personal family request: \"They let me do it. Rafa’s birthday, I asked them if I could make it his birthday instead\"—giving his character’s son Rafa the real-life birthday of Martinez’s own son."
+      "During the Chapter 4 main story mission <b>Child’s Play</b>, Jason and Lucia accompany telenovela star Andrés de León to a ransom exchange at a cement factory south of Vice City International Airport (VCIA) to rescue his son Rafa from FAP mercenaries.",
+      "Because the kidnappers require Rafa’s birthday as the security gate password, Andrés panics on the drive to the plant and calls his wife Petra Navarro to double-check the date—explicitly revealing in mission dialogue that Rafa’s birthday is <b>April 30</b> before passing the code at the checkpoint.",
+      "In a behind-the-scenes interview, actor <b>J. Eddie Martinez</b> (who plays Andrés de León) revealed that Rockstar Games granted a personal family request for that exact detail: \"They let me do it. Rafa’s birthday, I asked them if I could make it his birthday instead\"—setting the in-game date to match his <b>real-life son’s birthday</b> (a role he kept secret under NDA for roughly five years before surprising his son after launch)."
     ],
     "author": "veizau",
     "date": "2026-12-16",
@@ -5176,8 +5177,8 @@
     "embed": "https://x.com/veizau/status/2132998059185561919",
     "addedBy": "AdamStark",
     "pos": [
-      -2625,
-      -108
+      -470.5,
+      -302
     ]
   },
   {
