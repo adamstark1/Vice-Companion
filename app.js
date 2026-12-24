@@ -207,6 +207,7 @@ const ID_ALIASES = {
   'lucia-bottomless-glitch-npc-reactions': 'lucia-bottomless-glitch',
   'waning-sands-scam-call-center': 'scam-call-center',
   'snapmatic-1010-grotti-cheetah': '1010-cheetah-collab',
+  'andres-de-leon-rafa-birthday-easter-egg': 'rafa-birthday',
   'back-to-the-future-flx-pwrd-blista': 'back-to-the-future-blista'
 };
 const resolveAliasId = id => (typeof id === 'string' && ID_ALIASES[id]) ? ID_ALIASES[id] : id;
@@ -781,9 +782,11 @@ initFirebase();
 const failed = [];
 
 Promise.all(Object.keys(CATS).map(k =>
-  fetch(`data/${k}.json?v=${Date.now()}`)
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .catch(() => { failed.push(k); return []; })
+  (k === 'outfits'
+    ? Promise.resolve([])
+    : fetch(`data/${k}.json?v=${Date.now()}`)
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(() => { failed.push(k); return []; }))
     .then(j => data[k] = j)
 )).then(() => {
   const normalizedChanged = normalizeAllFound();
