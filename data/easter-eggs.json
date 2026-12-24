@@ -6954,5 +6954,85 @@
       188,
       134
     ]
+  },
+  {
+    "id": "apocalypse-now-dont-get-out-of-the-boat",
+    "title": "Apocalypse Now (‘Never Get Out of the Boat’)",
+    "description": "Jason warns 'Never get out of the boat' during an early Grassrivers excursion—quoting Chef's iconic line from Francis Ford Coppola's Apocalypse Now.",
+    "content": [
+      "While steering through the misty backwaters of the <b>Grassrivers</b>, Jason drops a deadpan warning: <i>\"Never get out of the boat\"</i>—directly quoting Chef's panicked mantra before the tiger ambush in Francis Ford Coppola's 1979 Vietnam epic <b><i>Apocalypse Now</i></b>."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      210,
+      122
+    ]
+  },
+  {
+    "id": "fast-five-bank-vault-heist",
+    "title": "Fast Five (‘Dragging the Vault’ Tribute)",
+    "description": "A heavy armored heist sequence drags an entire steel bank vault down city asphalt via twin cables, saluting Fast Five's Rio climax.",
+    "content": [
+      "One of <i>Grand Theft Auto VI</i>'s most bombastic set-piece heists pays direct homage to Justin Lin's 2011 blockbuster <b><i>Fast Five</i></b>, tethering a massive multi-ton steel bank vault behind armored vehicles and dragging it smashing through traffic, light poles, and storefront concrete."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      232,
+      110
+    ]
+  },
+  {
+    "id": "pain-and-gain-pool-weight-scene",
+    "title": "Pain & Gain (Backyard Pool Weight Scene)",
+    "description": "Spot a grim Vice City backyard pool setup nodding to Michael Bay's Miami true-crime black comedy Pain & Gain.",
+    "content": [
+      "Given Vice City's Miami DNA, Rockstar slips in an unmistakable nod to Michael Bay's 2013 true-crime dark comedy <b><i>Pain &amp; Gain</i></b>, staging a backyard swimming pool scene complete with gym weight plates and poolside props echoing the Sun Gym gang's botched extortion schemes."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      254,
+      98
+    ]
+  },
+  {
+    "id": "heat-balcony-railing-warning",
+    "title": "Heat (‘Balcony Railing’ Nod)",
+    "description": "A tense character exchange leaning over a sun-washed oceanfront balcony echoes Neil McCauley's famous '30 seconds flat' balcony reflection in Michael Mann's Heat.",
+    "content": [
+      "Continuing Rockstar's long-standing love affair with Michael Mann's 1995 crime masterpiece <b><i>Heat</i></b>, a quiet oceanfront balcony conversation captures the exact framing and cool philosophical detachment of Robert De Niro's Neil McCauley overlooking the water before walking away."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      276,
+      86
+    ]
   }
 ]
