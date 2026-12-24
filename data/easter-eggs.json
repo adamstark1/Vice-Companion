@@ -6778,5 +6778,96 @@
       1715,
       760
     ]
+  },
+  {
+    "id": "draper-bay-trash-island",
+    "title": "Secret ‘Trash Island’ & Cargo Ship Radar Map",
+    "description": "Board the anchored cargo ship in Draper Bay and shoot the cabin padlock to reveal an unmapped floating Trash Island far west of Bobcat Key.",
+    "content": [
+      "Take a boat or helicopter out to the anchored freighter idling in <b>Draper Bay</b> (Port Gellhorn / Mariana coast) and shoot off the padlock sealing its upper navigation bridge.",
+      "Inside the wheelhouse, inspecting the glowing marine radar screen highlights a hidden blip missing from your regular Leonida pause map. Sail out to those coordinates west of <b>Bobcat Key</b> to discover an unmapped floating <b>Trash Island</b> cobbled together from plastic debris, featuring a lone white patio chair and dead fish baking in the sun."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Port Gellhorn",
+      "Mariana County",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      [
+        -6980,
+        2650,
+        "Anchored Cargo Ship (Draper Bay) — Shoot cabin lock to view secret island on navigation radar"
+      ],
+      [
+        -7820,
+        -1450,
+        "Trash Island (West of Bobcat Key) — Unmapped floating garbage island with lone white plastic chair & dead fish"
+      ]
+    ]
+  },
+  {
+    "id": "borrachero-sound-selfie-circle",
+    "title": "‘Selfie Circle’ Underwater Statues & Meteorite",
+    "description": "Dive ~8 meters into southern Borrachero Sound to find a sunken ring of smartphone-holding statues (1 of 33 Underwater Discoveries) plus a nearby meteorite.",
+    "content": [
+      "Swim or boat out into southern <b>Borrachero Sound</b> and dive roughly <b>8 meters</b> beneath the surface with scuba gear to uncover one of Leonida's 33 hidden Underwater Discoveries: the eerie <b>Selfie Circle</b>.",
+      "Arranged in a tight seabed ring, a group of submerged stone figures stand frozen with arms raised holding smartphones toward the center—satirizing influencer culture beneath the waves. Swim along the southern rim of the formation to also pick up a glowing <b>meteorite</b> shard resting in the sand."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Mariana County",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -7480,
+      1850
+    ]
+  },
+  {
+    "id": "ycp-bottled-notes-shoeless-keys",
+    "title": "YCP’s 6 Bottled Notes (‘Yordanis Castillo Perez’)",
+    "description": "Shoot open 6 corked glass bottles scattered across Shoeless Keys and Gambit Bay to read Yordanis Castillo Perez's increasingly desperate—and hilarious—stranded journal.",
+    "content": [
+      "Scattered along the tiny sandy islets of <b>Shoeless Keys</b> in Gambit Bay (just offshore from Key Lento's Chapter 1 waters) sit six green glass <b>Messages in Bottles</b> wedged among driftwood and tide pools.",
+      "Shoot each bottle open to read the six-part survival diary of <b>Yordanis Castillo Perez (YCP)</b>, charting his doomed solo sea voyage, worsening dehydration, and the punchline realization that he somehow washed up barely 300 meters from civilization. Keep your eyes peeled around Bottle #3 on Shoeless Keys for the beached volleyball linked to <a href=\"#/easter-eggs/cast-away-wilson\">Cast Away ('Wilson')</a>."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Key Lento",
+      "Leonida Keys",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -2835,
+      -5472
+    ]
+  },
+  {
+    "id": "circoloco-rhythm-of-the-night-radio-mystery",
+    "title": "CircoLoco Radio Hidden Message (‘Rhythm of the Night’)",
+    "description": "A distorted 1:48 voice cipher buried inside Michael Bibi's CircoLoco Records Radio track teases an unsolved Grassrivers navigation riddle.",
+    "content": [
+      "Rockstar partnered directly with <b>CircoLoco Records</b> on an exclusive in-game radio track by DJ <b>Michael Bibi</b> titled <i>\"Rhythm of the Night\"</i>—and community audio sleuths discovered a distorted spoken message hidden right around the <b>1:48</b> mark.",
+      "Slowed down and isolated, the scrambled voice whispers a cryptic navigation riddle: <i>\"...past the broken signs, where the radio fades to black...\"</i> Michael Bibi briefly tweeted congratulations to players for uncovering the secret <i>messages</i> before deleting the post—leaving mystery hunters investigating Grassrivers dead-zone towers and the offshore red-glass lighthouse for the still-unsolved payoff."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Grassrivers",
+      "Music",
+      "Secret Quest"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -4380,
+      -1960
+    ]
   }
 ]
