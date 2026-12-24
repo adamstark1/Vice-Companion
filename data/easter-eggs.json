@@ -7034,5 +7034,85 @@
       276,
       86
     ]
+  },
+  {
+    "id": "platoon-elias-arms-raised-death",
+    "title": "Platoon (Sgt. Elias Arms-Raised Pose)",
+    "description": "A dramatic slo-mo gunfire fall with both arms thrown skyward recreates Willem Dafoe's iconic Sgt. Elias poster shot from Oliver Stone's Platoon.",
+    "content": [
+      "During intense open-ground firefights, a cinematic falling animation throws both arms high toward the sky in tragic slow motion—recreating Willem Dafoe's unforgettable Sgt. Elias death pose from the poster of Oliver Stone's 1986 war film <b><i>Platoon</i></b>."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      298,
+      74
+    ]
+  },
+  {
+    "id": "white-heat-top-of-the-world-ma",
+    "title": "White Heat (‘Top of the World, Ma!’)",
+    "description": "An explosive industrial rooftop showdown triggers a fiery tribute to James Cagney's Cody Jarrett screaming 'Made it, Ma! Top of the world!' in White Heat.",
+    "content": [
+      "Amid an explosive industrial fuel-tank climax, a fiery character shoutout salutes James Cagney's legendary 1949 gangster finale as Cody Jarrett in Raoul Walsh's <b><i>White Heat</i></b>: <i>\"Made it, Ma! Top of the world!\"</i>"
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      320,
+      62
+    ]
+  },
+  {
+    "id": "true-romance-havent-killed-since-2012",
+    "title": "True Romance (‘Haven’t Killed Anybody Since 2012’)",
+    "description": "An updated gangster confession twists Floyd's laid-back line from Tony Scott's True Romance into 'Haven't killed anybody since 2012.'",
+    "content": [
+      "In casual criminal banter, a line twists Brad Pitt's stoner-era Floyd / Elliot Blitzer dialogue from Tony Scott and Quentin Tarantino's 1993 cult classic <b><i>True Romance</i></b>—deadpanning <i>\"Haven't killed anybody since 2012\"</i> (updated by Rockstar in place of the film's original 1984)."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      342,
+      50
+    ]
+  },
+  {
+    "id": "twin-peaks-red-curtains-club",
+    "title": "Twin Peaks (Red-Curtained Black Lodge Room)",
+    "description": "Step behind heavy crimson velvet drapes and geometric monochrome tiling inside a Vice City lounge honoring David Lynch's Twin Peaks Black Lodge.",
+    "content": [
+      "Hidden inside a surreal backroom lounge draped in floor-to-ceiling crimson velvet curtains with stark black-and-white chevron flooring, Rockstar stages a moody, dreamlike tribute to the <b>Red Room / Black Lodge</b> from David Lynch and Mark Frost's <b><i>Twin Peaks</i></b>."
+    ],
+    "author": "Community",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Movie",
+      "Reference"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      364,
+      38
+    ]
   }
 ]
