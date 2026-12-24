@@ -6621,5 +6621,74 @@
         "Poster 4/4: Jack of Hearts (N Crosstown, Ch. 3+) — Upstairs studio area"
       ]
     ]
+  },
+  {
+    "id": "jasons-hospital-room-dylan-nod",
+    "title": "Jason’s Hospital Room & ‘Dylan’ VA Reference",
+    "description": "Revisit Vice City Hospital in Rockridge to inspect Jason's abdominal gunshot scan and spot the name 'Dylan' on an adjacent room board.",
+    "content": [
+      "During Chapter 1’s finale mission <b>\"Discharge Time\"</b> at <b>Vice City Hospital</b> in Rockridge (follow the pink floor line up to Room 203)—or when sneaking back into the accessible second-floor wing—players can inspect the medical monitors inside Jason’s former room.",
+      "Displayed on-screen is an abdominal scan showing exactly where Jason was shot, while stepping into an enterable neighboring room reveals the name <b>\"Dylan\"</b> written on the hospital information board—a subtle nod spotted by ifkate to Jason Duval’s voice and motion-capture actor, <b>Dylan Rourke</b>."
+    ],
+    "author": "ifkate",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice City",
+      "Missable",
+      "Reference"
+    ],
+    "source": "https://x.com/ifkate/status/2135667464029471186",
+    "embed": "https://x.com/ifkate/status/2135667464029471186",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1145,
+      860
+    ]
+  },
+  {
+    "id": "dalton-island-shoal-constellation-room",
+    "title": "‘Shoal’ Underground Constellation Room (Dalton Island)",
+    "description": "Drop into the fountain gap beside Big Entrance on Dalton Island to uncover 'Shoal'—an underground star-map chamber displaying Virgo and Mars.",
+    "content": [
+      "Connected conceptually to Leonida’s <a href=\"#/easter-eggs/four-horses-mystery\">Four Horses Mystery</a>, this hidden subterranean gallery sits directly underneath the <b>Dalton Island</b> sculpture park (reachable via the $50 ferry departing from Waxman Island).",
+      "Walk up to the fountain near the bronze <i>Big Entrance</i> three-horse statue and drop down through the hidden opening in the fountain floor to enter the dark gallery installation titled <b>\"Shoal\"</b> (credited in-world to artist Sarah/Sera Sawyer). Overhead, 16 ceiling lights form a glowing star map matching the <b>Virgo</b> constellation alongside a solitary orange beam (<b>Mars</b>) that shines onto you when stepping inside the painted floor circle—accompanied by cryptic wall runes and spiral stairs."
+    ],
+    "author": "EnigmaGamingX",
+    "date": "2026-12-24",
+    "tags": [
+      "Vice Beach",
+      "Secret Quest",
+      "Reference"
+    ],
+    "source": "https://x.com/EnigmaGamingX/status/2135727230663995646",
+    "embed": "https://x.com/EnigmaGamingX/status/2135727230663995646",
+    "addedBy": "AdamStark",
+    "pos": [
+      1855,
+      -1345
+    ]
+  },
+  {
+    "id": "key-lento-rescue-stretcher-sunken-helicopter",
+    "title": "Body on a Rescue Stretcher & Sunken Helicopter",
+    "description": "Swim out east of Key Lento to a skeleton strapped to a floating rescue stretcher, then scuba dive beneath it to log the Sunken Helicopter discovery.",
+    "content": [
+      "Heading out into the open water east of <b>Key Lento</b>, players will encounter an unsettling macabre detail floating right at the surface beside a red marker buoy: a weathered human skeleton still strapped into a metal rescue backboard.",
+      "Equip scuba gear and dive straight down beneath the stretcher to uncover the rest of the rescue-gone-wrong scene: a coral-covered <b>Sunken Helicopter</b> resting on the seabed (pilots’ remains still inside) that counts as one of Leonida’s <b>33 Underwater Discoveries</b> for 100% completion—plus a collectible <b>Meteorite Fragment</b> near the dangling winch cable."
+    ],
+    "author": "KINGAMING_X",
+    "date": "2026-12-24",
+    "tags": [
+      "Key Lento",
+      "Leonida Keys",
+      "Reference"
+    ],
+    "source": "https://x.com/KINGAMING_X/status/2135677530468426162",
+    "embed": "https://x.com/KINGAMING_X/status/2135677530468426162",
+    "addedBy": "AdamStark",
+    "pos": [
+      -1580,
+      -5650
+    ]
   }
 ]
