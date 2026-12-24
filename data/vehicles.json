@@ -10417,5 +10417,147 @@
     ],
     "image": "images/vehicles/pegassi-redfox-tempesta.jpg",
     "saveGarageImport": true
+  },
+  {
+    "id": "bravado-lummox-sheriff-bison",
+    "title": "Bravado Lummox County Sheriff Bison 1800",
+    "description": "Registerable black Lummox County Sheriff Bravado Bison 1800 with working red/blue lightbar and bullbar, parked north of Forest Mill Road in Millport.",
+    "content": [
+      "Parked north of <b>Forest Mill Road</b> in Millport (Lummox County), just west of the 24/7 Gas Station, sits a black <b>Lummox County Sheriff</b> edition of the <b>Bravado Bison 1800</b> complete with gold county sheriff door decals, heavy front bullbar, and a working red-and-blue roof lightbar and siren.",
+      "Unlike the Moreau Highway Patrol <a href=\"#/vehicles/bravado-alpha-bison\">Bravado Alpha Bison</a> (which is hard-blocked from garage storage and sales), this Millport Sheriff unit lacks a police registration block—meaning you can drive it straight to Pay 'n' Spray and register it permanently for <b>$8,000</b> with no tracker to clear.",
+      "<b>Crucial warning:</b> Do <b>not</b> respray the vehicle at Pay 'n' Spray, as changing the paint permanently strips the Sheriff decals and reverts it into a standard civilian Bison 1800. It respawns at this Millport spot until you register it."
+    ],
+    "class": "Pickups",
+    "sellPrice": 1800,
+    "registerCost": 8000,
+    "tracker": "None",
+    "respawns": "Yes (until registered)",
+    "seats": 4,
+    "stats": {
+      "speed": 4.8,
+      "acceleration": 6.2,
+      "asphalt": 2.9,
+      "offroad": 6.8,
+      "strength": 3.7
+    },
+    "date": "2026-12-24",
+    "tags": [
+      "Lummox County",
+      "Millport",
+      "Pickups",
+      "Sheriff"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -1620,
+      6820
+    ],
+    "image": "images/vehicles/bravado-lummox-sheriff-bison.jpg"
+  },
+  {
+    "id": "pegassi-giorgios-infernus",
+    "title": "Pegassi Giorgio’s ’96 Infernus (Perseus Edition)",
+    "description": "Giorgio's one-of-one Perseus-liveried '96 Infernus displayed on the rotating turntables inside Pegassi Residences Sky Garage in Tequesta Retreat.",
+    "content": [
+      "Stored alongside Giorgio's private collection inside the multi-level <b>Pegassi Residences Sky Garage</b> in Tequesta Retreat, this 1-of-1 <b>’96 Infernus</b> wears a signature black-and-crimson finish accented with gold <b>Perseus</b> side graphics and matching gold-lipped wheels.",
+      "Normally intended to be accessed late in the story (Chapter 5's <b>VC Baby</b>), you can steal it early in <b>Chapters 3–4</b> using the parachute-swap method: fly a helicopter above Pegassi Residences, parachute onto the red rooftop racetrack ramp leading to the Sky Garage glass doors, trigger a <b>character swap</b> right outside to warp your protagonist inside past the locked interior, and use the <b>Key Cloner</b> to unlock and drive it out.",
+      "You can register it permanently for <b>$34,750</b> or sell it for <b>$15,600</b>. <b>Do not repaint it</b> at a mod shop—respraying permanently wipes the bespoke Perseus livery."
+    ],
+    "class": "Supercars",
+    "sellPrice": 15600,
+    "registerCost": 34750,
+    "tracker": "None",
+    "respawns": "Missable (Ch. 3–5)",
+    "seats": 2,
+    "stats": {
+      "speed": 8.3,
+      "acceleration": 8,
+      "asphalt": 6.6,
+      "offroad": 3.6,
+      "strength": 3
+    },
+    "date": "2026-12-24",
+    "tags": [
+      "Tequesta Retreat",
+      "Vice City",
+      "Supercars",
+      "Missable"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -50,
+      -940
+    ],
+    "image": "images/vehicles/pegassi-giorgios-infernus.jpg"
+  },
+  {
+    "id": "granforma-giorgios-holographic-zorrusso",
+    "title": "Granforma Giorgio’s Holographic Zorrusso",
+    "description": "Giorgio's one-of-one prismatic holographic Granforma Zorrusso with forged carbon hood and gold trim inside the Pegassi Residences Sky Garage.",
+    "content": [
+      "Displayed on the glass lift inside the <b>Pegassi Residences Sky Garage</b> in Tequesta Retreat, Giorgio's custom <b>Granforma Zorrusso</b> sports an exclusive baked-in iridescent <b>holographic</b> silver-rainbow finish paired with a forged carbon hood, matching carbon aero trim, and brushed gold wheels.",
+      "Like Giorgio's Perseus Infernus, it can be snatched early in <b>Chapters 3–4</b> (or during Chapter 5's <b>Operation Savage Glory</b>) by flying a Maverick or helicopter overhead, parachuting onto the red Sky Garage entry ramp, character-swapping to clip inside, and cracking it with the <b>Key Cloner</b>.",
+      "Registration costs <b>$87,400</b> (sell value <b>$21,250</b>). Because the holographic paint cannot be re-applied in any mod shop, avoid respraying it or you will permanently lose the 1-of-1 finish."
+    ],
+    "class": "Supercars",
+    "sellPrice": 21250,
+    "registerCost": 87400,
+    "tracker": "None",
+    "respawns": "Yes (Sky Garage)",
+    "seats": 2,
+    "stats": {
+      "speed": 8.3,
+      "acceleration": 8.6,
+      "asphalt": 7.3,
+      "offroad": 3.8,
+      "strength": 4
+    },
+    "date": "2026-12-24",
+    "tags": [
+      "Tequesta Retreat",
+      "Vice City",
+      "Supercars"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -60,
+      -952
+    ],
+    "image": "images/vehicles/granforma-giorgios-holographic-zorrusso.jpg"
+  },
+  {
+    "id": "pegassi-la-perle-ombre-infernus",
+    "title": "Pegassi La Perle Ombré ’96 Infernus",
+    "description": "One-of-one golden-yellow to sunset-orange ombré '96 Infernus strapped to a display trailer at the Hit 'N' Run VC car meet in La Perle.",
+    "content": [
+      "Chained down atop a flatbed display trailer at the <b>Hit 'N' Run VC</b> gas station car meet in La Perle, this unique <b>’96 Infernus</b> features a custom golden-yellow to deep sunset-orange <b>ombré</b> gradient livery unavailable at any mod shop.",
+      "To steal it (credit to <b>@nixstah</b>): grab a <b>forklift</b> from the construction yard directly across the street and use the forks to ram and flip the Infernus off the trailer onto the pavement. Next, build up a wanted level, have your second protagonist wait alongside the car, open the passenger door for <b>Lucia</b>, and trigger a slow-motion <b>character swap</b> right as she reaches for the door handle to bypass the lock and drive away cleanly.",
+      "Once clear of the meet, take it straight to register for <b>$34,750</b> (or sell it for <b>$15,600</b>) and avoid repainting over the custom fade."
+    ],
+    "class": "Supercars",
+    "sellPrice": 15600,
+    "registerCost": 34750,
+    "tracker": "None",
+    "respawns": "Yes (Car Meet)",
+    "seats": 2,
+    "stats": {
+      "speed": 8.3,
+      "acceleration": 8,
+      "asphalt": 6.6,
+      "offroad": 3.6,
+      "strength": 3
+    },
+    "date": "2026-12-24",
+    "tags": [
+      "La Perle",
+      "Vice City",
+      "Supercars"
+    ],
+    "addedBy": "AdamStark",
+    "pos": [
+      -630,
+      1940
+    ],
+    "image": "images/vehicles/pegassi-la-perle-ombre-infernus.jpg"
   }
 ]
