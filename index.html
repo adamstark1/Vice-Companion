@@ -16,12 +16,15 @@ if (location.hostname === 'vice-companion.netlify.app') {
 } else if (location.pathname === '/vice') {
   location.replace('/vice/' + location.hash);
 }
+if (!/^#\/(easter-eggs|outfits|vehicles|map|profile)(\/|$)/.test(location.hash)) {
+  document.documentElement.classList.add('boot-home');
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="style.css?v=51">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <header class="bar">
@@ -101,13 +104,12 @@ if (location.hostname === 'vice-companion.netlify.app') {
     <a class="btn submit-btn" id="submit-link" href="https://github.com/adamstark1/Vice-Companion/issues/new" target="_blank" rel="noopener noreferrer">+ Add Submission</a>
   </div>
   <p>Unofficial fan project. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</p>
-  <p class="foot-credit">Made by <span class="foot-author">Adam Stark</span> · <a class="foot-link" href="https://github.com/adamstark1/Vice-Companion" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-  <p class="foot-legal"><a class="foot-muted" href="privacy.html">Privacy Policy</a></p>
+  <p class="foot-credit">Made by <span class="foot-author">Adam Stark</span> · <a class="foot-link" href="https://github.com/adamstark1/Vice-Companion" target="_blank" rel="noopener noreferrer">GitHub</a><span class="foot-sep"> · </span><a class="foot-muted" href="privacy.html">Privacy Policy</a></p>
 </footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script src="app.js?v=52"></script>
+<script src="app.js?v=53"></script>
 </body>
 </html>

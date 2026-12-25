@@ -2277,6 +2277,7 @@ function card(k, i, extraClass = '', delay = 0) {
 }
 
 function route() {
+  document.documentElement.classList.remove('boot-home');
   closeVideoModal();
   const [p, arg] = location.hash.slice(2).split('/');
   const page = PAGES.includes(p) ? p : 'home';
