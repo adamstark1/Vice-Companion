@@ -8,7 +8,7 @@ const USER_CACHE_KEY = 'vc_user';
 const VALID_ID_RE = /^[a-z0-9-]{1,64}$/;
 const FIREBASE_CONFIG = {
   apiKey: 'AIzaSyCov1sMWSgNxd2fFNo_EydOk-9wrPKhvow',
-  authDomain: 'vice-companion-eb235.firebaseapp.com',
+  authDomain: 'vice.adamstark.xyz',
   projectId: 'vice-companion-eb235',
   appId: '1:475500922455:web:6ebcf16962d0e462818512'
 };
