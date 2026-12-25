@@ -153,7 +153,7 @@ footer p{margin:.9rem 0 0}
 .foot-author,.memorial-rip,.text-accent{font-weight:700;background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
 .foot-link{font-weight:700;color:var(--pink);transition:color .2s}
 .foot-link:hover{color:var(--orange);text-decoration:underline}
-.foot-muted{color:inherit;transition:color .2s}.foot-muted:hover{color:#c9c3d4;text-decoration:underline}
+.foot-muted{font-weight:700;background:linear-gradient(90deg,var(--pink),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;transition:opacity .2s}.foot-muted:hover{opacity:.82;text-decoration:underline;text-decoration-color:var(--orange)}
 .foot-actions{display:flex;justify-content:center}
 .submit-btn{display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.4rem;background:var(--panel);border:1px solid var(--line);border-radius:2px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:#fff}
 .submit-btn:hover{background:#1b0d2b;border-color:var(--pink);color:var(--pink)}
